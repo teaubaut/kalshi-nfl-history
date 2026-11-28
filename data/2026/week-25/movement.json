@@ -1,5 +1,5 @@
 {
- "updated": "2026-11-27",
+ "updated": "2026-11-28",
  "days": [
   "2026-10-25",
   "2026-10-26",
@@ -33,7 +33,8 @@
   "2026-11-24",
   "2026-11-25",
   "2026-11-26",
-  "2026-11-27"
+  "2026-11-27",
+  "2026-11-28"
  ],
  "top_movers": [
   {
@@ -57,56 +58,80 @@
    "title": "Nick Sirianni out before Mar 1, 2027",
    "subtitle": "Nick Sirianni",
    "first": 0.68,
-   "latest": 0.24,
-   "change": -0.44
+   "latest": 0.245,
+   "change": -0.435
   },
   {
    "ticker": "KXNFLCOACHOUT-27MAR01-DCAN",
    "title": "Dave Canales out before Mar 1, 2027",
    "subtitle": "Dave Canales",
    "first": 0.165,
-   "latest": 0.595,
-   "change": 0.43
-  },
-  {
-   "ticker": "KXNFLCOACHOUT-27MAR01-BSCHO",
-   "title": "Brian Schottenheimer out before Mar 1, 2027",
-   "subtitle": "Brian Schottenheimer",
-   "first": 0.505,
-   "latest": 0.895,
-   "change": 0.39
+   "latest": 0.585,
+   "change": 0.42
   },
   {
    "ticker": "KXNFLCOACHOUT-27MAR01-DRYA",
    "title": "DeMeco Ryans out before Mar 1, 2027",
    "subtitle": "DeMeco Ryans",
    "first": 0.105,
-   "latest": 0.425,
-   "change": 0.32
+   "latest": 0.505,
+   "change": 0.4
+  },
+  {
+   "ticker": "KXNFLCOACHOUT-27MAR01-BSCHO",
+   "title": "Brian Schottenheimer out before Mar 1, 2027",
+   "subtitle": "Brian Schottenheimer",
+   "first": 0.505,
+   "latest": 0.885,
+   "change": 0.38
   },
   {
    "ticker": "KXNFLCOACHOUT-27MAR01-RSAL",
    "title": "Robert Saleh out before Mar 1, 2027",
    "subtitle": "Robert Saleh",
    "first": 0.5,
-   "latest": 0.215,
-   "change": -0.285
+   "latest": 0.21,
+   "change": -0.29
+  },
+  {
+   "ticker": "KXNFLCOACHOUT-27MAR01-KOCO",
+   "title": "Kevin O'Connell out before Mar 1, 2027",
+   "subtitle": "Kevin O'Connell",
+   "first": 0.51,
+   "latest": 0.265,
+   "change": -0.245
+  },
+  {
+   "ticker": "KXNFLCOACHOUT-27MAR01-KMOO",
+   "title": "Kellen Moore out before Mar 1, 2027",
+   "subtitle": "Kellen Moore",
+   "first": 0.43,
+   "latest": 0.67,
+   "change": 0.24
+  },
+  {
+   "ticker": "KXNFLCOACHOUT-27MAR01-JMIN",
+   "title": "Jesse Minter out before Mar 1, 2027",
+   "subtitle": "Jesse Minter",
+   "first": 0.02,
+   "latest": 0.25,
+   "change": 0.23
   },
   {
    "ticker": "KXNFLCOACHOUT-27MAR01-JHAF",
    "title": "Jeff Hafley out before Mar 1, 2027",
    "subtitle": "Jeff Hafley",
    "first": 0.26,
-   "latest": 0.055,
-   "change": -0.205
+   "latest": 0.05,
+   "change": -0.21
   },
   {
    "ticker": "KXNFLCOACHOUT-27MAR01-DQUI",
    "title": "Dan Quinn out before Mar 1, 2027",
    "subtitle": "Dan Quinn",
    "first": 0.91,
-   "latest": 0.715,
-   "change": -0.195
+   "latest": 0.71,
+   "change": -0.2
   },
   {
    "ticker": "KXNFLSTADIUM-27MAR01TENNSTAD-Y",
@@ -121,48 +146,32 @@
    "title": "Todd Bowles out before Mar 1, 2027",
    "subtitle": "Todd Bowles",
    "first": 0.845,
-   "latest": 0.69,
-   "change": -0.155
-  },
-  {
-   "ticker": "KXNFLCOACHOUT-27MAR01-KOCO",
-   "title": "Kevin O'Connell out before Mar 1, 2027",
-   "subtitle": "Kevin O'Connell",
-   "first": 0.51,
-   "latest": 0.365,
-   "change": -0.145
+   "latest": 0.66,
+   "change": -0.185
   },
   {
    "ticker": "KXNFLCOACHOUT-27MAR01-SSTE",
    "title": "Shane Steichen out before Mar 1, 2027",
    "subtitle": "Shane Steichen",
    "first": 0.65,
-   "latest": 0.79,
-   "change": 0.14
+   "latest": 0.815,
+   "change": 0.165
   },
   {
    "ticker": "KXNFLCOACHOUT-27MAR01-AGLE",
    "title": "Aaron Glenn out before Mar 1, 2027",
    "subtitle": "Aaron Glenn",
    "first": 0.77,
-   "latest": 0.65,
-   "change": -0.12
-  },
-  {
-   "ticker": "KXNFLCOACHOUT-27MAR01-JMIN",
-   "title": "Jesse Minter out before Mar 1, 2027",
-   "subtitle": "Jesse Minter",
-   "first": 0.02,
-   "latest": 0.14,
-   "change": 0.12
+   "latest": 0.64,
+   "change": -0.13
   },
   {
    "ticker": "KXNFLCOACHOUT-27MAR01-MMCC",
    "title": "Mike McCarthy out before Mar 1, 2027",
    "subtitle": "Mike McCarthy",
    "first": 0.515,
-   "latest": 0.43,
-   "change": -0.085
+   "latest": 0.395,
+   "change": -0.12
   },
   {
    "ticker": "KXNFLCOACHOUT-27MAR01-JIHA",
@@ -173,44 +182,20 @@
    "change": 0.08
   },
   {
-   "ticker": "KXNFLCOACHOUT-27MAR01-KMOO",
-   "title": "Kellen Moore out before Mar 1, 2027",
-   "subtitle": "Kellen Moore",
-   "first": 0.43,
-   "latest": 0.48,
-   "change": 0.05
-  },
-  {
-   "ticker": "KXNFLCOACHOUT-27MAR01-MLAF",
-   "title": "Matt LaFleur out before Mar 1, 2027",
-   "subtitle": "Matt LaFleur",
-   "first": 0.115,
-   "latest": 0.16,
-   "change": 0.045
+   "ticker": "KXNFLCOACHOUT-27MAR01-ZTAY",
+   "title": "Zac Taylor out before Mar 1, 2027",
+   "subtitle": "Zac Taylor",
+   "first": 0.505,
+   "latest": 0.425,
+   "change": -0.08
   },
   {
    "ticker": "KXNFLCOACHOUT-27MAR01-SMCV",
    "title": "Sean McVay out before Mar 1, 2027",
    "subtitle": "Sean McVay",
    "first": 0.255,
-   "latest": 0.21,
-   "change": -0.045
-  },
-  {
-   "ticker": "KXNFLCOACHOUT-27MAR01-ZTAY",
-   "title": "Zac Taylor out before Mar 1, 2027",
-   "subtitle": "Zac Taylor",
-   "first": 0.505,
-   "latest": 0.46,
-   "change": -0.045
-  },
-  {
-   "ticker": "KXNFLCOACHOUT-27MAR01-DCAM",
-   "title": "Dan Campbell out before Mar 1, 2027",
-   "subtitle": "Dan Campbell",
-   "first": 0.515,
-   "latest": 0.475,
-   "change": -0.04
+   "latest": 0.18,
+   "change": -0.075
   },
   {
    "ticker": "KXNFLCOACHOUT-27MAR01-LCOE",
@@ -221,6 +206,14 @@
    "change": -0.035
   },
   {
+   "ticker": "KXNFLCOACHOUT-27MAR01-DCAM",
+   "title": "Dan Campbell out before Mar 1, 2027",
+   "subtitle": "Dan Campbell",
+   "first": 0.515,
+   "latest": 0.485,
+   "change": -0.03
+  },
+  {
    "ticker": "KXNFLCOACHOUT-27MAR01-MILA",
    "title": "Mike LaFleur out before Mar 1, 2027",
    "subtitle": "Mike LaFleur",
@@ -229,20 +222,20 @@
    "change": 0.025
   },
   {
-   "ticker": "KXNFLCOACHOUT-27MAR01-MVRA",
-   "title": "Mike Vrabel out before Mar 1, 2027",
-   "subtitle": "Mike Vrabel",
-   "first": 0.51,
-   "latest": 0.535,
-   "change": 0.025
-  },
-  {
    "ticker": "KXNFLCOACHOUT-27MAR01-TMON",
    "title": "Todd Monken out before Mar 1, 2027",
    "subtitle": "Todd Monken",
    "first": 0.515,
-   "latest": 0.495,
-   "change": -0.02
+   "latest": 0.49,
+   "change": -0.025
+  },
+  {
+   "ticker": "KXNFLCOACHOUT-27MAR01-MVRA",
+   "title": "Mike Vrabel out before Mar 1, 2027",
+   "subtitle": "Mike Vrabel",
+   "first": 0.51,
+   "latest": 0.53,
+   "change": 0.02
   }
  ],
  "markets": {
@@ -483,13 +476,20 @@
      "bid": 0.58,
      "ask": 0.72,
      "volume": 5294.83
+    },
+    {
+     "date": "2026-11-28",
+     "mid": 0.64,
+     "bid": 0.53,
+     "ask": 0.75,
+     "volume": 5294.83
     }
    ],
    "first": 0.77,
-   "latest": 0.65,
+   "latest": 0.64,
    "high": 0.875,
    "low": 0.505,
-   "change": -0.12
+   "change": -0.13
   },
   "KXNFLCOACHOUT-27MAR01-AREI": {
    "series": "KXNFLCOACHOUT",
@@ -724,6 +724,13 @@
     },
     {
      "date": "2026-11-27",
+     "mid": 0.06,
+     "bid": 0.0,
+     "ask": 0.98,
+     "volume": 171.02
+    },
+    {
+     "date": "2026-11-28",
      "mid": 0.06,
      "bid": 0.0,
      "ask": 0.98,
@@ -973,6 +980,13 @@
      "bid": 0.0,
      "ask": 0.04,
      "volume": 1988.42
+    },
+    {
+     "date": "2026-11-28",
+     "mid": 0.04,
+     "bid": 0.0,
+     "ask": 0.04,
+     "volume": 1988.42
     }
    ],
    "first": 0.04,
@@ -1218,13 +1232,20 @@
      "bid": 0.83,
      "ask": 0.96,
      "volume": 2795.62
+    },
+    {
+     "date": "2026-11-28",
+     "mid": 0.885,
+     "bid": 0.81,
+     "ask": 0.96,
+     "volume": 2855.62
     }
    ],
    "first": 0.505,
-   "latest": 0.895,
+   "latest": 0.885,
    "high": 0.895,
    "low": 0.305,
-   "change": 0.39
+   "change": 0.38
   },
   "KXNFLCOACHOUT-27MAR01-DCAM": {
    "series": "KXNFLCOACHOUT",
@@ -1463,13 +1484,20 @@
      "bid": 0.03,
      "ask": 0.92,
      "volume": 821.48
+    },
+    {
+     "date": "2026-11-28",
+     "mid": 0.485,
+     "bid": 0.02,
+     "ask": 0.95,
+     "volume": 821.48
     }
    ],
    "first": 0.515,
-   "latest": 0.475,
+   "latest": 0.485,
    "high": 0.52,
    "low": 0.03,
-   "change": -0.04
+   "change": -0.03
   },
   "KXNFLCOACHOUT-27MAR01-DCAN": {
    "series": "KXNFLCOACHOUT",
@@ -1708,13 +1736,20 @@
      "bid": 0.23,
      "ask": 0.96,
      "volume": 2050.35
+    },
+    {
+     "date": "2026-11-28",
+     "mid": 0.585,
+     "bid": 0.21,
+     "ask": 0.96,
+     "volume": 2050.35
     }
    ],
    "first": 0.165,
-   "latest": 0.595,
+   "latest": 0.585,
    "high": 0.605,
    "low": 0.165,
-   "change": 0.43
+   "change": 0.42
   },
   "KXNFLCOACHOUT-27MAR01-DQUI": {
    "series": "KXNFLCOACHOUT",
@@ -1953,13 +1988,20 @@
      "bid": 0.45,
      "ask": 0.98,
      "volume": 4039.52
+    },
+    {
+     "date": "2026-11-28",
+     "mid": 0.71,
+     "bid": 0.44,
+     "ask": 0.98,
+     "volume": 4039.52
     }
    ],
    "first": 0.91,
-   "latest": 0.715,
+   "latest": 0.71,
    "high": 0.985,
-   "low": 0.715,
-   "change": -0.195
+   "low": 0.71,
+   "change": -0.2
   },
   "KXNFLCOACHOUT-27MAR01-DRYA": {
    "series": "KXNFLCOACHOUT",
@@ -2198,13 +2240,20 @@
      "bid": 0.03,
      "ask": 0.82,
      "volume": 514.63
+    },
+    {
+     "date": "2026-11-28",
+     "mid": 0.505,
+     "bid": 0.03,
+     "ask": 0.98,
+     "volume": 514.63
     }
    ],
    "first": 0.105,
-   "latest": 0.425,
-   "high": 0.455,
+   "latest": 0.505,
+   "high": 0.505,
    "low": 0.105,
-   "change": 0.32
+   "change": 0.4
   },
   "KXNFLCOACHOUT-27MAR01-JBRA": {
    "series": "KXNFLCOACHOUT",
@@ -2439,6 +2488,13 @@
     },
     {
      "date": "2026-11-27",
+     "mid": 0.09,
+     "bid": 0.0,
+     "ask": 0.97,
+     "volume": 52.22
+    },
+    {
+     "date": "2026-11-28",
      "mid": 0.09,
      "bid": 0.0,
      "ask": 0.97,
@@ -2688,13 +2744,20 @@
      "bid": 0.02,
      "ask": 0.09,
      "volume": 940.58
+    },
+    {
+     "date": "2026-11-28",
+     "mid": 0.05,
+     "bid": 0.01,
+     "ask": 0.09,
+     "volume": 940.58
     }
    ],
    "first": 0.26,
-   "latest": 0.055,
+   "latest": 0.05,
    "high": 0.505,
-   "low": 0.055,
-   "change": -0.205
+   "low": 0.05,
+   "change": -0.21
   },
   "KXNFLCOACHOUT-27MAR01-JIHA": {
    "series": "KXNFLCOACHOUT",
@@ -2932,6 +2995,13 @@
      "mid": 0.635,
      "bid": 0.33,
      "ask": 0.94,
+     "volume": 2675.65
+    },
+    {
+     "date": "2026-11-28",
+     "mid": 0.635,
+     "bid": 0.32,
+     "ask": 0.95,
      "volume": 2675.65
     }
    ],
@@ -3178,13 +3248,20 @@
      "bid": 0.03,
      "ask": 0.25,
      "volume": 257.6
+    },
+    {
+     "date": "2026-11-28",
+     "mid": 0.25,
+     "bid": 0.0,
+     "ask": 0.25,
+     "volume": 257.6
     }
    ],
    "first": 0.02,
-   "latest": 0.14,
-   "high": 0.14,
+   "latest": 0.25,
+   "high": 0.25,
    "low": 0.02,
-   "change": 0.12
+   "change": 0.23
   },
   "KXNFLCOACHOUT-27MAR01-JOHA": {
    "series": "KXNFLCOACHOUT",
@@ -3419,6 +3496,13 @@
     },
     {
      "date": "2026-11-27",
+     "mid": 0.0,
+     "bid": 0.0,
+     "ask": 0.97,
+     "volume": 0.0
+    },
+    {
+     "date": "2026-11-28",
      "mid": 0.0,
      "bid": 0.0,
      "ask": 0.97,
@@ -3668,6 +3752,13 @@
      "bid": 0.0,
      "ask": 0.21,
      "volume": 1360.0
+    },
+    {
+     "date": "2026-11-28",
+     "mid": 0.01,
+     "bid": 0.0,
+     "ask": 0.21,
+     "volume": 1360.0
     }
    ],
    "first": 0.01,
@@ -3913,13 +4004,20 @@
      "bid": 0.14,
      "ask": 0.82,
      "volume": 245.02
+    },
+    {
+     "date": "2026-11-28",
+     "mid": 0.67,
+     "bid": 0.5,
+     "ask": 0.84,
+     "volume": 245.02
     }
    ],
    "first": 0.43,
-   "latest": 0.48,
-   "high": 0.575,
+   "latest": 0.67,
+   "high": 0.67,
    "low": 0.2,
-   "change": 0.05
+   "change": 0.24
   },
   "KXNFLCOACHOUT-27MAR01-KOCO": {
    "series": "KXNFLCOACHOUT",
@@ -4158,13 +4256,20 @@
      "bid": 0.06,
      "ask": 0.67,
      "volume": 629.41
+    },
+    {
+     "date": "2026-11-28",
+     "mid": 0.265,
+     "bid": 0.05,
+     "ask": 0.48,
+     "volume": 629.41
     }
    ],
    "first": 0.51,
-   "latest": 0.365,
+   "latest": 0.265,
    "high": 0.8,
    "low": 0.0,
-   "change": -0.145
+   "change": -0.245
   },
   "KXNFLCOACHOUT-27MAR01-KSHA": {
    "series": "KXNFLCOACHOUT",
@@ -4399,6 +4504,13 @@
     },
     {
      "date": "2026-11-27",
+     "mid": 0.01,
+     "bid": 0.0,
+     "ask": 0.1,
+     "volume": 604.69
+    },
+    {
+     "date": "2026-11-28",
      "mid": 0.01,
      "bid": 0.0,
      "ask": 0.1,
@@ -4648,6 +4760,13 @@
      "bid": 0.0,
      "ask": 0.33,
      "volume": 305.69
+    },
+    {
+     "date": "2026-11-28",
+     "mid": 0.11,
+     "bid": 0.0,
+     "ask": 0.33,
+     "volume": 305.69
     }
    ],
    "first": 0.11,
@@ -4889,6 +5008,13 @@
     },
     {
      "date": "2026-11-27",
+     "mid": 0.03,
+     "bid": 0.01,
+     "ask": 0.05,
+     "volume": 255.0
+    },
+    {
+     "date": "2026-11-28",
      "mid": 0.03,
      "bid": 0.01,
      "ask": 0.05,
@@ -5138,6 +5264,13 @@
      "bid": 0.0,
      "ask": 0.15,
      "volume": 1574.28
+    },
+    {
+     "date": "2026-11-28",
+     "mid": 0.15,
+     "bid": 0.0,
+     "ask": 0.15,
+     "volume": 1574.28
     }
    ],
    "first": 0.125,
@@ -5383,13 +5516,20 @@
      "bid": 0.14,
      "ask": 0.18,
      "volume": 21286.75
+    },
+    {
+     "date": "2026-11-28",
+     "mid": 0.115,
+     "bid": 0.09,
+     "ask": 0.14,
+     "volume": 21651.75
     }
    ],
    "first": 0.115,
-   "latest": 0.16,
+   "latest": 0.115,
    "high": 0.555,
    "low": 0.115,
-   "change": 0.045
+   "change": 0.0
   },
   "KXNFLCOACHOUT-27MAR01-MMAC": {
    "series": "KXNFLCOACHOUT",
@@ -5624,6 +5764,13 @@
     },
     {
      "date": "2026-11-27",
+     "mid": 0.01,
+     "bid": 0.0,
+     "ask": 0.08,
+     "volume": 1446.95
+    },
+    {
+     "date": "2026-11-28",
      "mid": 0.01,
      "bid": 0.0,
      "ask": 0.08,
@@ -5873,13 +6020,20 @@
      "bid": 0.08,
      "ask": 0.78,
      "volume": 6843.11
+    },
+    {
+     "date": "2026-11-28",
+     "mid": 0.395,
+     "bid": 0.15,
+     "ask": 0.64,
+     "volume": 6844.22
     }
    ],
    "first": 0.515,
-   "latest": 0.43,
+   "latest": 0.395,
    "high": 0.75,
    "low": 0.22,
-   "change": -0.085
+   "change": -0.12
   },
   "KXNFLCOACHOUT-27MAR01-MVRA": {
    "series": "KXNFLCOACHOUT",
@@ -6118,13 +6272,20 @@
      "bid": 0.14,
      "ask": 0.93,
      "volume": 94.01
+    },
+    {
+     "date": "2026-11-28",
+     "mid": 0.53,
+     "bid": 0.12,
+     "ask": 0.94,
+     "volume": 94.01
     }
    ],
    "first": 0.51,
-   "latest": 0.535,
+   "latest": 0.53,
    "high": 0.555,
    "low": 0.09,
-   "change": 0.025
+   "change": 0.02
   },
   "KXNFLCOACHOUT-27MAR01-NSIR": {
    "series": "KXNFLCOACHOUT",
@@ -6363,13 +6524,20 @@
      "bid": 0.16,
      "ask": 0.32,
      "volume": 6961.04
+    },
+    {
+     "date": "2026-11-28",
+     "mid": 0.245,
+     "bid": 0.16,
+     "ask": 0.33,
+     "volume": 6970.13
     }
    ],
    "first": 0.68,
-   "latest": 0.24,
+   "latest": 0.245,
    "high": 0.815,
    "low": 0.24,
-   "change": -0.44
+   "change": -0.435
   },
   "KXNFLCOACHOUT-27MAR01-RSAL": {
    "series": "KXNFLCOACHOUT",
@@ -6608,13 +6776,20 @@
      "bid": 0.07,
      "ask": 0.36,
      "volume": 1199.07
+    },
+    {
+     "date": "2026-11-28",
+     "mid": 0.21,
+     "bid": 0.06,
+     "ask": 0.36,
+     "volume": 1199.07
     }
    ],
    "first": 0.5,
-   "latest": 0.215,
+   "latest": 0.21,
    "high": 0.5,
    "low": 0.21,
-   "change": -0.285
+   "change": -0.29
   },
   "KXNFLCOACHOUT-27MAR01-SMCV": {
    "series": "KXNFLCOACHOUT",
@@ -6853,13 +7028,20 @@
      "bid": 0.07,
      "ask": 0.35,
      "volume": 1098.76
+    },
+    {
+     "date": "2026-11-28",
+     "mid": 0.18,
+     "bid": 0.07,
+     "ask": 0.29,
+     "volume": 1099.76
     }
    ],
    "first": 0.255,
-   "latest": 0.21,
+   "latest": 0.18,
    "high": 0.255,
-   "low": 0.205,
-   "change": -0.045
+   "low": 0.18,
+   "change": -0.075
   },
   "KXNFLCOACHOUT-27MAR01-SPAY": {
    "series": "KXNFLCOACHOUT",
@@ -7094,6 +7276,13 @@
     },
     {
      "date": "2026-11-27",
+     "mid": 0.0,
+     "bid": 0.0,
+     "ask": 0.99,
+     "volume": 0.0
+    },
+    {
+     "date": "2026-11-28",
      "mid": 0.0,
      "bid": 0.0,
      "ask": 0.99,
@@ -7343,13 +7532,20 @@
      "bid": 0.77,
      "ask": 0.81,
      "volume": 2951.46
+    },
+    {
+     "date": "2026-11-28",
+     "mid": 0.815,
+     "bid": 0.77,
+     "ask": 0.86,
+     "volume": 2951.46
     }
    ],
    "first": 0.65,
-   "latest": 0.79,
+   "latest": 0.815,
    "high": 0.845,
    "low": 0.45,
-   "change": 0.14
+   "change": 0.165
   },
   "KXNFLCOACHOUT-27MAR01-TBOW": {
    "series": "KXNFLCOACHOUT",
@@ -7588,13 +7784,20 @@
      "bid": 0.63,
      "ask": 0.75,
      "volume": 2585.61
+    },
+    {
+     "date": "2026-11-28",
+     "mid": 0.66,
+     "bid": 0.63,
+     "ask": 0.69,
+     "volume": 2592.7
     }
    ],
    "first": 0.845,
-   "latest": 0.69,
+   "latest": 0.66,
    "high": 0.875,
    "low": 0.66,
-   "change": -0.155
+   "change": -0.185
   },
   "KXNFLCOACHOUT-27MAR01-TMON": {
    "series": "KXNFLCOACHOUT",
@@ -7833,13 +8036,20 @@
      "bid": 0.02,
      "ask": 0.97,
      "volume": 974.78
+    },
+    {
+     "date": "2026-11-28",
+     "mid": 0.49,
+     "bid": 0.01,
+     "ask": 0.97,
+     "volume": 974.78
     }
    ],
    "first": 0.515,
-   "latest": 0.495,
+   "latest": 0.49,
    "high": 0.52,
-   "low": 0.495,
-   "change": -0.02
+   "low": 0.49,
+   "change": -0.025
   },
   "KXNFLCOACHOUT-27MAR01-ZTAY": {
    "series": "KXNFLCOACHOUT",
@@ -8078,13 +8288,20 @@
      "bid": 0.05,
      "ask": 0.87,
      "volume": 923.72
+    },
+    {
+     "date": "2026-11-28",
+     "mid": 0.425,
+     "bid": 0.03,
+     "ask": 0.82,
+     "volume": 923.72
     }
    ],
    "first": 0.505,
-   "latest": 0.46,
+   "latest": 0.425,
    "high": 0.51,
    "low": 0.18,
-   "change": -0.045
+   "change": -0.08
   },
   "KXNFLSTADIUM-27MAR01TENNSTAD-Y": {
    "series": "KXNFLSTADIUM",
@@ -8323,6 +8540,13 @@
      "bid": 0.33,
      "ask": 0.34,
      "volume": 3064.58
+    },
+    {
+     "date": "2026-11-28",
+     "mid": 0.335,
+     "bid": 0.33,
+     "ask": 0.34,
+     "volume": 3131.58
     }
    ],
    "first": 0.525,
