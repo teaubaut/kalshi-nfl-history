@@ -1,7 +1,7 @@
 {
  "futures": {
-  "last_updated": "2026-11-28",
-  "markets": 9935
+  "last_updated": "2026-11-29",
+  "markets": 9960
  },
  "week-07": {
   "last_updated": "2026-10-26",
@@ -20,7 +20,7 @@
   "markets": 3397
  },
  "week-104": {
-  "last_updated": "2026-11-28",
+  "last_updated": "2026-11-29",
   "markets": 1
  },
  "week-11": {
@@ -28,19 +28,19 @@
   "markets": 3978
  },
  "week-12": {
-  "last_updated": "2026-11-28",
-  "markets": 25514
+  "last_updated": "2026-11-29",
+  "markets": 28188
  },
  "week-13": {
-  "last_updated": "2026-11-28",
-  "markets": 100
+  "last_updated": "2026-11-29",
+  "markets": 338
  },
  "week-23": {
-  "last_updated": "2026-11-28",
+  "last_updated": "2026-11-29",
   "markets": 1
  },
  "week-25": {
-  "last_updated": "2026-11-28",
+  "last_updated": "2026-11-29",
   "markets": 33
  }
 }

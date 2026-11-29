@@ -1,5 +1,5 @@
 {
- "updated": "2026-11-28",
+ "updated": "2026-11-29",
  "days": [
   "2026-10-25",
   "2026-10-26",
@@ -34,18 +34,10 @@
   "2026-11-25",
   "2026-11-26",
   "2026-11-27",
-  "2026-11-28"
+  "2026-11-28",
+  "2026-11-29"
  ],
- "top_movers": [
-  {
-   "ticker": "KXNFLROLE-27FEB15TROM-Y",
-   "title": "Tony Romo to perform as an on-air analyst in a CBS NFL broadcast before Feb 15, 2027",
-   "subtitle": "Before Feb 15, 2027",
-   "first": 0.045,
-   "latest": 0.04,
-   "change": -0.005
-  }
- ],
+ "top_movers": [],
  "markets": {
   "KXNFLROLE-27FEB15TROM-Y": {
    "series": "KXNFLROLE",
@@ -291,13 +283,20 @@
      "bid": 0.01,
      "ask": 0.07,
      "volume": 5803.87
+    },
+    {
+     "date": "2026-11-29",
+     "mid": 0.045,
+     "bid": 0.01,
+     "ask": 0.08,
+     "volume": 5832.87
     }
    ],
    "first": 0.045,
-   "latest": 0.04,
+   "latest": 0.045,
    "high": 0.05,
    "low": 0.025,
-   "change": -0.005
+   "change": 0.0
   }
  }
 }
