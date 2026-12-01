@@ -1,0 +1,22 @@
+[
+ {
+  "date": "2026-12-01",
+  "captured_at": "2026-12-01T05:20:33+00:00",
+  "series": "KXNFLBUCKAIKMANSB",
+  "event_ticker": "KXNFLBUCKAIKMANSB-14FEB27BUCKAIKMAN",
+  "event_title": "Will Joe Buck and Troy Aikman call the Pro Football Championship Game together?",
+  "game_date": "2014-02-27",
+  "market_ticker": "KXNFLBUCKAIKMANSB-14FEB27BUCKAIKMAN-Y",
+  "title": "Will Joe Buck and Troy Aikman call the Pro Football Championship Game together?",
+  "subtitle": "Buck and Aikman call the game together",
+  "status": "active",
+  "yes_bid": 0.69,
+  "yes_ask": 0.77,
+  "last_price": 0.0,
+  "mid": 0.73,
+  "volume": 0.0,
+  "volume_24h": 0.0,
+  "open_interest": 0.0,
+  "close_time": "2027-02-15T04:59:00Z"
+ }
+]

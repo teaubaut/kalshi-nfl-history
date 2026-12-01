@@ -1,7 +1,11 @@
 {
  "futures": {
-  "last_updated": "2026-11-29",
-  "markets": 9960
+  "last_updated": "2026-12-01",
+  "markets": 8846
+ },
+ "preseason": {
+  "last_updated": "2026-12-01",
+  "markets": 1
  },
  "week-07": {
   "last_updated": "2026-10-26",
@@ -20,7 +24,7 @@
   "markets": 3397
  },
  "week-104": {
-  "last_updated": "2026-11-29",
+  "last_updated": "2026-12-01",
   "markets": 1
  },
  "week-11": {
@@ -32,15 +36,19 @@
   "markets": 28188
  },
  "week-13": {
-  "last_updated": "2026-11-29",
-  "markets": 338
+  "last_updated": "2026-12-01",
+  "markets": 2203
+ },
+ "week-14": {
+  "last_updated": "2026-12-01",
+  "markets": 43
  },
  "week-23": {
-  "last_updated": "2026-11-29",
+  "last_updated": "2026-12-01",
   "markets": 1
  },
  "week-25": {
-  "last_updated": "2026-11-29",
+  "last_updated": "2026-12-01",
   "markets": 33
  }
 }
