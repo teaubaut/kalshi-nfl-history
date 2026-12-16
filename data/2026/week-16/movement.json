@@ -1,0 +1,870 @@
+{
+ "updated": "2026-12-16",
+ "days": [
+  "2026-12-16"
+ ],
+ "top_movers": [],
+ "markets": {
+  "KXNFLDELAY-26DEC24HOUPHI-Y": {
+   "series": "KXNFLDELAY",
+   "event": "Houston vs Philadelphia: Weather Delay",
+   "game_date": "2026-12-24",
+   "title": "Houston vs Philadelphia game to be delayed due to weather",
+   "subtitle": "Game to be delayed due to weather",
+   "path": [
+    {
+     "date": "2026-12-16",
+     "mid": 0.03,
+     "bid": 0.01,
+     "ask": 0.05,
+     "volume": 0.0
+    }
+   ],
+   "first": 0.03,
+   "latest": 0.03,
+   "high": 0.03,
+   "low": 0.03,
+   "change": 0.0
+  },
+  "KXNFLDELAY-26DEC25BUFDEN-Y": {
+   "series": "KXNFLDELAY",
+   "event": "Buffalo vs Denver: Weather Delay",
+   "game_date": "2026-12-25",
+   "title": "Buffalo vs Denver game to be delayed due to weather",
+   "subtitle": "Game to be delayed due to weather",
+   "path": [
+    {
+     "date": "2026-12-16",
+     "mid": 0.03,
+     "bid": 0.01,
+     "ask": 0.05,
+     "volume": 0.0
+    }
+   ],
+   "first": 0.03,
+   "latest": 0.03,
+   "high": 0.03,
+   "low": 0.03,
+   "change": 0.0
+  },
+  "KXNFLDELAY-26DEC25GBCHI-Y": {
+   "series": "KXNFLDELAY",
+   "event": "Green Bay vs Chicago: Weather Delay",
+   "game_date": "2026-12-25",
+   "title": "Green Bay vs Chicago game to be delayed due to weather",
+   "subtitle": "Game to be delayed due to weather",
+   "path": [
+    {
+     "date": "2026-12-16",
+     "mid": 0.03,
+     "bid": 0.01,
+     "ask": 0.05,
+     "volume": 0.0
+    }
+   ],
+   "first": 0.03,
+   "latest": 0.03,
+   "high": 0.03,
+   "low": 0.03,
+   "change": 0.0
+  },
+  "KXNFLDELAY-26DEC25LARSEA-Y": {
+   "series": "KXNFLDELAY",
+   "event": "Los Angeles R vs Seattle: Weather Delay",
+   "game_date": "2026-12-25",
+   "title": "Los Angeles R vs Seattle game to be delayed due to weather",
+   "subtitle": "Game to be delayed due to weather",
+   "path": [
+    {
+     "date": "2026-12-16",
+     "mid": 0.03,
+     "bid": 0.01,
+     "ask": 0.05,
+     "volume": 9.37
+    }
+   ],
+   "first": 0.03,
+   "latest": 0.03,
+   "high": 0.03,
+   "low": 0.03,
+   "change": 0.0
+  },
+  "KXNFLDELAY-26DEC27CARPIT-Y": {
+   "series": "KXNFLDELAY",
+   "event": "Carolina vs Pittsburgh: Weather Delay",
+   "game_date": "2026-12-27",
+   "title": "Carolina vs Pittsburgh game to be delayed due to weather",
+   "subtitle": "Game to be delayed due to weather",
+   "path": [
+    {
+     "date": "2026-12-16",
+     "mid": 0.03,
+     "bid": 0.01,
+     "ask": 0.05,
+     "volume": 0.0
+    }
+   ],
+   "first": 0.03,
+   "latest": 0.03,
+   "high": 0.03,
+   "low": 0.03,
+   "change": 0.0
+  },
+  "KXNFLDELAY-26DEC27CLEBAL-Y": {
+   "series": "KXNFLDELAY",
+   "event": "Cleveland vs Baltimore: Weather Delay",
+   "game_date": "2026-12-27",
+   "title": "Cleveland vs Baltimore game to be delayed due to weather",
+   "subtitle": "Game to be delayed due to weather",
+   "path": [
+    {
+     "date": "2026-12-16",
+     "mid": 0.03,
+     "bid": 0.01,
+     "ask": 0.05,
+     "volume": 0.0
+    }
+   ],
+   "first": 0.03,
+   "latest": 0.03,
+   "high": 0.03,
+   "low": 0.03,
+   "change": 0.0
+  },
+  "KXNFLDELAY-26DEC27LACMIA-Y": {
+   "series": "KXNFLDELAY",
+   "event": "Los Angeles C vs Miami: Weather Delay",
+   "game_date": "2026-12-27",
+   "title": "Los Angeles C vs Miami game to be delayed due to weather",
+   "subtitle": "Game to be delayed due to weather",
+   "path": [
+    {
+     "date": "2026-12-16",
+     "mid": 0.03,
+     "bid": 0.01,
+     "ask": 0.05,
+     "volume": 0.0
+    }
+   ],
+   "first": 0.03,
+   "latest": 0.03,
+   "high": 0.03,
+   "low": 0.03,
+   "change": 0.0
+  },
+  "KXNFLDELAY-26DEC27NENYJ-Y": {
+   "series": "KXNFLDELAY",
+   "event": "New England vs New York J: Weather Delay",
+   "game_date": "2026-12-27",
+   "title": "New England vs New York J game to be delayed due to weather",
+   "subtitle": "Game to be delayed due to weather",
+   "path": [
+    {
+     "date": "2026-12-16",
+     "mid": 0.03,
+     "bid": 0.01,
+     "ask": 0.05,
+     "volume": 0.0
+    }
+   ],
+   "first": 0.03,
+   "latest": 0.03,
+   "high": 0.03,
+   "low": 0.03,
+   "change": 0.0
+  },
+  "KXNFLDELAY-26DEC27SFKC-Y": {
+   "series": "KXNFLDELAY",
+   "event": "San Francisco vs Kansas City: Weather Delay",
+   "game_date": "2026-12-27",
+   "title": "San Francisco vs Kansas City game to be delayed due to weather",
+   "subtitle": "Game to be delayed due to weather",
+   "path": [
+    {
+     "date": "2026-12-16",
+     "mid": 0.03,
+     "bid": 0.01,
+     "ask": 0.05,
+     "volume": 0.0
+    }
+   ],
+   "first": 0.03,
+   "latest": 0.03,
+   "high": 0.03,
+   "low": 0.03,
+   "change": 0.0
+  },
+  "KXNFLGAME-26DEC24HOUPHI-HOU": {
+   "series": "KXNFLGAME",
+   "event": "Houston vs Philadelphia",
+   "game_date": "2026-12-24",
+   "title": "Houston wins",
+   "subtitle": "Houston",
+   "path": [
+    {
+     "date": "2026-12-16",
+     "mid": 0.725,
+     "bid": 0.72,
+     "ask": 0.73,
+     "volume": 1635.17
+    }
+   ],
+   "first": 0.725,
+   "latest": 0.725,
+   "high": 0.725,
+   "low": 0.725,
+   "change": 0.0
+  },
+  "KXNFLGAME-26DEC24HOUPHI-PHI": {
+   "series": "KXNFLGAME",
+   "event": "Houston vs Philadelphia",
+   "game_date": "2026-12-24",
+   "title": "Philadelphia wins",
+   "subtitle": "Philadelphia",
+   "path": [
+    {
+     "date": "2026-12-16",
+     "mid": 0.28,
+     "bid": 0.27,
+     "ask": 0.29,
+     "volume": 961.74
+    }
+   ],
+   "first": 0.28,
+   "latest": 0.28,
+   "high": 0.28,
+   "low": 0.28,
+   "change": 0.0
+  },
+  "KXNFLGAME-26DEC25BUFDEN-BUF": {
+   "series": "KXNFLGAME",
+   "event": "Buffalo vs Denver",
+   "game_date": "2026-12-25",
+   "title": "Buffalo wins",
+   "subtitle": "Buffalo",
+   "path": [
+    {
+     "date": "2026-12-16",
+     "mid": 0.58,
+     "bid": 0.57,
+     "ask": 0.59,
+     "volume": 1019.49
+    }
+   ],
+   "first": 0.58,
+   "latest": 0.58,
+   "high": 0.58,
+   "low": 0.58,
+   "change": 0.0
+  },
+  "KXNFLGAME-26DEC25BUFDEN-DEN": {
+   "series": "KXNFLGAME",
+   "event": "Buffalo vs Denver",
+   "game_date": "2026-12-25",
+   "title": "Denver wins",
+   "subtitle": "Denver",
+   "path": [
+    {
+     "date": "2026-12-16",
+     "mid": 0.42,
+     "bid": 0.41,
+     "ask": 0.43,
+     "volume": 838.72
+    }
+   ],
+   "first": 0.42,
+   "latest": 0.42,
+   "high": 0.42,
+   "low": 0.42,
+   "change": 0.0
+  },
+  "KXNFLGAME-26DEC25GBCHI-CHI": {
+   "series": "KXNFLGAME",
+   "event": "Green Bay vs Chicago",
+   "game_date": "2026-12-25",
+   "title": "Chicago wins",
+   "subtitle": "Chicago",
+   "path": [
+    {
+     "date": "2026-12-16",
+     "mid": 0.685,
+     "bid": 0.68,
+     "ask": 0.69,
+     "volume": 1835.57
+    }
+   ],
+   "first": 0.685,
+   "latest": 0.685,
+   "high": 0.685,
+   "low": 0.685,
+   "change": 0.0
+  },
+  "KXNFLGAME-26DEC25GBCHI-GB": {
+   "series": "KXNFLGAME",
+   "event": "Green Bay vs Chicago",
+   "game_date": "2026-12-25",
+   "title": "Green Bay wins",
+   "subtitle": "Green Bay",
+   "path": [
+    {
+     "date": "2026-12-16",
+     "mid": 0.315,
+     "bid": 0.31,
+     "ask": 0.32,
+     "volume": 1396.48
+    }
+   ],
+   "first": 0.315,
+   "latest": 0.315,
+   "high": 0.315,
+   "low": 0.315,
+   "change": 0.0
+  },
+  "KXNFLGAME-26DEC25LARSEA-LAR": {
+   "series": "KXNFLGAME",
+   "event": "Los Angeles R vs Seattle",
+   "game_date": "2026-12-25",
+   "title": "Los Angeles R wins",
+   "subtitle": "Los Angeles R",
+   "path": [
+    {
+     "date": "2026-12-16",
+     "mid": 0.345,
+     "bid": 0.34,
+     "ask": 0.35,
+     "volume": 754.05
+    }
+   ],
+   "first": 0.345,
+   "latest": 0.345,
+   "high": 0.345,
+   "low": 0.345,
+   "change": 0.0
+  },
+  "KXNFLGAME-26DEC25LARSEA-SEA": {
+   "series": "KXNFLGAME",
+   "event": "Los Angeles R vs Seattle",
+   "game_date": "2026-12-25",
+   "title": "Seattle wins",
+   "subtitle": "Seattle",
+   "path": [
+    {
+     "date": "2026-12-16",
+     "mid": 0.655,
+     "bid": 0.65,
+     "ask": 0.66,
+     "volume": 616.83
+    }
+   ],
+   "first": 0.655,
+   "latest": 0.655,
+   "high": 0.655,
+   "low": 0.655,
+   "change": 0.0
+  },
+  "KXNFLGAME-26DEC26CININD-CIN": {
+   "series": "KXNFLGAME",
+   "event": "Cincinnati vs Indianapolis",
+   "game_date": "2026-12-26",
+   "title": "Cincinnati wins",
+   "subtitle": "Cincinnati",
+   "path": [
+    {
+     "date": "2026-12-16",
+     "mid": 0.815,
+     "bid": 0.81,
+     "ask": 0.82,
+     "volume": 994.02
+    }
+   ],
+   "first": 0.815,
+   "latest": 0.815,
+   "high": 0.815,
+   "low": 0.815,
+   "change": 0.0
+  },
+  "KXNFLGAME-26DEC26CININD-IND": {
+   "series": "KXNFLGAME",
+   "event": "Cincinnati vs Indianapolis",
+   "game_date": "2026-12-26",
+   "title": "Indianapolis wins",
+   "subtitle": "Indianapolis",
+   "path": [
+    {
+     "date": "2026-12-16",
+     "mid": 0.195,
+     "bid": 0.19,
+     "ask": 0.2,
+     "volume": 293.56
+    }
+   ],
+   "first": 0.195,
+   "latest": 0.195,
+   "high": 0.195,
+   "low": 0.195,
+   "change": 0.0
+  },
+  "KXNFLGAME-26DEC26WASMIN-MIN": {
+   "series": "KXNFLGAME",
+   "event": "Washington vs Minnesota",
+   "game_date": "2026-12-26",
+   "title": "Minnesota wins",
+   "subtitle": "Minnesota",
+   "path": [
+    {
+     "date": "2026-12-16",
+     "mid": 0.71,
+     "bid": 0.7,
+     "ask": 0.72,
+     "volume": 66.24
+    }
+   ],
+   "first": 0.71,
+   "latest": 0.71,
+   "high": 0.71,
+   "low": 0.71,
+   "change": 0.0
+  },
+  "KXNFLGAME-26DEC26WASMIN-WAS": {
+   "series": "KXNFLGAME",
+   "event": "Washington vs Minnesota",
+   "game_date": "2026-12-26",
+   "title": "Washington wins",
+   "subtitle": "Washington",
+   "path": [
+    {
+     "date": "2026-12-16",
+     "mid": 0.29,
+     "bid": 0.28,
+     "ask": 0.3,
+     "volume": 303.17
+    }
+   ],
+   "first": 0.29,
+   "latest": 0.29,
+   "high": 0.29,
+   "low": 0.29,
+   "change": 0.0
+  },
+  "KXNFLGAME-26DEC27ARINO-ARI": {
+   "series": "KXNFLGAME",
+   "event": "Arizona vs New Orleans",
+   "game_date": "2026-12-27",
+   "title": "Arizona wins",
+   "subtitle": "Arizona",
+   "path": [
+    {
+     "date": "2026-12-16",
+     "mid": 0.39,
+     "bid": 0.38,
+     "ask": 0.4,
+     "volume": 127.86
+    }
+   ],
+   "first": 0.39,
+   "latest": 0.39,
+   "high": 0.39,
+   "low": 0.39,
+   "change": 0.0
+  },
+  "KXNFLGAME-26DEC27ARINO-NO": {
+   "series": "KXNFLGAME",
+   "event": "Arizona vs New Orleans",
+   "game_date": "2026-12-27",
+   "title": "New Orleans wins",
+   "subtitle": "New Orleans",
+   "path": [
+    {
+     "date": "2026-12-16",
+     "mid": 0.61,
+     "bid": 0.6,
+     "ask": 0.62,
+     "volume": 93.69
+    }
+   ],
+   "first": 0.61,
+   "latest": 0.61,
+   "high": 0.61,
+   "low": 0.61,
+   "change": 0.0
+  },
+  "KXNFLGAME-26DEC27CARPIT-CAR": {
+   "series": "KXNFLGAME",
+   "event": "Carolina vs Pittsburgh",
+   "game_date": "2026-12-27",
+   "title": "Carolina wins",
+   "subtitle": "Carolina",
+   "path": [
+    {
+     "date": "2026-12-16",
+     "mid": 0.455,
+     "bid": 0.45,
+     "ask": 0.46,
+     "volume": 386.8
+    }
+   ],
+   "first": 0.455,
+   "latest": 0.455,
+   "high": 0.455,
+   "low": 0.455,
+   "change": 0.0
+  },
+  "KXNFLGAME-26DEC27CARPIT-PIT": {
+   "series": "KXNFLGAME",
+   "event": "Carolina vs Pittsburgh",
+   "game_date": "2026-12-27",
+   "title": "Pittsburgh wins",
+   "subtitle": "Pittsburgh",
+   "path": [
+    {
+     "date": "2026-12-16",
+     "mid": 0.55,
+     "bid": 0.54,
+     "ask": 0.56,
+     "volume": 21.18
+    }
+   ],
+   "first": 0.55,
+   "latest": 0.55,
+   "high": 0.55,
+   "low": 0.55,
+   "change": 0.0
+  },
+  "KXNFLGAME-26DEC27CLEBAL-BAL": {
+   "series": "KXNFLGAME",
+   "event": "Cleveland vs Baltimore",
+   "game_date": "2026-12-27",
+   "title": "Baltimore wins",
+   "subtitle": "Baltimore",
+   "path": [
+    {
+     "date": "2026-12-16",
+     "mid": 0.535,
+     "bid": 0.53,
+     "ask": 0.54,
+     "volume": 0.0
+    }
+   ],
+   "first": 0.535,
+   "latest": 0.535,
+   "high": 0.535,
+   "low": 0.535,
+   "change": 0.0
+  },
+  "KXNFLGAME-26DEC27CLEBAL-CLE": {
+   "series": "KXNFLGAME",
+   "event": "Cleveland vs Baltimore",
+   "game_date": "2026-12-27",
+   "title": "Cleveland wins",
+   "subtitle": "Cleveland",
+   "path": [
+    {
+     "date": "2026-12-16",
+     "mid": 0.465,
+     "bid": 0.46,
+     "ask": 0.47,
+     "volume": 335.8
+    }
+   ],
+   "first": 0.465,
+   "latest": 0.465,
+   "high": 0.465,
+   "low": 0.465,
+   "change": 0.0
+  },
+  "KXNFLGAME-26DEC27JACDAL-DAL": {
+   "series": "KXNFLGAME",
+   "event": "Jacksonville vs Dallas",
+   "game_date": "2026-12-27",
+   "title": "Dallas wins",
+   "subtitle": "Dallas",
+   "path": [
+    {
+     "date": "2026-12-16",
+     "mid": 0.38,
+     "bid": 0.37,
+     "ask": 0.39,
+     "volume": 25.59
+    }
+   ],
+   "first": 0.38,
+   "latest": 0.38,
+   "high": 0.38,
+   "low": 0.38,
+   "change": 0.0
+  },
+  "KXNFLGAME-26DEC27JACDAL-JAC": {
+   "series": "KXNFLGAME",
+   "event": "Jacksonville vs Dallas",
+   "game_date": "2026-12-27",
+   "title": "Jacksonville wins",
+   "subtitle": "Jacksonville",
+   "path": [
+    {
+     "date": "2026-12-16",
+     "mid": 0.625,
+     "bid": 0.62,
+     "ask": 0.63,
+     "volume": 579.88
+    }
+   ],
+   "first": 0.625,
+   "latest": 0.625,
+   "high": 0.625,
+   "low": 0.625,
+   "change": 0.0
+  },
+  "KXNFLGAME-26DEC27LACMIA-LAC": {
+   "series": "KXNFLGAME",
+   "event": "Los Angeles C vs Miami",
+   "game_date": "2026-12-27",
+   "title": "Los Angeles C wins",
+   "subtitle": "Los Angeles C",
+   "path": [
+    {
+     "date": "2026-12-16",
+     "mid": 0.625,
+     "bid": 0.62,
+     "ask": 0.63,
+     "volume": 420.84
+    }
+   ],
+   "first": 0.625,
+   "latest": 0.625,
+   "high": 0.625,
+   "low": 0.625,
+   "change": 0.0
+  },
+  "KXNFLGAME-26DEC27LACMIA-MIA": {
+   "series": "KXNFLGAME",
+   "event": "Los Angeles C vs Miami",
+   "game_date": "2026-12-27",
+   "title": "Miami wins",
+   "subtitle": "Miami",
+   "path": [
+    {
+     "date": "2026-12-16",
+     "mid": 0.38,
+     "bid": 0.37,
+     "ask": 0.39,
+     "volume": 85.0
+    }
+   ],
+   "first": 0.38,
+   "latest": 0.38,
+   "high": 0.38,
+   "low": 0.38,
+   "change": 0.0
+  },
+  "KXNFLGAME-26DEC27NENYJ-NE": {
+   "series": "KXNFLGAME",
+   "event": "New England vs New York J",
+   "game_date": "2026-12-27",
+   "title": "New England wins",
+   "subtitle": "New England",
+   "path": [
+    {
+     "date": "2026-12-16",
+     "mid": 0.455,
+     "bid": 0.45,
+     "ask": 0.46,
+     "volume": 1010.72
+    }
+   ],
+   "first": 0.455,
+   "latest": 0.455,
+   "high": 0.455,
+   "low": 0.455,
+   "change": 0.0
+  },
+  "KXNFLGAME-26DEC27NENYJ-NYJ": {
+   "series": "KXNFLGAME",
+   "event": "New England vs New York J",
+   "game_date": "2026-12-27",
+   "title": "New York J wins",
+   "subtitle": "New York J",
+   "path": [
+    {
+     "date": "2026-12-16",
+     "mid": 0.555,
+     "bid": 0.55,
+     "ask": 0.56,
+     "volume": 33.41
+    }
+   ],
+   "first": 0.555,
+   "latest": 0.555,
+   "high": 0.555,
+   "low": 0.555,
+   "change": 0.0
+  },
+  "KXNFLGAME-26DEC27SFKC-KC": {
+   "series": "KXNFLGAME",
+   "event": "San Francisco vs Kansas City",
+   "game_date": "2026-12-27",
+   "title": "Kansas City wins",
+   "subtitle": "Kansas City",
+   "path": [
+    {
+     "date": "2026-12-16",
+     "mid": 0.425,
+     "bid": 0.42,
+     "ask": 0.43,
+     "volume": 793.41
+    }
+   ],
+   "first": 0.425,
+   "latest": 0.425,
+   "high": 0.425,
+   "low": 0.425,
+   "change": 0.0
+  },
+  "KXNFLGAME-26DEC27SFKC-SF": {
+   "series": "KXNFLGAME",
+   "event": "San Francisco vs Kansas City",
+   "game_date": "2026-12-27",
+   "title": "San Francisco wins",
+   "subtitle": "San Francisco",
+   "path": [
+    {
+     "date": "2026-12-16",
+     "mid": 0.58,
+     "bid": 0.57,
+     "ask": 0.59,
+     "volume": 3433.94
+    }
+   ],
+   "first": 0.58,
+   "latest": 0.58,
+   "high": 0.58,
+   "low": 0.58,
+   "change": 0.0
+  },
+  "KXNFLGAME-26DEC27TBATL-ATL": {
+   "series": "KXNFLGAME",
+   "event": "Tampa Bay vs Atlanta",
+   "game_date": "2026-12-27",
+   "title": "Atlanta wins",
+   "subtitle": "Atlanta",
+   "path": [
+    {
+     "date": "2026-12-16",
+     "mid": 0.36,
+     "bid": 0.35,
+     "ask": 0.37,
+     "volume": 6.32
+    }
+   ],
+   "first": 0.36,
+   "latest": 0.36,
+   "high": 0.36,
+   "low": 0.36,
+   "change": 0.0
+  },
+  "KXNFLGAME-26DEC27TBATL-TB": {
+   "series": "KXNFLGAME",
+   "event": "Tampa Bay vs Atlanta",
+   "game_date": "2026-12-27",
+   "title": "Tampa Bay wins",
+   "subtitle": "Tampa Bay",
+   "path": [
+    {
+     "date": "2026-12-16",
+     "mid": 0.64,
+     "bid": 0.63,
+     "ask": 0.65,
+     "volume": 380.92
+    }
+   ],
+   "first": 0.64,
+   "latest": 0.64,
+   "high": 0.64,
+   "low": 0.64,
+   "change": 0.0
+  },
+  "KXNFLGAME-26DEC27TENLV-LV": {
+   "series": "KXNFLGAME",
+   "event": "Tennessee vs Las Vegas",
+   "game_date": "2026-12-27",
+   "title": "Las Vegas wins",
+   "subtitle": "Las Vegas",
+   "path": [
+    {
+     "date": "2026-12-16",
+     "mid": 0.57,
+     "bid": 0.56,
+     "ask": 0.58,
+     "volume": 0.0
+    }
+   ],
+   "first": 0.57,
+   "latest": 0.57,
+   "high": 0.57,
+   "low": 0.57,
+   "change": 0.0
+  },
+  "KXNFLGAME-26DEC27TENLV-TEN": {
+   "series": "KXNFLGAME",
+   "event": "Tennessee vs Las Vegas",
+   "game_date": "2026-12-27",
+   "title": "Tennessee wins",
+   "subtitle": "Tennessee",
+   "path": [
+    {
+     "date": "2026-12-16",
+     "mid": 0.43,
+     "bid": 0.42,
+     "ask": 0.44,
+     "volume": 97.17
+    }
+   ],
+   "first": 0.43,
+   "latest": 0.43,
+   "high": 0.43,
+   "low": 0.43,
+   "change": 0.0
+  },
+  "KXNFLGAME-26DEC28NYGDET-DET": {
+   "series": "KXNFLGAME",
+   "event": "New York G vs Detroit",
+   "game_date": "2026-12-28",
+   "title": "Detroit wins",
+   "subtitle": "Detroit",
+   "path": [
+    {
+     "date": "2026-12-16",
+     "mid": 0.725,
+     "bid": 0.72,
+     "ask": 0.73,
+     "volume": 139.02
+    }
+   ],
+   "first": 0.725,
+   "latest": 0.725,
+   "high": 0.725,
+   "low": 0.725,
+   "change": 0.0
+  },
+  "KXNFLGAME-26DEC28NYGDET-NYG": {
+   "series": "KXNFLGAME",
+   "event": "New York G vs Detroit",
+   "game_date": "2026-12-28",
+   "title": "New York G wins",
+   "subtitle": "New York G",
+   "path": [
+    {
+     "date": "2026-12-16",
+     "mid": 0.27,
+     "bid": 0.26,
+     "ask": 0.28,
+     "volume": 133.01
+    }
+   ],
+   "first": 0.27,
+   "latest": 0.27,
+   "high": 0.27,
+   "low": 0.27,
+   "change": 0.0
+  }
+ }
+}
