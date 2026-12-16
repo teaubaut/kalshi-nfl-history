@@ -206,7 +206,7 @@
      "mid": 0.73,
      "bid": 0.72,
      "ask": 0.74,
-     "volume": 2990.91
+     "volume": 3099.68
     }
    ],
    "first": 0.73,
@@ -224,16 +224,16 @@
    "path": [
     {
      "date": "2026-12-16",
-     "mid": 0.27,
-     "bid": 0.26,
+     "mid": 0.265,
+     "bid": 0.25,
      "ask": 0.28,
-     "volume": 1207.71
+     "volume": 1392.69
     }
    ],
-   "first": 0.27,
-   "latest": 0.27,
-   "high": 0.27,
-   "low": 0.27,
+   "first": 0.265,
+   "latest": 0.265,
+   "high": 0.265,
+   "low": 0.265,
    "change": 0.0
   },
   "KXNFLGAME-26DEC25BUFDEN-BUF": {
@@ -245,16 +245,16 @@
    "path": [
     {
      "date": "2026-12-16",
-     "mid": 0.59,
-     "bid": 0.58,
+     "mid": 0.595,
+     "bid": 0.59,
      "ask": 0.6,
-     "volume": 5078.22
+     "volume": 6037.75
     }
    ],
-   "first": 0.59,
-   "latest": 0.59,
-   "high": 0.59,
-   "low": 0.59,
+   "first": 0.595,
+   "latest": 0.595,
+   "high": 0.595,
+   "low": 0.595,
    "change": 0.0
   },
   "KXNFLGAME-26DEC25BUFDEN-DEN": {
@@ -266,16 +266,16 @@
    "path": [
     {
      "date": "2026-12-16",
-     "mid": 0.41,
-     "bid": 0.4,
+     "mid": 0.415,
+     "bid": 0.41,
      "ask": 0.42,
-     "volume": 1068.6
+     "volume": 2804.54
     }
    ],
-   "first": 0.41,
-   "latest": 0.41,
-   "high": 0.41,
-   "low": 0.41,
+   "first": 0.415,
+   "latest": 0.415,
+   "high": 0.415,
+   "low": 0.415,
    "change": 0.0
   },
   "KXNFLGAME-26DEC25GBCHI-CHI": {
@@ -287,16 +287,16 @@
    "path": [
     {
      "date": "2026-12-16",
-     "mid": 0.685,
-     "bid": 0.68,
-     "ask": 0.69,
-     "volume": 2564.92
+     "mid": 0.695,
+     "bid": 0.69,
+     "ask": 0.7,
+     "volume": 3947.24
     }
    ],
-   "first": 0.685,
-   "latest": 0.685,
-   "high": 0.685,
-   "low": 0.685,
+   "first": 0.695,
+   "latest": 0.695,
+   "high": 0.695,
+   "low": 0.695,
    "change": 0.0
   },
   "KXNFLGAME-26DEC25GBCHI-GB": {
@@ -308,16 +308,16 @@
    "path": [
     {
      "date": "2026-12-16",
-     "mid": 0.32,
+     "mid": 0.315,
      "bid": 0.31,
-     "ask": 0.33,
-     "volume": 3416.59
+     "ask": 0.32,
+     "volume": 6036.48
     }
    ],
-   "first": 0.32,
-   "latest": 0.32,
-   "high": 0.32,
-   "low": 0.32,
+   "first": 0.315,
+   "latest": 0.315,
+   "high": 0.315,
+   "low": 0.315,
    "change": 0.0
   },
   "KXNFLGAME-26DEC25LARSEA-LAR": {
@@ -329,16 +329,16 @@
    "path": [
     {
      "date": "2026-12-16",
-     "mid": 0.345,
-     "bid": 0.34,
-     "ask": 0.35,
-     "volume": 829.9
+     "mid": 0.315,
+     "bid": 0.31,
+     "ask": 0.32,
+     "volume": 1142.66
     }
    ],
-   "first": 0.345,
-   "latest": 0.345,
-   "high": 0.345,
-   "low": 0.345,
+   "first": 0.315,
+   "latest": 0.315,
+   "high": 0.315,
+   "low": 0.315,
    "change": 0.0
   },
   "KXNFLGAME-26DEC25LARSEA-SEA": {
@@ -350,16 +350,16 @@
    "path": [
     {
      "date": "2026-12-16",
-     "mid": 0.67,
-     "bid": 0.66,
-     "ask": 0.68,
-     "volume": 1252.41
+     "mid": 0.685,
+     "bid": 0.68,
+     "ask": 0.69,
+     "volume": 1941.22
     }
    ],
-   "first": 0.67,
-   "latest": 0.67,
-   "high": 0.67,
-   "low": 0.67,
+   "first": 0.685,
+   "latest": 0.685,
+   "high": 0.685,
+   "low": 0.685,
    "change": 0.0
   },
   "KXNFLGAME-26DEC26CININD-CIN": {
@@ -371,16 +371,16 @@
    "path": [
     {
      "date": "2026-12-16",
-     "mid": 0.815,
-     "bid": 0.81,
+     "mid": 0.805,
+     "bid": 0.79,
      "ask": 0.82,
-     "volume": 1056.62
+     "volume": 1061.42
     }
    ],
-   "first": 0.815,
-   "latest": 0.815,
-   "high": 0.815,
-   "low": 0.815,
+   "first": 0.805,
+   "latest": 0.805,
+   "high": 0.805,
+   "low": 0.805,
    "change": 0.0
   },
   "KXNFLGAME-26DEC26CININD-IND": {
@@ -395,7 +395,7 @@
      "mid": 0.19,
      "bid": 0.18,
      "ask": 0.2,
-     "volume": 316.24
+     "volume": 575.91
     }
    ],
    "first": 0.19,
@@ -416,7 +416,7 @@
      "mid": 0.71,
      "bid": 0.7,
      "ask": 0.72,
-     "volume": 381.7
+     "volume": 521.55
     }
    ],
    "first": 0.71,
@@ -437,7 +437,7 @@
      "mid": 0.29,
      "bid": 0.28,
      "ask": 0.3,
-     "volume": 324.71
+     "volume": 347.27
     }
    ],
    "first": 0.29,
@@ -455,16 +455,16 @@
    "path": [
     {
      "date": "2026-12-16",
-     "mid": 0.39,
-     "bid": 0.38,
-     "ask": 0.4,
-     "volume": 146.9
+     "mid": 0.4,
+     "bid": 0.39,
+     "ask": 0.41,
+     "volume": 198.32
     }
    ],
-   "first": 0.39,
-   "latest": 0.39,
-   "high": 0.39,
-   "low": 0.39,
+   "first": 0.4,
+   "latest": 0.4,
+   "high": 0.4,
+   "low": 0.4,
    "change": 0.0
   },
   "KXNFLGAME-26DEC27ARINO-NO": {
@@ -476,16 +476,16 @@
    "path": [
     {
      "date": "2026-12-16",
-     "mid": 0.61,
-     "bid": 0.6,
-     "ask": 0.62,
-     "volume": 96.81
+     "mid": 0.6,
+     "bid": 0.59,
+     "ask": 0.61,
+     "volume": 101.59
     }
    ],
-   "first": 0.61,
-   "latest": 0.61,
-   "high": 0.61,
-   "low": 0.61,
+   "first": 0.6,
+   "latest": 0.6,
+   "high": 0.6,
+   "low": 0.6,
    "change": 0.0
   },
   "KXNFLGAME-26DEC27CARPIT-CAR": {
@@ -500,7 +500,7 @@
      "mid": 0.46,
      "bid": 0.45,
      "ask": 0.47,
-     "volume": 459.23
+     "volume": 481.28
     }
    ],
    "first": 0.46,
@@ -521,7 +521,7 @@
      "mid": 0.54,
      "bid": 0.53,
      "ask": 0.55,
-     "volume": 45.77
+     "volume": 56.42
     }
    ],
    "first": 0.54,
@@ -542,7 +542,7 @@
      "mid": 0.525,
      "bid": 0.52,
      "ask": 0.53,
-     "volume": 17.84
+     "volume": 23.48
     }
    ],
    "first": 0.525,
@@ -563,7 +563,7 @@
      "mid": 0.475,
      "bid": 0.47,
      "ask": 0.48,
-     "volume": 649.55
+     "volume": 798.71
     }
    ],
    "first": 0.475,
@@ -584,7 +584,7 @@
      "mid": 0.375,
      "bid": 0.37,
      "ask": 0.38,
-     "volume": 25.59
+     "volume": 171.86
     }
    ],
    "first": 0.375,
@@ -605,7 +605,7 @@
      "mid": 0.63,
      "bid": 0.62,
      "ask": 0.64,
-     "volume": 947.59
+     "volume": 993.06
     }
    ],
    "first": 0.63,
@@ -626,7 +626,7 @@
      "mid": 0.625,
      "bid": 0.62,
      "ask": 0.63,
-     "volume": 441.63
+     "volume": 455.33
     }
    ],
    "first": 0.625,
@@ -647,7 +647,7 @@
      "mid": 0.38,
      "bid": 0.37,
      "ask": 0.39,
-     "volume": 112.03
+     "volume": 114.48
     }
    ],
    "first": 0.38,
@@ -668,7 +668,7 @@
      "mid": 0.455,
      "bid": 0.45,
      "ask": 0.46,
-     "volume": 1093.54
+     "volume": 1313.57
     }
    ],
    "first": 0.455,
@@ -686,16 +686,16 @@
    "path": [
     {
      "date": "2026-12-16",
-     "mid": 0.55,
-     "bid": 0.54,
+     "mid": 0.555,
+     "bid": 0.55,
      "ask": 0.56,
-     "volume": 42.07
+     "volume": 117.45
     }
    ],
-   "first": 0.55,
-   "latest": 0.55,
-   "high": 0.55,
-   "low": 0.55,
+   "first": 0.555,
+   "latest": 0.555,
+   "high": 0.555,
+   "low": 0.555,
    "change": 0.0
   },
   "KXNFLGAME-26DEC27SFKC-KC": {
@@ -707,16 +707,16 @@
    "path": [
     {
      "date": "2026-12-16",
-     "mid": 0.415,
-     "bid": 0.41,
-     "ask": 0.42,
-     "volume": 1751.06
+     "mid": 0.395,
+     "bid": 0.39,
+     "ask": 0.4,
+     "volume": 2650.53
     }
    ],
-   "first": 0.415,
-   "latest": 0.415,
-   "high": 0.415,
-   "low": 0.415,
+   "first": 0.395,
+   "latest": 0.395,
+   "high": 0.395,
+   "low": 0.395,
    "change": 0.0
   },
   "KXNFLGAME-26DEC27SFKC-SF": {
@@ -728,16 +728,16 @@
    "path": [
     {
      "date": "2026-12-16",
-     "mid": 0.595,
-     "bid": 0.59,
-     "ask": 0.6,
-     "volume": 5279.84
+     "mid": 0.605,
+     "bid": 0.6,
+     "ask": 0.61,
+     "volume": 7576.83
     }
    ],
-   "first": 0.595,
-   "latest": 0.595,
-   "high": 0.595,
-   "low": 0.595,
+   "first": 0.605,
+   "latest": 0.605,
+   "high": 0.605,
+   "low": 0.605,
    "change": 0.0
   },
   "KXNFLGAME-26DEC27TBATL-ATL": {
@@ -752,7 +752,7 @@
      "mid": 0.35,
      "bid": 0.34,
      "ask": 0.36,
-     "volume": 6.32
+     "volume": 74.97
     }
    ],
    "first": 0.35,
@@ -773,7 +773,7 @@
      "mid": 0.65,
      "bid": 0.64,
      "ask": 0.66,
-     "volume": 454.91
+     "volume": 1076.23
     }
    ],
    "first": 0.65,
@@ -791,16 +791,16 @@
    "path": [
     {
      "date": "2026-12-16",
-     "mid": 0.57,
+     "mid": 0.565,
      "bid": 0.56,
-     "ask": 0.58,
-     "volume": 13.31
+     "ask": 0.57,
+     "volume": 23.42
     }
    ],
-   "first": 0.57,
-   "latest": 0.57,
-   "high": 0.57,
-   "low": 0.57,
+   "first": 0.565,
+   "latest": 0.565,
+   "high": 0.565,
+   "low": 0.565,
    "change": 0.0
   },
   "KXNFLGAME-26DEC27TENLV-TEN": {
@@ -812,16 +812,16 @@
    "path": [
     {
      "date": "2026-12-16",
-     "mid": 0.43,
-     "bid": 0.42,
-     "ask": 0.44,
-     "volume": 129.03
+     "mid": 0.42,
+     "bid": 0.41,
+     "ask": 0.43,
+     "volume": 233.89
     }
    ],
-   "first": 0.43,
-   "latest": 0.43,
-   "high": 0.43,
-   "low": 0.43,
+   "first": 0.42,
+   "latest": 0.42,
+   "high": 0.42,
+   "low": 0.42,
    "change": 0.0
   },
   "KXNFLGAME-26DEC28NYGDET-DET": {
@@ -833,16 +833,16 @@
    "path": [
     {
      "date": "2026-12-16",
-     "mid": 0.725,
-     "bid": 0.71,
+     "mid": 0.73,
+     "bid": 0.72,
      "ask": 0.74,
-     "volume": 162.29
+     "volume": 199.15
     }
    ],
-   "first": 0.725,
-   "latest": 0.725,
-   "high": 0.725,
-   "low": 0.725,
+   "first": 0.73,
+   "latest": 0.73,
+   "high": 0.73,
+   "low": 0.73,
    "change": 0.0
   },
   "KXNFLGAME-26DEC28NYGDET-NYG": {
@@ -854,16 +854,16 @@
    "path": [
     {
      "date": "2026-12-16",
-     "mid": 0.275,
+     "mid": 0.27,
      "bid": 0.26,
-     "ask": 0.29,
-     "volume": 183.33
+     "ask": 0.28,
+     "volume": 193.53
     }
    ],
-   "first": 0.275,
-   "latest": 0.275,
-   "high": 0.275,
-   "low": 0.275,
+   "first": 0.27,
+   "latest": 0.27,
+   "high": 0.27,
+   "low": 0.27,
    "change": 0.0
   }
  }
