@@ -10,7 +10,7 @@ the NFL week its game is played in:
       snapshots/2026-10-25.json   full snapshot for that day
       history.csv                 one row per market per day (append-only)
       movement.json               per-market price path + top movers
-  data/2026/futures/       season-long markets (MVP, Super Bowl, ...)
+  (futures and preseason markets are no longer stored)
   data/2026/index.json     list of weeks and when each was updated
 
 Re-running on the same day replaces that day's rows instead of duplicating.
@@ -139,12 +139,22 @@ def game_date(event_ticker):
         return None
 
 
+MAX_WEEK = 18  # regular season only; later dates (playoffs, bad tickers) are skipped
+
+
 def bucket_for(gd):
-    if gd is None:
-        return "futures"
-    if gd < WEEK1_TUESDAY:
-        return "preseason"
-    return f"week-{(gd - WEEK1_TUESDAY).days // 7 + 1:02d}"
+    """Return a week folder name, or None for markets we do not store.
+
+    Season-long futures, preseason and out-of-range dates are skipped on
+    purpose: the futures history.csv grew past GitHub's 100 MB file limit and
+    made every daily push fail.
+    """
+    if gd is None or gd < WEEK1_TUESDAY:
+        return None
+    week = (gd - WEEK1_TUESDAY).days // 7 + 1
+    if week > MAX_WEEK:
+        return None
+    return f"week-{week:02d}"
 
 
 # ------------------------------------------------------------------ scraping
@@ -158,6 +168,9 @@ def scrape(today, captured_at):
         try:
             for ev in paged("/events", "events", params):
                 gd = game_date(ev.get("event_ticker"))
+                bucket = bucket_for(gd)
+                if bucket is None:
+                    continue
                 for m in ev.get("markets") or []:
                     bid, ask = price(m, "yes_bid"), price(m, "yes_ask")
                     last = price(m, "last_price")
@@ -178,7 +191,7 @@ def scrape(today, captured_at):
                         "volume_24h": number(m, "volume_24h"),
                         "open_interest": number(m, "open_interest"),
                         "close_time": m.get("close_time"),
-                        "_bucket": bucket_for(gd),
+                        "_bucket": bucket,
                     })
                     n += 1
         except requests.RequestException as e:
