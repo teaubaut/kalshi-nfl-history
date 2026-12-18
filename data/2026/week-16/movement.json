@@ -1,17 +1,50 @@
 {
- "updated": "2026-12-17",
+ "updated": "2026-12-18",
  "days": [
   "2026-12-16",
-  "2026-12-17"
+  "2026-12-17",
+  "2026-12-18"
  ],
  "top_movers": [
   {
-   "ticker": "KXNFLGAME-26DEC25LARSEA-LAR",
-   "title": "Los Angeles R wins",
-   "subtitle": "Los Angeles R",
-   "first": 0.315,
-   "latest": 0.34,
-   "change": 0.025
+   "ticker": "KXNFLGAME-26DEC26WASMIN-MIN",
+   "title": "Minnesota wins",
+   "subtitle": "Minnesota",
+   "first": 0.71,
+   "latest": 0.745,
+   "change": 0.035
+  },
+  {
+   "ticker": "KXNFLGAME-26DEC24HOUPHI-PHI",
+   "title": "Philadelphia wins",
+   "subtitle": "Philadelphia",
+   "first": 0.265,
+   "latest": 0.295,
+   "change": 0.03
+  },
+  {
+   "ticker": "KXNFLGAME-26DEC27LACMIA-MIA",
+   "title": "Miami wins",
+   "subtitle": "Miami",
+   "first": 0.38,
+   "latest": 0.355,
+   "change": -0.025
+  },
+  {
+   "ticker": "KXNFLDELAY-26DEC27SFKC-Y",
+   "title": "San Francisco vs Kansas City game to be delayed due to weather",
+   "subtitle": "Game to be delayed due to weather",
+   "first": 0.03,
+   "latest": 0.01,
+   "change": -0.02
+  },
+  {
+   "ticker": "KXNFLGAME-26DEC25GBCHI-CHI",
+   "title": "Chicago wins",
+   "subtitle": "Chicago",
+   "first": 0.695,
+   "latest": 0.675,
+   "change": -0.02
   },
   {
    "ticker": "KXNFLGAME-26DEC25GBCHI-GB",
@@ -22,59 +55,131 @@
    "change": 0.02
   },
   {
+   "ticker": "KXNFLGAME-26DEC25LARSEA-LAR",
+   "title": "Los Angeles R wins",
+   "subtitle": "Los Angeles R",
+   "first": 0.315,
+   "latest": 0.295,
+   "change": -0.02
+  },
+  {
    "ticker": "KXNFLGAME-26DEC25LARSEA-SEA",
    "title": "Seattle wins",
    "subtitle": "Seattle",
    "first": 0.685,
-   "latest": 0.665,
+   "latest": 0.705,
+   "change": 0.02
+  },
+  {
+   "ticker": "KXNFLGAME-26DEC26WASMIN-WAS",
+   "title": "Washington wins",
+   "subtitle": "Washington",
+   "first": 0.29,
+   "latest": 0.27,
    "change": -0.02
   },
   {
-   "ticker": "KXNFLGAME-26DEC25BUFDEN-BUF",
-   "title": "Buffalo wins",
-   "subtitle": "Buffalo",
-   "first": 0.595,
-   "latest": 0.58,
-   "change": -0.015
+   "ticker": "KXNFLGAME-26DEC27CLEBAL-BAL",
+   "title": "Baltimore wins",
+   "subtitle": "Baltimore",
+   "first": 0.525,
+   "latest": 0.505,
+   "change": -0.02
   },
   {
    "ticker": "KXNFLGAME-26DEC27CLEBAL-CLE",
    "title": "Cleveland wins",
    "subtitle": "Cleveland",
    "first": 0.475,
-   "latest": 0.49,
+   "latest": 0.495,
+   "change": 0.02
+  },
+  {
+   "ticker": "KXNFLGAME-26DEC27LACMIA-LAC",
+   "title": "Los Angeles C wins",
+   "subtitle": "Los Angeles C",
+   "first": 0.625,
+   "latest": 0.645,
+   "change": 0.02
+  },
+  {
+   "ticker": "KXNFLDELAY-26DEC24HOUPHI-Y",
+   "title": "Houston vs Philadelphia game to be delayed due to weather",
+   "subtitle": "Game to be delayed due to weather",
+   "first": 0.03,
+   "latest": 0.015,
+   "change": -0.015
+  },
+  {
+   "ticker": "KXNFLGAME-26DEC26CININD-CIN",
+   "title": "Cincinnati wins",
+   "subtitle": "Cincinnati",
+   "first": 0.805,
+   "latest": 0.82,
    "change": 0.015
+  },
+  {
+   "ticker": "KXNFLGAME-26DEC27JACDAL-DAL",
+   "title": "Dallas wins",
+   "subtitle": "Dallas",
+   "first": 0.375,
+   "latest": 0.36,
+   "change": -0.015
+  },
+  {
+   "ticker": "KXNFLGAME-26DEC27SFKC-KC",
+   "title": "Kansas City wins",
+   "subtitle": "Kansas City",
+   "first": 0.395,
+   "latest": 0.41,
+   "change": 0.015
+  },
+  {
+   "ticker": "KXNFLGAME-26DEC28NYGDET-DET",
+   "title": "Detroit wins",
+   "subtitle": "Detroit",
+   "first": 0.73,
+   "latest": 0.715,
+   "change": -0.015
   },
   {
    "ticker": "KXNFLDELAY-26DEC25BUFDEN-Y",
    "title": "Buffalo vs Denver game to be delayed due to weather",
    "subtitle": "Game to be delayed due to weather",
    "first": 0.03,
-   "latest": 0.04,
+   "latest": 0.02,
+   "change": -0.01
+  },
+  {
+   "ticker": "KXNFLDELAY-26DEC25GBCHI-Y",
+   "title": "Green Bay vs Chicago game to be delayed due to weather",
+   "subtitle": "Game to be delayed due to weather",
+   "first": 0.03,
+   "latest": 0.02,
+   "change": -0.01
+  },
+  {
+   "ticker": "KXNFLDELAY-26DEC25LARSEA-Y",
+   "title": "Los Angeles R vs Seattle game to be delayed due to weather",
+   "subtitle": "Game to be delayed due to weather",
+   "first": 0.035,
+   "latest": 0.045,
    "change": 0.01
   },
   {
-   "ticker": "KXNFLGAME-26DEC24HOUPHI-PHI",
-   "title": "Philadelphia wins",
-   "subtitle": "Philadelphia",
-   "first": 0.265,
-   "latest": 0.275,
-   "change": 0.01
+   "ticker": "KXNFLGAME-26DEC26CININD-IND",
+   "title": "Indianapolis wins",
+   "subtitle": "Indianapolis",
+   "first": 0.19,
+   "latest": 0.18,
+   "change": -0.01
   },
   {
-   "ticker": "KXNFLGAME-26DEC25BUFDEN-DEN",
-   "title": "Denver wins",
-   "subtitle": "Denver",
-   "first": 0.415,
-   "latest": 0.425,
-   "change": 0.01
-  },
-  {
-   "ticker": "KXNFLGAME-26DEC25GBCHI-CHI",
-   "title": "Chicago wins",
-   "subtitle": "Chicago",
-   "first": 0.695,
-   "latest": 0.685,
+   "ticker": "KXNFLGAME-26DEC27ARINO-NO",
+   "title": "New Orleans wins",
+   "subtitle": "New Orleans",
+   "first": 0.6,
+   "latest": 0.59,
    "change": -0.01
   },
   {
@@ -86,27 +191,11 @@
    "change": 0.01
   },
   {
-   "ticker": "KXNFLGAME-26DEC27CLEBAL-BAL",
-   "title": "Baltimore wins",
-   "subtitle": "Baltimore",
-   "first": 0.525,
-   "latest": 0.515,
-   "change": -0.01
-  },
-  {
-   "ticker": "KXNFLGAME-26DEC27NENYJ-NYJ",
-   "title": "New York J wins",
-   "subtitle": "New York J",
-   "first": 0.555,
-   "latest": 0.545,
-   "change": -0.01
-  },
-  {
-   "ticker": "KXNFLGAME-26DEC27SFKC-KC",
-   "title": "Kansas City wins",
-   "subtitle": "Kansas City",
-   "first": 0.395,
-   "latest": 0.405,
+   "ticker": "KXNFLGAME-26DEC27JACDAL-JAC",
+   "title": "Jacksonville wins",
+   "subtitle": "Jacksonville",
+   "first": 0.63,
+   "latest": 0.64,
    "change": 0.01
   },
   {
@@ -118,22 +207,6 @@
    "change": -0.01
   },
   {
-   "ticker": "KXNFLGAME-26DEC27TBATL-ATL",
-   "title": "Atlanta wins",
-   "subtitle": "Atlanta",
-   "first": 0.35,
-   "latest": 0.34,
-   "change": -0.01
-  },
-  {
-   "ticker": "KXNFLGAME-26DEC27TENLV-TEN",
-   "title": "Tennessee wins",
-   "subtitle": "Tennessee",
-   "first": 0.42,
-   "latest": 0.43,
-   "change": 0.01
-  },
-  {
    "ticker": "KXNFLGAME-26DEC28NYGDET-NYG",
    "title": "New York G wins",
    "subtitle": "New York G",
@@ -142,28 +215,12 @@
    "change": 0.01
   },
   {
-   "ticker": "KXNFLGAME-26DEC24HOUPHI-HOU",
-   "title": "Houston wins",
-   "subtitle": "Houston",
-   "first": 0.73,
-   "latest": 0.735,
-   "change": 0.005
-  },
-  {
-   "ticker": "KXNFLGAME-26DEC26CININD-CIN",
-   "title": "Cincinnati wins",
-   "subtitle": "Cincinnati",
-   "first": 0.805,
-   "latest": 0.81,
-   "change": 0.005
-  },
-  {
-   "ticker": "KXNFLGAME-26DEC26WASMIN-WAS",
-   "title": "Washington wins",
-   "subtitle": "Washington",
-   "first": 0.29,
-   "latest": 0.295,
-   "change": 0.005
+   "ticker": "KXNFLGAME-26DEC25BUFDEN-BUF",
+   "title": "Buffalo wins",
+   "subtitle": "Buffalo",
+   "first": 0.595,
+   "latest": 0.59,
+   "change": -0.005
   },
   {
    "ticker": "KXNFLGAME-26DEC27ARINO-ARI",
@@ -171,14 +228,6 @@
    "subtitle": "Arizona",
    "first": 0.4,
    "latest": 0.395,
-   "change": -0.005
-  },
-  {
-   "ticker": "KXNFLGAME-26DEC27ARINO-NO",
-   "title": "New Orleans wins",
-   "subtitle": "New Orleans",
-   "first": 0.6,
-   "latest": 0.595,
    "change": -0.005
   },
   {
@@ -190,22 +239,6 @@
    "change": -0.005
   },
   {
-   "ticker": "KXNFLGAME-26DEC27JACDAL-DAL",
-   "title": "Dallas wins",
-   "subtitle": "Dallas",
-   "first": 0.375,
-   "latest": 0.38,
-   "change": 0.005
-  },
-  {
-   "ticker": "KXNFLGAME-26DEC27LACMIA-LAC",
-   "title": "Los Angeles C wins",
-   "subtitle": "Los Angeles C",
-   "first": 0.625,
-   "latest": 0.62,
-   "change": -0.005
-  },
-  {
    "ticker": "KXNFLGAME-26DEC27NENYJ-NE",
    "title": "New England wins",
    "subtitle": "New England",
@@ -214,31 +247,863 @@
    "change": -0.005
   },
   {
-   "ticker": "KXNFLGAME-26DEC27TBATL-TB",
-   "title": "Tampa Bay wins",
-   "subtitle": "Tampa Bay",
-   "first": 0.65,
-   "latest": 0.655,
-   "change": 0.005
-  },
-  {
-   "ticker": "KXNFLGAME-26DEC27TENLV-LV",
-   "title": "Las Vegas wins",
-   "subtitle": "Las Vegas",
-   "first": 0.565,
-   "latest": 0.57,
-   "change": 0.005
-  },
-  {
-   "ticker": "KXNFLGAME-26DEC28NYGDET-DET",
-   "title": "Detroit wins",
-   "subtitle": "Detroit",
-   "first": 0.73,
-   "latest": 0.725,
+   "ticker": "KXNFLGAME-26DEC27NENYJ-NYJ",
+   "title": "New York J wins",
+   "subtitle": "New York J",
+   "first": 0.555,
+   "latest": 0.55,
    "change": -0.005
+  },
+  {
+   "ticker": "KXNFLGAME-26DEC27TENLV-TEN",
+   "title": "Tennessee wins",
+   "subtitle": "Tennessee",
+   "first": 0.42,
+   "latest": 0.425,
+   "change": 0.005
   }
  ],
  "markets": {
+  "KXNFL1HTEAMTOTAL-26DEC24HOUPHI-HOU10": {
+   "series": "KXNFL1HTEAMTOTAL",
+   "event": "Houston vs Philadelphia: 1st Half Team Total",
+   "game_date": "2026-12-24",
+   "title": "Houston over 9.5 1H points scored",
+   "subtitle": "Houston over 9.5 points",
+   "path": [
+    {
+     "date": "2026-12-18",
+     "mid": 0.725,
+     "bid": 0.67,
+     "ask": 0.78,
+     "volume": 0.0
+    }
+   ],
+   "first": 0.725,
+   "latest": 0.725,
+   "high": 0.725,
+   "low": 0.725,
+   "change": 0.0
+  },
+  "KXNFL1HTEAMTOTAL-26DEC24HOUPHI-HOU14": {
+   "series": "KXNFL1HTEAMTOTAL",
+   "event": "Houston vs Philadelphia: 1st Half Team Total",
+   "game_date": "2026-12-24",
+   "title": "Houston over 13.5 1H points scored",
+   "subtitle": "Houston over 13.5 points",
+   "path": [
+    {
+     "date": "2026-12-18",
+     "mid": 0.47,
+     "bid": 0.42,
+     "ask": 0.52,
+     "volume": 0.0
+    }
+   ],
+   "first": 0.47,
+   "latest": 0.47,
+   "high": 0.47,
+   "low": 0.47,
+   "change": 0.0
+  },
+  "KXNFL1HTEAMTOTAL-26DEC24HOUPHI-HOU17": {
+   "series": "KXNFL1HTEAMTOTAL",
+   "event": "Houston vs Philadelphia: 1st Half Team Total",
+   "game_date": "2026-12-24",
+   "title": "Houston over 16.5 1H points scored",
+   "subtitle": "Houston over 16.5 points",
+   "path": [
+    {
+     "date": "2026-12-18",
+     "mid": 0.335,
+     "bid": 0.28,
+     "ask": 0.39,
+     "volume": 0.0
+    }
+   ],
+   "first": 0.335,
+   "latest": 0.335,
+   "high": 0.335,
+   "low": 0.335,
+   "change": 0.0
+  },
+  "KXNFL1HTEAMTOTAL-26DEC24HOUPHI-HOU20": {
+   "series": "KXNFL1HTEAMTOTAL",
+   "event": "Houston vs Philadelphia: 1st Half Team Total",
+   "game_date": "2026-12-24",
+   "title": "Houston over 19.5 1H points scored",
+   "subtitle": "Houston over 19.5 points",
+   "path": [
+    {
+     "date": "2026-12-18",
+     "mid": 0.195,
+     "bid": 0.16,
+     "ask": 0.23,
+     "volume": 0.0
+    }
+   ],
+   "first": 0.195,
+   "latest": 0.195,
+   "high": 0.195,
+   "low": 0.195,
+   "change": 0.0
+  },
+  "KXNFL1HTEAMTOTAL-26DEC24HOUPHI-HOU21": {
+   "series": "KXNFL1HTEAMTOTAL",
+   "event": "Houston vs Philadelphia: 1st Half Team Total",
+   "game_date": "2026-12-24",
+   "title": "Houston over 20.5 1H points scored",
+   "subtitle": "Houston over 20.5 points",
+   "path": [
+    {
+     "date": "2026-12-18",
+     "mid": 0.145,
+     "bid": 0.11,
+     "ask": 0.18,
+     "volume": 0.0
+    }
+   ],
+   "first": 0.145,
+   "latest": 0.145,
+   "high": 0.145,
+   "low": 0.145,
+   "change": 0.0
+  },
+  "KXNFL1HTEAMTOTAL-26DEC24HOUPHI-HOU24": {
+   "series": "KXNFL1HTEAMTOTAL",
+   "event": "Houston vs Philadelphia: 1st Half Team Total",
+   "game_date": "2026-12-24",
+   "title": "Houston over 23.5 1H points scored",
+   "subtitle": "Houston over 23.5 points",
+   "path": [
+    {
+     "date": "2026-12-18",
+     "mid": 0.08,
+     "bid": 0.03,
+     "ask": 0.13,
+     "volume": 0.0
+    }
+   ],
+   "first": 0.08,
+   "latest": 0.08,
+   "high": 0.08,
+   "low": 0.08,
+   "change": 0.0
+  },
+  "KXNFL1HTEAMTOTAL-26DEC24HOUPHI-HOU28": {
+   "series": "KXNFL1HTEAMTOTAL",
+   "event": "Houston vs Philadelphia: 1st Half Team Total",
+   "game_date": "2026-12-24",
+   "title": "Houston over 27.5 1H points scored",
+   "subtitle": "Houston over 27.5 points",
+   "path": [
+    {
+     "date": "2026-12-18",
+     "mid": 0.045,
+     "bid": 0.01,
+     "ask": 0.08,
+     "volume": 0.0
+    }
+   ],
+   "first": 0.045,
+   "latest": 0.045,
+   "high": 0.045,
+   "low": 0.045,
+   "change": 0.0
+  },
+  "KXNFL1HTEAMTOTAL-26DEC24HOUPHI-HOU3": {
+   "series": "KXNFL1HTEAMTOTAL",
+   "event": "Houston vs Philadelphia: 1st Half Team Total",
+   "game_date": "2026-12-24",
+   "title": "Houston over 2.5 1H points scored",
+   "subtitle": "Houston over 2.5 points",
+   "path": [
+    {
+     "date": "2026-12-18",
+     "mid": 0.95,
+     "bid": 0.91,
+     "ask": 0.99,
+     "volume": 0.0
+    }
+   ],
+   "first": 0.95,
+   "latest": 0.95,
+   "high": 0.95,
+   "low": 0.95,
+   "change": 0.0
+  },
+  "KXNFL1HTEAMTOTAL-26DEC24HOUPHI-HOU31": {
+   "series": "KXNFL1HTEAMTOTAL",
+   "event": "Houston vs Philadelphia: 1st Half Team Total",
+   "game_date": "2026-12-24",
+   "title": "Houston over 30.5 1H points scored",
+   "subtitle": "Houston over 30.5 points",
+   "path": [
+    {
+     "date": "2026-12-18",
+     "mid": 0.035,
+     "bid": 0.01,
+     "ask": 0.06,
+     "volume": 0.0
+    }
+   ],
+   "first": 0.035,
+   "latest": 0.035,
+   "high": 0.035,
+   "low": 0.035,
+   "change": 0.0
+  },
+  "KXNFL1HTEAMTOTAL-26DEC24HOUPHI-HOU7": {
+   "series": "KXNFL1HTEAMTOTAL",
+   "event": "Houston vs Philadelphia: 1st Half Team Total",
+   "game_date": "2026-12-24",
+   "title": "Houston over 6.5 1H points scored",
+   "subtitle": "Houston over 6.5 points",
+   "path": [
+    {
+     "date": "2026-12-18",
+     "mid": 0.845,
+     "bid": 0.79,
+     "ask": 0.9,
+     "volume": 0.0
+    }
+   ],
+   "first": 0.845,
+   "latest": 0.845,
+   "high": 0.845,
+   "low": 0.845,
+   "change": 0.0
+  },
+  "KXNFL1HTEAMTOTAL-26DEC24HOUPHI-PHI10": {
+   "series": "KXNFL1HTEAMTOTAL",
+   "event": "Houston vs Philadelphia: 1st Half Team Total",
+   "game_date": "2026-12-24",
+   "title": "Philadelphia over 9.5 1H points scored",
+   "subtitle": "Philadelphia over 9.5 points",
+   "path": [
+    {
+     "date": "2026-12-18",
+     "mid": 0.5,
+     "bid": 0.45,
+     "ask": 0.55,
+     "volume": 0.0
+    }
+   ],
+   "first": 0.5,
+   "latest": 0.5,
+   "high": 0.5,
+   "low": 0.5,
+   "change": 0.0
+  },
+  "KXNFL1HTEAMTOTAL-26DEC24HOUPHI-PHI14": {
+   "series": "KXNFL1HTEAMTOTAL",
+   "event": "Houston vs Philadelphia: 1st Half Team Total",
+   "game_date": "2026-12-24",
+   "title": "Philadelphia over 13.5 1H points scored",
+   "subtitle": "Philadelphia over 13.5 points",
+   "path": [
+    {
+     "date": "2026-12-18",
+     "mid": 0.265,
+     "bid": 0.22,
+     "ask": 0.31,
+     "volume": 0.0
+    }
+   ],
+   "first": 0.265,
+   "latest": 0.265,
+   "high": 0.265,
+   "low": 0.265,
+   "change": 0.0
+  },
+  "KXNFL1HTEAMTOTAL-26DEC24HOUPHI-PHI17": {
+   "series": "KXNFL1HTEAMTOTAL",
+   "event": "Houston vs Philadelphia: 1st Half Team Total",
+   "game_date": "2026-12-24",
+   "title": "Philadelphia over 16.5 1H points scored",
+   "subtitle": "Philadelphia over 16.5 points",
+   "path": [
+    {
+     "date": "2026-12-18",
+     "mid": 0.14,
+     "bid": 0.1,
+     "ask": 0.18,
+     "volume": 0.0
+    }
+   ],
+   "first": 0.14,
+   "latest": 0.14,
+   "high": 0.14,
+   "low": 0.14,
+   "change": 0.0
+  },
+  "KXNFL1HTEAMTOTAL-26DEC24HOUPHI-PHI20": {
+   "series": "KXNFL1HTEAMTOTAL",
+   "event": "Houston vs Philadelphia: 1st Half Team Total",
+   "game_date": "2026-12-24",
+   "title": "Philadelphia over 19.5 1H points scored",
+   "subtitle": "Philadelphia over 19.5 points",
+   "path": [
+    {
+     "date": "2026-12-18",
+     "mid": 0.075,
+     "bid": 0.03,
+     "ask": 0.12,
+     "volume": 0.0
+    }
+   ],
+   "first": 0.075,
+   "latest": 0.075,
+   "high": 0.075,
+   "low": 0.075,
+   "change": 0.0
+  },
+  "KXNFL1HTEAMTOTAL-26DEC24HOUPHI-PHI21": {
+   "series": "KXNFL1HTEAMTOTAL",
+   "event": "Houston vs Philadelphia: 1st Half Team Total",
+   "game_date": "2026-12-24",
+   "title": "Philadelphia over 20.5 1H points scored",
+   "subtitle": "Philadelphia over 20.5 points",
+   "path": [
+    {
+     "date": "2026-12-18",
+     "mid": 0.055,
+     "bid": 0.01,
+     "ask": 0.1,
+     "volume": 0.0
+    }
+   ],
+   "first": 0.055,
+   "latest": 0.055,
+   "high": 0.055,
+   "low": 0.055,
+   "change": 0.0
+  },
+  "KXNFL1HTEAMTOTAL-26DEC24HOUPHI-PHI24": {
+   "series": "KXNFL1HTEAMTOTAL",
+   "event": "Houston vs Philadelphia: 1st Half Team Total",
+   "game_date": "2026-12-24",
+   "title": "Philadelphia over 23.5 1H points scored",
+   "subtitle": "Philadelphia over 23.5 points",
+   "path": [
+    {
+     "date": "2026-12-18",
+     "mid": 0.04,
+     "bid": 0.01,
+     "ask": 0.07,
+     "volume": 0.0
+    }
+   ],
+   "first": 0.04,
+   "latest": 0.04,
+   "high": 0.04,
+   "low": 0.04,
+   "change": 0.0
+  },
+  "KXNFL1HTEAMTOTAL-26DEC24HOUPHI-PHI28": {
+   "series": "KXNFL1HTEAMTOTAL",
+   "event": "Houston vs Philadelphia: 1st Half Team Total",
+   "game_date": "2026-12-24",
+   "title": "Philadelphia over 27.5 1H points scored",
+   "subtitle": "Philadelphia over 27.5 points",
+   "path": [
+    {
+     "date": "2026-12-18",
+     "mid": 0.035,
+     "bid": 0.01,
+     "ask": 0.06,
+     "volume": 0.0
+    }
+   ],
+   "first": 0.035,
+   "latest": 0.035,
+   "high": 0.035,
+   "low": 0.035,
+   "change": 0.0
+  },
+  "KXNFL1HTEAMTOTAL-26DEC24HOUPHI-PHI3": {
+   "series": "KXNFL1HTEAMTOTAL",
+   "event": "Houston vs Philadelphia: 1st Half Team Total",
+   "game_date": "2026-12-24",
+   "title": "Philadelphia over 2.5 1H points scored",
+   "subtitle": "Philadelphia over 2.5 points",
+   "path": [
+    {
+     "date": "2026-12-18",
+     "mid": 0.895,
+     "bid": 0.84,
+     "ask": 0.95,
+     "volume": 0.0
+    }
+   ],
+   "first": 0.895,
+   "latest": 0.895,
+   "high": 0.895,
+   "low": 0.895,
+   "change": 0.0
+  },
+  "KXNFL1HTEAMTOTAL-26DEC24HOUPHI-PHI31": {
+   "series": "KXNFL1HTEAMTOTAL",
+   "event": "Houston vs Philadelphia: 1st Half Team Total",
+   "game_date": "2026-12-24",
+   "title": "Philadelphia over 30.5 1H points scored",
+   "subtitle": "Philadelphia over 30.5 points",
+   "path": [
+    {
+     "date": "2026-12-18",
+     "mid": 0.035,
+     "bid": 0.01,
+     "ask": 0.06,
+     "volume": 0.0
+    }
+   ],
+   "first": 0.035,
+   "latest": 0.035,
+   "high": 0.035,
+   "low": 0.035,
+   "change": 0.0
+  },
+  "KXNFL1HTEAMTOTAL-26DEC24HOUPHI-PHI7": {
+   "series": "KXNFL1HTEAMTOTAL",
+   "event": "Houston vs Philadelphia: 1st Half Team Total",
+   "game_date": "2026-12-24",
+   "title": "Philadelphia over 6.5 1H points scored",
+   "subtitle": "Philadelphia over 6.5 points",
+   "path": [
+    {
+     "date": "2026-12-18",
+     "mid": 0.695,
+     "bid": 0.64,
+     "ask": 0.75,
+     "volume": 0.0
+    }
+   ],
+   "first": 0.695,
+   "latest": 0.695,
+   "high": 0.695,
+   "low": 0.695,
+   "change": 0.0
+  },
+  "KXNFL1HTEAMTOTAL-26DEC25GBCHI-CHI10": {
+   "series": "KXNFL1HTEAMTOTAL",
+   "event": "Green Bay vs Chicago: 1st Half Team Total",
+   "game_date": "2026-12-25",
+   "title": "Chicago over 9.5 1H points scored",
+   "subtitle": "Chicago over 9.5 points",
+   "path": [
+    {
+     "date": "2026-12-18",
+     "mid": 0.745,
+     "bid": 0.69,
+     "ask": 0.8,
+     "volume": 0.0
+    }
+   ],
+   "first": 0.745,
+   "latest": 0.745,
+   "high": 0.745,
+   "low": 0.745,
+   "change": 0.0
+  },
+  "KXNFL1HTEAMTOTAL-26DEC25GBCHI-CHI14": {
+   "series": "KXNFL1HTEAMTOTAL",
+   "event": "Green Bay vs Chicago: 1st Half Team Total",
+   "game_date": "2026-12-25",
+   "title": "Chicago over 13.5 1H points scored",
+   "subtitle": "Chicago over 13.5 points",
+   "path": [
+    {
+     "date": "2026-12-18",
+     "mid": 0.505,
+     "bid": 0.45,
+     "ask": 0.56,
+     "volume": 0.0
+    }
+   ],
+   "first": 0.505,
+   "latest": 0.505,
+   "high": 0.505,
+   "low": 0.505,
+   "change": 0.0
+  },
+  "KXNFL1HTEAMTOTAL-26DEC25GBCHI-CHI17": {
+   "series": "KXNFL1HTEAMTOTAL",
+   "event": "Green Bay vs Chicago: 1st Half Team Total",
+   "game_date": "2026-12-25",
+   "title": "Chicago over 16.5 1H points scored",
+   "subtitle": "Chicago over 16.5 points",
+   "path": [
+    {
+     "date": "2026-12-18",
+     "mid": 0.365,
+     "bid": 0.31,
+     "ask": 0.42,
+     "volume": 0.0
+    }
+   ],
+   "first": 0.365,
+   "latest": 0.365,
+   "high": 0.365,
+   "low": 0.365,
+   "change": 0.0
+  },
+  "KXNFL1HTEAMTOTAL-26DEC25GBCHI-CHI20": {
+   "series": "KXNFL1HTEAMTOTAL",
+   "event": "Green Bay vs Chicago: 1st Half Team Total",
+   "game_date": "2026-12-25",
+   "title": "Chicago over 19.5 1H points scored",
+   "subtitle": "Chicago over 19.5 points",
+   "path": [
+    {
+     "date": "2026-12-18",
+     "mid": 0.22,
+     "bid": 0.17,
+     "ask": 0.27,
+     "volume": 0.0
+    }
+   ],
+   "first": 0.22,
+   "latest": 0.22,
+   "high": 0.22,
+   "low": 0.22,
+   "change": 0.0
+  },
+  "KXNFL1HTEAMTOTAL-26DEC25GBCHI-CHI21": {
+   "series": "KXNFL1HTEAMTOTAL",
+   "event": "Green Bay vs Chicago: 1st Half Team Total",
+   "game_date": "2026-12-25",
+   "title": "Chicago over 20.5 1H points scored",
+   "subtitle": "Chicago over 20.5 points",
+   "path": [
+    {
+     "date": "2026-12-18",
+     "mid": 0.17,
+     "bid": 0.12,
+     "ask": 0.22,
+     "volume": 0.0
+    }
+   ],
+   "first": 0.17,
+   "latest": 0.17,
+   "high": 0.17,
+   "low": 0.17,
+   "change": 0.0
+  },
+  "KXNFL1HTEAMTOTAL-26DEC25GBCHI-CHI24": {
+   "series": "KXNFL1HTEAMTOTAL",
+   "event": "Green Bay vs Chicago: 1st Half Team Total",
+   "game_date": "2026-12-25",
+   "title": "Chicago over 23.5 1H points scored",
+   "subtitle": "Chicago over 23.5 points",
+   "path": [
+    {
+     "date": "2026-12-18",
+     "mid": 0.105,
+     "bid": 0.06,
+     "ask": 0.15,
+     "volume": 0.0
+    }
+   ],
+   "first": 0.105,
+   "latest": 0.105,
+   "high": 0.105,
+   "low": 0.105,
+   "change": 0.0
+  },
+  "KXNFL1HTEAMTOTAL-26DEC25GBCHI-CHI28": {
+   "series": "KXNFL1HTEAMTOTAL",
+   "event": "Green Bay vs Chicago: 1st Half Team Total",
+   "game_date": "2026-12-25",
+   "title": "Chicago over 27.5 1H points scored",
+   "subtitle": "Chicago over 27.5 points",
+   "path": [
+    {
+     "date": "2026-12-18",
+     "mid": 0.05,
+     "bid": 0.01,
+     "ask": 0.09,
+     "volume": 0.0
+    }
+   ],
+   "first": 0.05,
+   "latest": 0.05,
+   "high": 0.05,
+   "low": 0.05,
+   "change": 0.0
+  },
+  "KXNFL1HTEAMTOTAL-26DEC25GBCHI-CHI3": {
+   "series": "KXNFL1HTEAMTOTAL",
+   "event": "Green Bay vs Chicago: 1st Half Team Total",
+   "game_date": "2026-12-25",
+   "title": "Chicago over 2.5 1H points scored",
+   "subtitle": "Chicago over 2.5 points",
+   "path": [
+    {
+     "date": "2026-12-18",
+     "mid": 0.955,
+     "bid": 0.92,
+     "ask": 0.99,
+     "volume": 0.0
+    }
+   ],
+   "first": 0.955,
+   "latest": 0.955,
+   "high": 0.955,
+   "low": 0.955,
+   "change": 0.0
+  },
+  "KXNFL1HTEAMTOTAL-26DEC25GBCHI-CHI31": {
+   "series": "KXNFL1HTEAMTOTAL",
+   "event": "Green Bay vs Chicago: 1st Half Team Total",
+   "game_date": "2026-12-25",
+   "title": "Chicago over 30.5 1H points scored",
+   "subtitle": "Chicago over 30.5 points",
+   "path": [
+    {
+     "date": "2026-12-18",
+     "mid": 0.04,
+     "bid": 0.01,
+     "ask": 0.07,
+     "volume": 0.0
+    }
+   ],
+   "first": 0.04,
+   "latest": 0.04,
+   "high": 0.04,
+   "low": 0.04,
+   "change": 0.0
+  },
+  "KXNFL1HTEAMTOTAL-26DEC25GBCHI-CHI7": {
+   "series": "KXNFL1HTEAMTOTAL",
+   "event": "Green Bay vs Chicago: 1st Half Team Total",
+   "game_date": "2026-12-25",
+   "title": "Chicago over 6.5 1H points scored",
+   "subtitle": "Chicago over 6.5 points",
+   "path": [
+    {
+     "date": "2026-12-18",
+     "mid": 0.865,
+     "bid": 0.81,
+     "ask": 0.92,
+     "volume": 0.0
+    }
+   ],
+   "first": 0.865,
+   "latest": 0.865,
+   "high": 0.865,
+   "low": 0.865,
+   "change": 0.0
+  },
+  "KXNFL1HTEAMTOTAL-26DEC25GBCHI-GB10": {
+   "series": "KXNFL1HTEAMTOTAL",
+   "event": "Green Bay vs Chicago: 1st Half Team Total",
+   "game_date": "2026-12-25",
+   "title": "Green Bay over 9.5 1H points scored",
+   "subtitle": "Green Bay over 9.5 points",
+   "path": [
+    {
+     "date": "2026-12-18",
+     "mid": 0.635,
+     "bid": 0.58,
+     "ask": 0.69,
+     "volume": 0.0
+    }
+   ],
+   "first": 0.635,
+   "latest": 0.635,
+   "high": 0.635,
+   "low": 0.635,
+   "change": 0.0
+  },
+  "KXNFL1HTEAMTOTAL-26DEC25GBCHI-GB14": {
+   "series": "KXNFL1HTEAMTOTAL",
+   "event": "Green Bay vs Chicago: 1st Half Team Total",
+   "game_date": "2026-12-25",
+   "title": "Green Bay over 13.5 1H points scored",
+   "subtitle": "Green Bay over 13.5 points",
+   "path": [
+    {
+     "date": "2026-12-18",
+     "mid": 0.395,
+     "bid": 0.34,
+     "ask": 0.45,
+     "volume": 0.0
+    }
+   ],
+   "first": 0.395,
+   "latest": 0.395,
+   "high": 0.395,
+   "low": 0.395,
+   "change": 0.0
+  },
+  "KXNFL1HTEAMTOTAL-26DEC25GBCHI-GB17": {
+   "series": "KXNFL1HTEAMTOTAL",
+   "event": "Green Bay vs Chicago: 1st Half Team Total",
+   "game_date": "2026-12-25",
+   "title": "Green Bay over 16.5 1H points scored",
+   "subtitle": "Green Bay over 16.5 points",
+   "path": [
+    {
+     "date": "2026-12-18",
+     "mid": 0.25,
+     "bid": 0.2,
+     "ask": 0.3,
+     "volume": 0.0
+    }
+   ],
+   "first": 0.25,
+   "latest": 0.25,
+   "high": 0.25,
+   "low": 0.25,
+   "change": 0.0
+  },
+  "KXNFL1HTEAMTOTAL-26DEC25GBCHI-GB20": {
+   "series": "KXNFL1HTEAMTOTAL",
+   "event": "Green Bay vs Chicago: 1st Half Team Total",
+   "game_date": "2026-12-25",
+   "title": "Green Bay over 19.5 1H points scored",
+   "subtitle": "Green Bay over 19.5 points",
+   "path": [
+    {
+     "date": "2026-12-18",
+     "mid": 0.145,
+     "bid": 0.09,
+     "ask": 0.2,
+     "volume": 0.0
+    }
+   ],
+   "first": 0.145,
+   "latest": 0.145,
+   "high": 0.145,
+   "low": 0.145,
+   "change": 0.0
+  },
+  "KXNFL1HTEAMTOTAL-26DEC25GBCHI-GB21": {
+   "series": "KXNFL1HTEAMTOTAL",
+   "event": "Green Bay vs Chicago: 1st Half Team Total",
+   "game_date": "2026-12-25",
+   "title": "Green Bay over 20.5 1H points scored",
+   "subtitle": "Green Bay over 20.5 points",
+   "path": [
+    {
+     "date": "2026-12-18",
+     "mid": 0.115,
+     "bid": 0.06,
+     "ask": 0.17,
+     "volume": 0.0
+    }
+   ],
+   "first": 0.115,
+   "latest": 0.115,
+   "high": 0.115,
+   "low": 0.115,
+   "change": 0.0
+  },
+  "KXNFL1HTEAMTOTAL-26DEC25GBCHI-GB24": {
+   "series": "KXNFL1HTEAMTOTAL",
+   "event": "Green Bay vs Chicago: 1st Half Team Total",
+   "game_date": "2026-12-25",
+   "title": "Green Bay over 23.5 1H points scored",
+   "subtitle": "Green Bay over 23.5 points",
+   "path": [
+    {
+     "date": "2026-12-18",
+     "mid": 0.065,
+     "bid": 0.02,
+     "ask": 0.11,
+     "volume": 0.0
+    }
+   ],
+   "first": 0.065,
+   "latest": 0.065,
+   "high": 0.065,
+   "low": 0.065,
+   "change": 0.0
+  },
+  "KXNFL1HTEAMTOTAL-26DEC25GBCHI-GB28": {
+   "series": "KXNFL1HTEAMTOTAL",
+   "event": "Green Bay vs Chicago: 1st Half Team Total",
+   "game_date": "2026-12-25",
+   "title": "Green Bay over 27.5 1H points scored",
+   "subtitle": "Green Bay over 27.5 points",
+   "path": [
+    {
+     "date": "2026-12-18",
+     "mid": 0.04,
+     "bid": 0.01,
+     "ask": 0.07,
+     "volume": 0.0
+    }
+   ],
+   "first": 0.04,
+   "latest": 0.04,
+   "high": 0.04,
+   "low": 0.04,
+   "change": 0.0
+  },
+  "KXNFL1HTEAMTOTAL-26DEC25GBCHI-GB3": {
+   "series": "KXNFL1HTEAMTOTAL",
+   "event": "Green Bay vs Chicago: 1st Half Team Total",
+   "game_date": "2026-12-25",
+   "title": "Green Bay over 2.5 1H points scored",
+   "subtitle": "Green Bay over 2.5 points",
+   "path": [
+    {
+     "date": "2026-12-18",
+     "mid": 0.935,
+     "bid": 0.89,
+     "ask": 0.98,
+     "volume": 0.0
+    }
+   ],
+   "first": 0.935,
+   "latest": 0.935,
+   "high": 0.935,
+   "low": 0.935,
+   "change": 0.0
+  },
+  "KXNFL1HTEAMTOTAL-26DEC25GBCHI-GB31": {
+   "series": "KXNFL1HTEAMTOTAL",
+   "event": "Green Bay vs Chicago: 1st Half Team Total",
+   "game_date": "2026-12-25",
+   "title": "Green Bay over 30.5 1H points scored",
+   "subtitle": "Green Bay over 30.5 points",
+   "path": [
+    {
+     "date": "2026-12-18",
+     "mid": 0.035,
+     "bid": 0.01,
+     "ask": 0.06,
+     "volume": 0.0
+    }
+   ],
+   "first": 0.035,
+   "latest": 0.035,
+   "high": 0.035,
+   "low": 0.035,
+   "change": 0.0
+  },
+  "KXNFL1HTEAMTOTAL-26DEC25GBCHI-GB7": {
+   "series": "KXNFL1HTEAMTOTAL",
+   "event": "Green Bay vs Chicago: 1st Half Team Total",
+   "game_date": "2026-12-25",
+   "title": "Green Bay over 6.5 1H points scored",
+   "subtitle": "Green Bay over 6.5 points",
+   "path": [
+    {
+     "date": "2026-12-18",
+     "mid": 0.795,
+     "bid": 0.74,
+     "ask": 0.85,
+     "volume": 0.0
+    }
+   ],
+   "first": 0.795,
+   "latest": 0.795,
+   "high": 0.795,
+   "low": 0.795,
+   "change": 0.0
+  },
   "KXNFLDELAY-26DEC24HOUPHI-Y": {
    "series": "KXNFLDELAY",
    "event": "Houston vs Philadelphia: Weather Delay",
@@ -259,13 +1124,20 @@
      "bid": 0.01,
      "ask": 0.05,
      "volume": 0.0
+    },
+    {
+     "date": "2026-12-18",
+     "mid": 0.015,
+     "bid": 0.01,
+     "ask": 0.02,
+     "volume": 0.0
     }
    ],
    "first": 0.03,
-   "latest": 0.03,
+   "latest": 0.015,
    "high": 0.03,
-   "low": 0.03,
-   "change": 0.0
+   "low": 0.015,
+   "change": -0.015
   },
   "KXNFLDELAY-26DEC25BUFDEN-Y": {
    "series": "KXNFLDELAY",
@@ -287,13 +1159,20 @@
      "bid": 0.01,
      "ask": 0.07,
      "volume": 43.75
+    },
+    {
+     "date": "2026-12-18",
+     "mid": 0.02,
+     "bid": 0.01,
+     "ask": 0.03,
+     "volume": 43.75
     }
    ],
    "first": 0.03,
-   "latest": 0.04,
+   "latest": 0.02,
    "high": 0.04,
-   "low": 0.03,
-   "change": 0.01
+   "low": 0.02,
+   "change": -0.01
   },
   "KXNFLDELAY-26DEC25GBCHI-Y": {
    "series": "KXNFLDELAY",
@@ -315,13 +1194,20 @@
      "bid": 0.01,
      "ask": 0.05,
      "volume": 0.0
+    },
+    {
+     "date": "2026-12-18",
+     "mid": 0.02,
+     "bid": 0.01,
+     "ask": 0.03,
+     "volume": 1.0
     }
    ],
    "first": 0.03,
-   "latest": 0.03,
+   "latest": 0.02,
    "high": 0.03,
-   "low": 0.03,
-   "change": 0.0
+   "low": 0.02,
+   "change": -0.01
   },
   "KXNFLDELAY-26DEC25LARSEA-Y": {
    "series": "KXNFLDELAY",
@@ -343,13 +1229,20 @@
      "bid": 0.01,
      "ask": 0.06,
      "volume": 22.64
+    },
+    {
+     "date": "2026-12-18",
+     "mid": 0.045,
+     "bid": 0.02,
+     "ask": 0.07,
+     "volume": 132.51
     }
    ],
    "first": 0.035,
-   "latest": 0.035,
-   "high": 0.035,
+   "latest": 0.045,
+   "high": 0.045,
    "low": 0.035,
-   "change": 0.0
+   "change": 0.01
   },
   "KXNFLDELAY-26DEC27CARPIT-Y": {
    "series": "KXNFLDELAY",
@@ -367,6 +1260,13 @@
     },
     {
      "date": "2026-12-17",
+     "mid": 0.03,
+     "bid": 0.01,
+     "ask": 0.05,
+     "volume": 0.0
+    },
+    {
+     "date": "2026-12-18",
      "mid": 0.03,
      "bid": 0.01,
      "ask": 0.05,
@@ -399,6 +1299,13 @@
      "bid": 0.01,
      "ask": 0.05,
      "volume": 0.0
+    },
+    {
+     "date": "2026-12-18",
+     "mid": 0.03,
+     "bid": 0.01,
+     "ask": 0.05,
+     "volume": 0.0
     }
    ],
    "first": 0.03,
@@ -423,6 +1330,13 @@
     },
     {
      "date": "2026-12-17",
+     "mid": 0.035,
+     "bid": 0.01,
+     "ask": 0.06,
+     "volume": 18.75
+    },
+    {
+     "date": "2026-12-18",
      "mid": 0.035,
      "bid": 0.01,
      "ask": 0.06,
@@ -455,6 +1369,13 @@
      "bid": 0.01,
      "ask": 0.05,
      "volume": 0.0
+    },
+    {
+     "date": "2026-12-18",
+     "mid": 0.03,
+     "bid": 0.01,
+     "ask": 0.05,
+     "volume": 0.0
     }
    ],
    "first": 0.03,
@@ -483,13 +1404,20 @@
      "bid": 0.01,
      "ask": 0.05,
      "volume": 0.0
+    },
+    {
+     "date": "2026-12-18",
+     "mid": 0.01,
+     "bid": 0.0,
+     "ask": 0.11,
+     "volume": 110.86
     }
    ],
    "first": 0.03,
-   "latest": 0.03,
+   "latest": 0.01,
    "high": 0.03,
-   "low": 0.03,
-   "change": 0.0
+   "low": 0.01,
+   "change": -0.02
   },
   "KXNFLGAME-26DEC24HOUPHI-HOU": {
    "series": "KXNFLGAME",
@@ -511,13 +1439,20 @@
      "bid": 0.73,
      "ask": 0.74,
      "volume": 3367.05
+    },
+    {
+     "date": "2026-12-18",
+     "mid": 0.73,
+     "bid": 0.72,
+     "ask": 0.74,
+     "volume": 3490.48
     }
    ],
    "first": 0.73,
-   "latest": 0.735,
+   "latest": 0.73,
    "high": 0.735,
    "low": 0.73,
-   "change": 0.005
+   "change": 0.0
   },
   "KXNFLGAME-26DEC24HOUPHI-PHI": {
    "series": "KXNFLGAME",
@@ -539,13 +1474,20 @@
      "bid": 0.27,
      "ask": 0.28,
      "volume": 1803.35
+    },
+    {
+     "date": "2026-12-18",
+     "mid": 0.295,
+     "bid": 0.29,
+     "ask": 0.3,
+     "volume": 2623.12
     }
    ],
    "first": 0.265,
-   "latest": 0.275,
-   "high": 0.275,
+   "latest": 0.295,
+   "high": 0.295,
    "low": 0.265,
-   "change": 0.01
+   "change": 0.03
   },
   "KXNFLGAME-26DEC25BUFDEN-BUF": {
    "series": "KXNFLGAME",
@@ -567,13 +1509,20 @@
      "bid": 0.57,
      "ask": 0.59,
      "volume": 10813.01
+    },
+    {
+     "date": "2026-12-18",
+     "mid": 0.59,
+     "bid": 0.58,
+     "ask": 0.6,
+     "volume": 13286.94
     }
    ],
    "first": 0.595,
-   "latest": 0.58,
+   "latest": 0.59,
    "high": 0.595,
    "low": 0.58,
-   "change": -0.015
+   "change": -0.005
   },
   "KXNFLGAME-26DEC25BUFDEN-DEN": {
    "series": "KXNFLGAME",
@@ -595,13 +1544,20 @@
      "bid": 0.42,
      "ask": 0.43,
      "volume": 7239.53
+    },
+    {
+     "date": "2026-12-18",
+     "mid": 0.415,
+     "bid": 0.41,
+     "ask": 0.42,
+     "volume": 11225.86
     }
    ],
    "first": 0.415,
-   "latest": 0.425,
+   "latest": 0.415,
    "high": 0.425,
    "low": 0.415,
-   "change": 0.01
+   "change": 0.0
   },
   "KXNFLGAME-26DEC25GBCHI-CHI": {
    "series": "KXNFLGAME",
@@ -623,13 +1579,20 @@
      "bid": 0.68,
      "ask": 0.69,
      "volume": 6016.76
+    },
+    {
+     "date": "2026-12-18",
+     "mid": 0.675,
+     "bid": 0.67,
+     "ask": 0.68,
+     "volume": 8588.43
     }
    ],
    "first": 0.695,
-   "latest": 0.685,
+   "latest": 0.675,
    "high": 0.695,
-   "low": 0.685,
-   "change": -0.01
+   "low": 0.675,
+   "change": -0.02
   },
   "KXNFLGAME-26DEC25GBCHI-GB": {
    "series": "KXNFLGAME",
@@ -651,6 +1614,13 @@
      "bid": 0.33,
      "ask": 0.34,
      "volume": 7796.89
+    },
+    {
+     "date": "2026-12-18",
+     "mid": 0.335,
+     "bid": 0.33,
+     "ask": 0.34,
+     "volume": 10572.1
     }
    ],
    "first": 0.315,
@@ -679,13 +1649,20 @@
      "bid": 0.33,
      "ask": 0.35,
      "volume": 1551.0
+    },
+    {
+     "date": "2026-12-18",
+     "mid": 0.295,
+     "bid": 0.29,
+     "ask": 0.3,
+     "volume": 2237.71
     }
    ],
    "first": 0.315,
-   "latest": 0.34,
+   "latest": 0.295,
    "high": 0.34,
-   "low": 0.315,
-   "change": 0.025
+   "low": 0.295,
+   "change": -0.02
   },
   "KXNFLGAME-26DEC25LARSEA-SEA": {
    "series": "KXNFLGAME",
@@ -707,13 +1684,20 @@
      "bid": 0.65,
      "ask": 0.68,
      "volume": 3237.4
+    },
+    {
+     "date": "2026-12-18",
+     "mid": 0.705,
+     "bid": 0.7,
+     "ask": 0.71,
+     "volume": 3857.55
     }
    ],
    "first": 0.685,
-   "latest": 0.665,
-   "high": 0.685,
+   "latest": 0.705,
+   "high": 0.705,
    "low": 0.665,
-   "change": -0.02
+   "change": 0.02
   },
   "KXNFLGAME-26DEC26CININD-CIN": {
    "series": "KXNFLGAME",
@@ -735,13 +1719,20 @@
      "bid": 0.8,
      "ask": 0.82,
      "volume": 1135.74
+    },
+    {
+     "date": "2026-12-18",
+     "mid": 0.82,
+     "bid": 0.81,
+     "ask": 0.83,
+     "volume": 2075.65
     }
    ],
    "first": 0.805,
-   "latest": 0.81,
-   "high": 0.81,
+   "latest": 0.82,
+   "high": 0.82,
    "low": 0.805,
-   "change": 0.005
+   "change": 0.015
   },
   "KXNFLGAME-26DEC26CININD-IND": {
    "series": "KXNFLGAME",
@@ -763,13 +1754,20 @@
      "bid": 0.18,
      "ask": 0.2,
      "volume": 907.53
+    },
+    {
+     "date": "2026-12-18",
+     "mid": 0.18,
+     "bid": 0.17,
+     "ask": 0.19,
+     "volume": 1319.4
     }
    ],
    "first": 0.19,
-   "latest": 0.19,
+   "latest": 0.18,
    "high": 0.19,
-   "low": 0.19,
-   "change": 0.0
+   "low": 0.18,
+   "change": -0.01
   },
   "KXNFLGAME-26DEC26WASMIN-MIN": {
    "series": "KXNFLGAME",
@@ -791,13 +1789,20 @@
      "bid": 0.7,
      "ask": 0.72,
      "volume": 889.06
+    },
+    {
+     "date": "2026-12-18",
+     "mid": 0.745,
+     "bid": 0.74,
+     "ask": 0.75,
+     "volume": 1247.13
     }
    ],
    "first": 0.71,
-   "latest": 0.71,
-   "high": 0.71,
+   "latest": 0.745,
+   "high": 0.745,
    "low": 0.71,
-   "change": 0.0
+   "change": 0.035
   },
   "KXNFLGAME-26DEC26WASMIN-WAS": {
    "series": "KXNFLGAME",
@@ -819,13 +1824,20 @@
      "bid": 0.28,
      "ask": 0.31,
      "volume": 376.03
+    },
+    {
+     "date": "2026-12-18",
+     "mid": 0.27,
+     "bid": 0.26,
+     "ask": 0.28,
+     "volume": 526.4
     }
    ],
    "first": 0.29,
-   "latest": 0.295,
+   "latest": 0.27,
    "high": 0.295,
-   "low": 0.29,
-   "change": 0.005
+   "low": 0.27,
+   "change": -0.02
   },
   "KXNFLGAME-26DEC27ARINO-ARI": {
    "series": "KXNFLGAME",
@@ -847,6 +1859,13 @@
      "bid": 0.39,
      "ask": 0.4,
      "volume": 212.7
+    },
+    {
+     "date": "2026-12-18",
+     "mid": 0.395,
+     "bid": 0.39,
+     "ask": 0.4,
+     "volume": 248.66
     }
    ],
    "first": 0.4,
@@ -875,13 +1894,20 @@
      "bid": 0.58,
      "ask": 0.61,
      "volume": 102.21
+    },
+    {
+     "date": "2026-12-18",
+     "mid": 0.59,
+     "bid": 0.57,
+     "ask": 0.61,
+     "volume": 107.41
     }
    ],
    "first": 0.6,
-   "latest": 0.595,
+   "latest": 0.59,
    "high": 0.6,
-   "low": 0.595,
-   "change": -0.005
+   "low": 0.59,
+   "change": -0.01
   },
   "KXNFLGAME-26DEC27CARPIT-CAR": {
    "series": "KXNFLGAME",
@@ -903,6 +1929,13 @@
      "bid": 0.45,
      "ask": 0.49,
      "volume": 509.79
+    },
+    {
+     "date": "2026-12-18",
+     "mid": 0.47,
+     "bid": 0.46,
+     "ask": 0.48,
+     "volume": 1017.17
     }
    ],
    "first": 0.46,
@@ -931,6 +1964,13 @@
      "bid": 0.53,
      "ask": 0.54,
      "volume": 69.75
+    },
+    {
+     "date": "2026-12-18",
+     "mid": 0.535,
+     "bid": 0.53,
+     "ask": 0.54,
+     "volume": 208.34
     }
    ],
    "first": 0.54,
@@ -959,13 +1999,20 @@
      "bid": 0.5,
      "ask": 0.53,
      "volume": 23.66
+    },
+    {
+     "date": "2026-12-18",
+     "mid": 0.505,
+     "bid": 0.5,
+     "ask": 0.51,
+     "volume": 108.56
     }
    ],
    "first": 0.525,
-   "latest": 0.515,
+   "latest": 0.505,
    "high": 0.525,
-   "low": 0.515,
-   "change": -0.01
+   "low": 0.505,
+   "change": -0.02
   },
   "KXNFLGAME-26DEC27CLEBAL-CLE": {
    "series": "KXNFLGAME",
@@ -987,13 +2034,20 @@
      "bid": 0.48,
      "ask": 0.5,
      "volume": 1247.87
+    },
+    {
+     "date": "2026-12-18",
+     "mid": 0.495,
+     "bid": 0.49,
+     "ask": 0.5,
+     "volume": 2192.46
     }
    ],
    "first": 0.475,
-   "latest": 0.49,
-   "high": 0.49,
+   "latest": 0.495,
+   "high": 0.495,
    "low": 0.475,
-   "change": 0.015
+   "change": 0.02
   },
   "KXNFLGAME-26DEC27JACDAL-DAL": {
    "series": "KXNFLGAME",
@@ -1015,13 +2069,20 @@
      "bid": 0.37,
      "ask": 0.39,
      "volume": 249.42
+    },
+    {
+     "date": "2026-12-18",
+     "mid": 0.36,
+     "bid": 0.35,
+     "ask": 0.37,
+     "volume": 301.2
     }
    ],
    "first": 0.375,
-   "latest": 0.38,
+   "latest": 0.36,
    "high": 0.38,
-   "low": 0.375,
-   "change": 0.005
+   "low": 0.36,
+   "change": -0.015
   },
   "KXNFLGAME-26DEC27JACDAL-JAC": {
    "series": "KXNFLGAME",
@@ -1043,13 +2104,20 @@
      "bid": 0.62,
      "ask": 0.64,
      "volume": 1037.51
+    },
+    {
+     "date": "2026-12-18",
+     "mid": 0.64,
+     "bid": 0.63,
+     "ask": 0.65,
+     "volume": 1218.17
     }
    ],
    "first": 0.63,
-   "latest": 0.63,
-   "high": 0.63,
+   "latest": 0.64,
+   "high": 0.64,
    "low": 0.63,
-   "change": 0.0
+   "change": 0.01
   },
   "KXNFLGAME-26DEC27LACMIA-LAC": {
    "series": "KXNFLGAME",
@@ -1071,13 +2139,20 @@
      "bid": 0.6,
      "ask": 0.64,
      "volume": 506.62
+    },
+    {
+     "date": "2026-12-18",
+     "mid": 0.645,
+     "bid": 0.63,
+     "ask": 0.66,
+     "volume": 814.25
     }
    ],
    "first": 0.625,
-   "latest": 0.62,
-   "high": 0.625,
+   "latest": 0.645,
+   "high": 0.645,
    "low": 0.62,
-   "change": -0.005
+   "change": 0.02
   },
   "KXNFLGAME-26DEC27LACMIA-MIA": {
    "series": "KXNFLGAME",
@@ -1099,13 +2174,20 @@
      "bid": 0.36,
      "ask": 0.4,
      "volume": 181.65
+    },
+    {
+     "date": "2026-12-18",
+     "mid": 0.355,
+     "bid": 0.34,
+     "ask": 0.37,
+     "volume": 548.85
     }
    ],
    "first": 0.38,
-   "latest": 0.38,
+   "latest": 0.355,
    "high": 0.38,
-   "low": 0.38,
-   "change": 0.0
+   "low": 0.355,
+   "change": -0.025
   },
   "KXNFLGAME-26DEC27NENYJ-NE": {
    "series": "KXNFLGAME",
@@ -1127,6 +2209,13 @@
      "bid": 0.44,
      "ask": 0.46,
      "volume": 2237.51
+    },
+    {
+     "date": "2026-12-18",
+     "mid": 0.45,
+     "bid": 0.44,
+     "ask": 0.46,
+     "volume": 3001.4
     }
    ],
    "first": 0.455,
@@ -1155,13 +2244,20 @@
      "bid": 0.53,
      "ask": 0.56,
      "volume": 317.05
+    },
+    {
+     "date": "2026-12-18",
+     "mid": 0.55,
+     "bid": 0.54,
+     "ask": 0.56,
+     "volume": 358.34
     }
    ],
    "first": 0.555,
-   "latest": 0.545,
+   "latest": 0.55,
    "high": 0.555,
    "low": 0.545,
-   "change": -0.01
+   "change": -0.005
   },
   "KXNFLGAME-26DEC27SFKC-KC": {
    "series": "KXNFLGAME",
@@ -1183,13 +2279,20 @@
      "bid": 0.4,
      "ask": 0.41,
      "volume": 3922.87
+    },
+    {
+     "date": "2026-12-18",
+     "mid": 0.41,
+     "bid": 0.4,
+     "ask": 0.42,
+     "volume": 16231.68
     }
    ],
    "first": 0.395,
-   "latest": 0.405,
-   "high": 0.405,
+   "latest": 0.41,
+   "high": 0.41,
    "low": 0.395,
-   "change": 0.01
+   "change": 0.015
   },
   "KXNFLGAME-26DEC27SFKC-SF": {
    "series": "KXNFLGAME",
@@ -1211,6 +2314,13 @@
      "bid": 0.59,
      "ask": 0.6,
      "volume": 12323.86
+    },
+    {
+     "date": "2026-12-18",
+     "mid": 0.595,
+     "bid": 0.58,
+     "ask": 0.61,
+     "volume": 90861.73
     }
    ],
    "first": 0.605,
@@ -1239,13 +2349,20 @@
      "bid": 0.33,
      "ask": 0.35,
      "volume": 146.81
+    },
+    {
+     "date": "2026-12-18",
+     "mid": 0.35,
+     "bid": 0.34,
+     "ask": 0.36,
+     "volume": 246.56
     }
    ],
    "first": 0.35,
-   "latest": 0.34,
+   "latest": 0.35,
    "high": 0.35,
    "low": 0.34,
-   "change": -0.01
+   "change": 0.0
   },
   "KXNFLGAME-26DEC27TBATL-TB": {
    "series": "KXNFLGAME",
@@ -1267,13 +2384,20 @@
      "bid": 0.65,
      "ask": 0.66,
      "volume": 1085.44
+    },
+    {
+     "date": "2026-12-18",
+     "mid": 0.65,
+     "bid": 0.64,
+     "ask": 0.66,
+     "volume": 1127.88
     }
    ],
    "first": 0.65,
-   "latest": 0.655,
+   "latest": 0.65,
    "high": 0.655,
    "low": 0.65,
-   "change": 0.005
+   "change": 0.0
   },
   "KXNFLGAME-26DEC27TENLV-LV": {
    "series": "KXNFLGAME",
@@ -1295,13 +2419,20 @@
      "bid": 0.56,
      "ask": 0.58,
      "volume": 96.2
+    },
+    {
+     "date": "2026-12-18",
+     "mid": 0.565,
+     "bid": 0.55,
+     "ask": 0.58,
+     "volume": 197.2
     }
    ],
    "first": 0.565,
-   "latest": 0.57,
+   "latest": 0.565,
    "high": 0.57,
    "low": 0.565,
-   "change": 0.005
+   "change": 0.0
   },
   "KXNFLGAME-26DEC27TENLV-TEN": {
    "series": "KXNFLGAME",
@@ -1323,13 +2454,20 @@
      "bid": 0.42,
      "ask": 0.44,
      "volume": 240.44
+    },
+    {
+     "date": "2026-12-18",
+     "mid": 0.425,
+     "bid": 0.41,
+     "ask": 0.44,
+     "volume": 255.64
     }
    ],
    "first": 0.42,
-   "latest": 0.43,
+   "latest": 0.425,
    "high": 0.43,
    "low": 0.42,
-   "change": 0.01
+   "change": 0.005
   },
   "KXNFLGAME-26DEC28NYGDET-DET": {
    "series": "KXNFLGAME",
@@ -1351,13 +2489,20 @@
      "bid": 0.71,
      "ask": 0.74,
      "volume": 252.63
+    },
+    {
+     "date": "2026-12-18",
+     "mid": 0.715,
+     "bid": 0.7,
+     "ask": 0.73,
+     "volume": 352.5
     }
    ],
    "first": 0.73,
-   "latest": 0.725,
+   "latest": 0.715,
    "high": 0.73,
-   "low": 0.725,
-   "change": -0.005
+   "low": 0.715,
+   "change": -0.015
   },
   "KXNFLGAME-26DEC28NYGDET-NYG": {
    "series": "KXNFLGAME",
@@ -1379,6 +2524,13 @@
      "bid": 0.26,
      "ask": 0.3,
      "volume": 280.99
+    },
+    {
+     "date": "2026-12-18",
+     "mid": 0.28,
+     "bid": 0.27,
+     "ask": 0.29,
+     "volume": 407.1
     }
    ],
    "first": 0.27,
@@ -1386,6 +2538,972 @@
    "high": 0.28,
    "low": 0.27,
    "change": 0.01
+  },
+  "KXNFLSPREAD-26DEC24HOUPHI-HOU10": {
+   "series": "KXNFLSPREAD",
+   "event": "Houston vs Philadelphia: Spread",
+   "game_date": "2026-12-24",
+   "title": "Houston wins by over 9.5 points?",
+   "subtitle": "Houston wins by over 9.5 points",
+   "path": [
+    {
+     "date": "2026-12-18",
+     "mid": 0.395,
+     "bid": 0.37,
+     "ask": 0.42,
+     "volume": 0.0
+    }
+   ],
+   "first": 0.395,
+   "latest": 0.395,
+   "high": 0.395,
+   "low": 0.395,
+   "change": 0.0
+  },
+  "KXNFLSPREAD-26DEC24HOUPHI-HOU11": {
+   "series": "KXNFLSPREAD",
+   "event": "Houston vs Philadelphia: Spread",
+   "game_date": "2026-12-24",
+   "title": "Houston wins by over 10.5 points?",
+   "subtitle": "Houston wins by over 10.5 points",
+   "path": [
+    {
+     "date": "2026-12-18",
+     "mid": 0.36,
+     "bid": 0.34,
+     "ask": 0.38,
+     "volume": 0.0
+    }
+   ],
+   "first": 0.36,
+   "latest": 0.36,
+   "high": 0.36,
+   "low": 0.36,
+   "change": 0.0
+  },
+  "KXNFLSPREAD-26DEC24HOUPHI-HOU14": {
+   "series": "KXNFLSPREAD",
+   "event": "Houston vs Philadelphia: Spread",
+   "game_date": "2026-12-24",
+   "title": "Houston wins by over 13.5 points?",
+   "subtitle": "Houston wins by over 13.5 points",
+   "path": [
+    {
+     "date": "2026-12-18",
+     "mid": 0.3,
+     "bid": 0.28,
+     "ask": 0.32,
+     "volume": 0.0
+    }
+   ],
+   "first": 0.3,
+   "latest": 0.3,
+   "high": 0.3,
+   "low": 0.3,
+   "change": 0.0
+  },
+  "KXNFLSPREAD-26DEC24HOUPHI-HOU15": {
+   "series": "KXNFLSPREAD",
+   "event": "Houston vs Philadelphia: Spread",
+   "game_date": "2026-12-24",
+   "title": "Houston wins by over 14.5 points?",
+   "subtitle": "Houston wins by over 14.5 points",
+   "path": [
+    {
+     "date": "2026-12-18",
+     "mid": 0.265,
+     "bid": 0.25,
+     "ask": 0.28,
+     "volume": 0.0
+    }
+   ],
+   "first": 0.265,
+   "latest": 0.265,
+   "high": 0.265,
+   "low": 0.265,
+   "change": 0.0
+  },
+  "KXNFLSPREAD-26DEC24HOUPHI-HOU17": {
+   "series": "KXNFLSPREAD",
+   "event": "Houston vs Philadelphia: Spread",
+   "game_date": "2026-12-24",
+   "title": "Houston wins by over 16.5 points?",
+   "subtitle": "Houston wins by over 16.5 points",
+   "path": [
+    {
+     "date": "2026-12-18",
+     "mid": 0.225,
+     "bid": 0.21,
+     "ask": 0.24,
+     "volume": 0.0
+    }
+   ],
+   "first": 0.225,
+   "latest": 0.225,
+   "high": 0.225,
+   "low": 0.225,
+   "change": 0.0
+  },
+  "KXNFLSPREAD-26DEC24HOUPHI-HOU18": {
+   "series": "KXNFLSPREAD",
+   "event": "Houston vs Philadelphia: Spread",
+   "game_date": "2026-12-24",
+   "title": "Houston wins by over 17.5 points?",
+   "subtitle": "Houston wins by over 17.5 points",
+   "path": [
+    {
+     "date": "2026-12-18",
+     "mid": 0.195,
+     "bid": 0.18,
+     "ask": 0.21,
+     "volume": 0.0
+    }
+   ],
+   "first": 0.195,
+   "latest": 0.195,
+   "high": 0.195,
+   "low": 0.195,
+   "change": 0.0
+  },
+  "KXNFLSPREAD-26DEC24HOUPHI-HOU2": {
+   "series": "KXNFLSPREAD",
+   "event": "Houston vs Philadelphia: Spread",
+   "game_date": "2026-12-24",
+   "title": "Houston wins by over 1.5 points?",
+   "subtitle": "Houston wins by over 1.5 points",
+   "path": [
+    {
+     "date": "2026-12-18",
+     "mid": 0.7,
+     "bid": 0.68,
+     "ask": 0.72,
+     "volume": 0.0
+    }
+   ],
+   "first": 0.7,
+   "latest": 0.7,
+   "high": 0.7,
+   "low": 0.7,
+   "change": 0.0
+  },
+  "KXNFLSPREAD-26DEC24HOUPHI-HOU21": {
+   "series": "KXNFLSPREAD",
+   "event": "Houston vs Philadelphia: Spread",
+   "game_date": "2026-12-24",
+   "title": "Houston wins by over 20.5 points?",
+   "subtitle": "Houston wins by over 20.5 points",
+   "path": [
+    {
+     "date": "2026-12-18",
+     "mid": 0.15,
+     "bid": 0.13,
+     "ask": 0.17,
+     "volume": 0.0
+    }
+   ],
+   "first": 0.15,
+   "latest": 0.15,
+   "high": 0.15,
+   "low": 0.15,
+   "change": 0.0
+  },
+  "KXNFLSPREAD-26DEC24HOUPHI-HOU24": {
+   "series": "KXNFLSPREAD",
+   "event": "Houston vs Philadelphia: Spread",
+   "game_date": "2026-12-24",
+   "title": "Houston wins by over 23.5 points?",
+   "subtitle": "Houston wins by over 23.5 points",
+   "path": [
+    {
+     "date": "2026-12-18",
+     "mid": 0.11,
+     "bid": 0.09,
+     "ask": 0.13,
+     "volume": 0.0
+    }
+   ],
+   "first": 0.11,
+   "latest": 0.11,
+   "high": 0.11,
+   "low": 0.11,
+   "change": 0.0
+  },
+  "KXNFLSPREAD-26DEC24HOUPHI-HOU28": {
+   "series": "KXNFLSPREAD",
+   "event": "Houston vs Philadelphia: Spread",
+   "game_date": "2026-12-24",
+   "title": "Houston wins by over 27.5 points?",
+   "subtitle": "Houston wins by over 27.5 points",
+   "path": [
+    {
+     "date": "2026-12-18",
+     "mid": 0.07,
+     "bid": 0.05,
+     "ask": 0.09,
+     "volume": 0.0
+    }
+   ],
+   "first": 0.07,
+   "latest": 0.07,
+   "high": 0.07,
+   "low": 0.07,
+   "change": 0.0
+  },
+  "KXNFLSPREAD-26DEC24HOUPHI-HOU3": {
+   "series": "KXNFLSPREAD",
+   "event": "Houston vs Philadelphia: Spread",
+   "game_date": "2026-12-24",
+   "title": "Houston wins by over 2.5 points?",
+   "subtitle": "Houston wins by over 2.5 points",
+   "path": [
+    {
+     "date": "2026-12-18",
+     "mid": 0.675,
+     "bid": 0.65,
+     "ask": 0.7,
+     "volume": 6.96
+    }
+   ],
+   "first": 0.675,
+   "latest": 0.675,
+   "high": 0.675,
+   "low": 0.675,
+   "change": 0.0
+  },
+  "KXNFLSPREAD-26DEC24HOUPHI-HOU4": {
+   "series": "KXNFLSPREAD",
+   "event": "Houston vs Philadelphia: Spread",
+   "game_date": "2026-12-24",
+   "title": "Houston wins by over 3.5 points?",
+   "subtitle": "Houston wins by over 3.5 points",
+   "path": [
+    {
+     "date": "2026-12-18",
+     "mid": 0.6,
+     "bid": 0.58,
+     "ask": 0.62,
+     "volume": 0.0
+    }
+   ],
+   "first": 0.6,
+   "latest": 0.6,
+   "high": 0.6,
+   "low": 0.6,
+   "change": 0.0
+  },
+  "KXNFLSPREAD-26DEC24HOUPHI-HOU5": {
+   "series": "KXNFLSPREAD",
+   "event": "Houston vs Philadelphia: Spread",
+   "game_date": "2026-12-24",
+   "title": "Houston wins by over 4.5 points?",
+   "subtitle": "Houston wins by over 4.5 points",
+   "path": [
+    {
+     "date": "2026-12-18",
+     "mid": 0.565,
+     "bid": 0.54,
+     "ask": 0.59,
+     "volume": 0.0
+    }
+   ],
+   "first": 0.565,
+   "latest": 0.565,
+   "high": 0.565,
+   "low": 0.565,
+   "change": 0.0
+  },
+  "KXNFLSPREAD-26DEC24HOUPHI-HOU6": {
+   "series": "KXNFLSPREAD",
+   "event": "Houston vs Philadelphia: Spread",
+   "game_date": "2026-12-24",
+   "title": "Houston wins by over 5.5 points?",
+   "subtitle": "Houston wins by over 5.5 points",
+   "path": [
+    {
+     "date": "2026-12-18",
+     "mid": 0.54,
+     "bid": 0.52,
+     "ask": 0.56,
+     "volume": 0.0
+    }
+   ],
+   "first": 0.54,
+   "latest": 0.54,
+   "high": 0.54,
+   "low": 0.54,
+   "change": 0.0
+  },
+  "KXNFLSPREAD-26DEC24HOUPHI-HOU7": {
+   "series": "KXNFLSPREAD",
+   "event": "Houston vs Philadelphia: Spread",
+   "game_date": "2026-12-24",
+   "title": "Houston wins by over 6.5 points?",
+   "subtitle": "Houston wins by over 6.5 points",
+   "path": [
+    {
+     "date": "2026-12-18",
+     "mid": 0.485,
+     "bid": 0.47,
+     "ask": 0.5,
+     "volume": 127.99
+    }
+   ],
+   "first": 0.485,
+   "latest": 0.485,
+   "high": 0.485,
+   "low": 0.485,
+   "change": 0.0
+  },
+  "KXNFLSPREAD-26DEC24HOUPHI-HOU8": {
+   "series": "KXNFLSPREAD",
+   "event": "Houston vs Philadelphia: Spread",
+   "game_date": "2026-12-24",
+   "title": "Houston wins by over 7.5 points?",
+   "subtitle": "Houston wins by over 7.5 points",
+   "path": [
+    {
+     "date": "2026-12-18",
+     "mid": 0.44,
+     "bid": 0.42,
+     "ask": 0.46,
+     "volume": 0.0
+    }
+   ],
+   "first": 0.44,
+   "latest": 0.44,
+   "high": 0.44,
+   "low": 0.44,
+   "change": 0.0
+  },
+  "KXNFLSPREAD-26DEC24HOUPHI-PHI10": {
+   "series": "KXNFLSPREAD",
+   "event": "Houston vs Philadelphia: Spread",
+   "game_date": "2026-12-24",
+   "title": "Philadelphia wins by over 9.5 points?",
+   "subtitle": "Philadelphia wins by over 9.5 points",
+   "path": [
+    {
+     "date": "2026-12-18",
+     "mid": 0.07,
+     "bid": 0.06,
+     "ask": 0.08,
+     "volume": 0.0
+    }
+   ],
+   "first": 0.07,
+   "latest": 0.07,
+   "high": 0.07,
+   "low": 0.07,
+   "change": 0.0
+  },
+  "KXNFLSPREAD-26DEC24HOUPHI-PHI11": {
+   "series": "KXNFLSPREAD",
+   "event": "Houston vs Philadelphia: Spread",
+   "game_date": "2026-12-24",
+   "title": "Philadelphia wins by over 10.5 points?",
+   "subtitle": "Philadelphia wins by over 10.5 points",
+   "path": [
+    {
+     "date": "2026-12-18",
+     "mid": 0.065,
+     "bid": 0.05,
+     "ask": 0.08,
+     "volume": 0.0
+    }
+   ],
+   "first": 0.065,
+   "latest": 0.065,
+   "high": 0.065,
+   "low": 0.065,
+   "change": 0.0
+  },
+  "KXNFLSPREAD-26DEC24HOUPHI-PHI14": {
+   "series": "KXNFLSPREAD",
+   "event": "Houston vs Philadelphia: Spread",
+   "game_date": "2026-12-24",
+   "title": "Philadelphia wins by over 13.5 points?",
+   "subtitle": "Philadelphia wins by over 13.5 points",
+   "path": [
+    {
+     "date": "2026-12-18",
+     "mid": 0.055,
+     "bid": 0.04,
+     "ask": 0.07,
+     "volume": 0.0
+    }
+   ],
+   "first": 0.055,
+   "latest": 0.055,
+   "high": 0.055,
+   "low": 0.055,
+   "change": 0.0
+  },
+  "KXNFLSPREAD-26DEC24HOUPHI-PHI15": {
+   "series": "KXNFLSPREAD",
+   "event": "Houston vs Philadelphia: Spread",
+   "game_date": "2026-12-24",
+   "title": "Philadelphia wins by over 14.5 points?",
+   "subtitle": "Philadelphia wins by over 14.5 points",
+   "path": [
+    {
+     "date": "2026-12-18",
+     "mid": 0.045,
+     "bid": 0.03,
+     "ask": 0.06,
+     "volume": 0.0
+    }
+   ],
+   "first": 0.045,
+   "latest": 0.045,
+   "high": 0.045,
+   "low": 0.045,
+   "change": 0.0
+  },
+  "KXNFLSPREAD-26DEC24HOUPHI-PHI2": {
+   "series": "KXNFLSPREAD",
+   "event": "Houston vs Philadelphia: Spread",
+   "game_date": "2026-12-24",
+   "title": "Philadelphia wins by over 1.5 points?",
+   "subtitle": "Philadelphia wins by over 1.5 points",
+   "path": [
+    {
+     "date": "2026-12-18",
+     "mid": 0.245,
+     "bid": 0.23,
+     "ask": 0.26,
+     "volume": 144.0
+    }
+   ],
+   "first": 0.245,
+   "latest": 0.245,
+   "high": 0.245,
+   "low": 0.245,
+   "change": 0.0
+  },
+  "KXNFLSPREAD-26DEC24HOUPHI-PHI3": {
+   "series": "KXNFLSPREAD",
+   "event": "Houston vs Philadelphia: Spread",
+   "game_date": "2026-12-24",
+   "title": "Philadelphia wins by over 2.5 points?",
+   "subtitle": "Philadelphia wins by over 2.5 points",
+   "path": [
+    {
+     "date": "2026-12-18",
+     "mid": 0.23,
+     "bid": 0.21,
+     "ask": 0.25,
+     "volume": 0.0
+    }
+   ],
+   "first": 0.23,
+   "latest": 0.23,
+   "high": 0.23,
+   "low": 0.23,
+   "change": 0.0
+  },
+  "KXNFLSPREAD-26DEC24HOUPHI-PHI4": {
+   "series": "KXNFLSPREAD",
+   "event": "Houston vs Philadelphia: Spread",
+   "game_date": "2026-12-24",
+   "title": "Philadelphia wins by over 3.5 points?",
+   "subtitle": "Philadelphia wins by over 3.5 points",
+   "path": [
+    {
+     "date": "2026-12-18",
+     "mid": 0.175,
+     "bid": 0.16,
+     "ask": 0.19,
+     "volume": 0.0
+    }
+   ],
+   "first": 0.175,
+   "latest": 0.175,
+   "high": 0.175,
+   "low": 0.175,
+   "change": 0.0
+  },
+  "KXNFLSPREAD-26DEC24HOUPHI-PHI5": {
+   "series": "KXNFLSPREAD",
+   "event": "Houston vs Philadelphia: Spread",
+   "game_date": "2026-12-24",
+   "title": "Philadelphia wins by over 4.5 points?",
+   "subtitle": "Philadelphia wins by over 4.5 points",
+   "path": [
+    {
+     "date": "2026-12-18",
+     "mid": 0.15,
+     "bid": 0.14,
+     "ask": 0.16,
+     "volume": 0.0
+    }
+   ],
+   "first": 0.15,
+   "latest": 0.15,
+   "high": 0.15,
+   "low": 0.15,
+   "change": 0.0
+  },
+  "KXNFLSPREAD-26DEC24HOUPHI-PHI6": {
+   "series": "KXNFLSPREAD",
+   "event": "Houston vs Philadelphia: Spread",
+   "game_date": "2026-12-24",
+   "title": "Philadelphia wins by over 5.5 points?",
+   "subtitle": "Philadelphia wins by over 5.5 points",
+   "path": [
+    {
+     "date": "2026-12-18",
+     "mid": 0.145,
+     "bid": 0.13,
+     "ask": 0.16,
+     "volume": 0.0
+    }
+   ],
+   "first": 0.145,
+   "latest": 0.145,
+   "high": 0.145,
+   "low": 0.145,
+   "change": 0.0
+  },
+  "KXNFLSPREAD-26DEC24HOUPHI-PHI7": {
+   "series": "KXNFLSPREAD",
+   "event": "Houston vs Philadelphia: Spread",
+   "game_date": "2026-12-24",
+   "title": "Philadelphia wins by over 6.5 points?",
+   "subtitle": "Philadelphia wins by over 6.5 points",
+   "path": [
+    {
+     "date": "2026-12-18",
+     "mid": 0.12,
+     "bid": 0.11,
+     "ask": 0.13,
+     "volume": 0.0
+    }
+   ],
+   "first": 0.12,
+   "latest": 0.12,
+   "high": 0.12,
+   "low": 0.12,
+   "change": 0.0
+  },
+  "KXNFLSPREAD-26DEC24HOUPHI-PHI8": {
+   "series": "KXNFLSPREAD",
+   "event": "Houston vs Philadelphia: Spread",
+   "game_date": "2026-12-24",
+   "title": "Philadelphia wins by over 7.5 points?",
+   "subtitle": "Philadelphia wins by over 7.5 points",
+   "path": [
+    {
+     "date": "2026-12-18",
+     "mid": 0.1,
+     "bid": 0.08,
+     "ask": 0.12,
+     "volume": 0.0
+    }
+   ],
+   "first": 0.1,
+   "latest": 0.1,
+   "high": 0.1,
+   "low": 0.1,
+   "change": 0.0
+  },
+  "KXNFLTOTAL-26DEC24HOUPHI-21": {
+   "series": "KXNFLTOTAL",
+   "event": "Houston vs Philadelphia: Total Points",
+   "game_date": "2026-12-24",
+   "title": "Full Game: over 20.5 points scored?",
+   "subtitle": "Over 20.5 points",
+   "path": [
+    {
+     "date": "2026-12-18",
+     "mid": 0.94,
+     "bid": 0.92,
+     "ask": 0.96,
+     "volume": 0.0
+    }
+   ],
+   "first": 0.94,
+   "latest": 0.94,
+   "high": 0.94,
+   "low": 0.94,
+   "change": 0.0
+  },
+  "KXNFLTOTAL-26DEC24HOUPHI-24": {
+   "series": "KXNFLTOTAL",
+   "event": "Houston vs Philadelphia: Total Points",
+   "game_date": "2026-12-24",
+   "title": "Full Game: over 23.5 points scored?",
+   "subtitle": "Over 23.5 points",
+   "path": [
+    {
+     "date": "2026-12-18",
+     "mid": 0.91,
+     "bid": 0.89,
+     "ask": 0.93,
+     "volume": 0.0
+    }
+   ],
+   "first": 0.91,
+   "latest": 0.91,
+   "high": 0.91,
+   "low": 0.91,
+   "change": 0.0
+  },
+  "KXNFLTOTAL-26DEC24HOUPHI-27": {
+   "series": "KXNFLTOTAL",
+   "event": "Houston vs Philadelphia: Total Points",
+   "game_date": "2026-12-24",
+   "title": "Full Game: over 26.5 points scored?",
+   "subtitle": "Over 26.5 points",
+   "path": [
+    {
+     "date": "2026-12-18",
+     "mid": 0.875,
+     "bid": 0.86,
+     "ask": 0.89,
+     "volume": 31.0
+    }
+   ],
+   "first": 0.875,
+   "latest": 0.875,
+   "high": 0.875,
+   "low": 0.875,
+   "change": 0.0
+  },
+  "KXNFLTOTAL-26DEC24HOUPHI-30": {
+   "series": "KXNFLTOTAL",
+   "event": "Houston vs Philadelphia: Total Points",
+   "game_date": "2026-12-24",
+   "title": "Full Game: over 29.5 points scored?",
+   "subtitle": "Over 29.5 points",
+   "path": [
+    {
+     "date": "2026-12-18",
+     "mid": 0.83,
+     "bid": 0.81,
+     "ask": 0.85,
+     "volume": 255.0
+    }
+   ],
+   "first": 0.83,
+   "latest": 0.83,
+   "high": 0.83,
+   "low": 0.83,
+   "change": 0.0
+  },
+  "KXNFLTOTAL-26DEC24HOUPHI-33": {
+   "series": "KXNFLTOTAL",
+   "event": "Houston vs Philadelphia: Total Points",
+   "game_date": "2026-12-24",
+   "title": "Full Game: over 32.5 points scored?",
+   "subtitle": "Over 32.5 points",
+   "path": [
+    {
+     "date": "2026-12-18",
+     "mid": 0.76,
+     "bid": 0.74,
+     "ask": 0.78,
+     "volume": 255.0
+    }
+   ],
+   "first": 0.76,
+   "latest": 0.76,
+   "high": 0.76,
+   "low": 0.76,
+   "change": 0.0
+  },
+  "KXNFLTOTAL-26DEC24HOUPHI-36": {
+   "series": "KXNFLTOTAL",
+   "event": "Houston vs Philadelphia: Total Points",
+   "game_date": "2026-12-24",
+   "title": "Full Game: over 35.5 points scored?",
+   "subtitle": "Over 35.5 points",
+   "path": [
+    {
+     "date": "2026-12-18",
+     "mid": 0.67,
+     "bid": 0.65,
+     "ask": 0.69,
+     "volume": 255.0
+    }
+   ],
+   "first": 0.67,
+   "latest": 0.67,
+   "high": 0.67,
+   "low": 0.67,
+   "change": 0.0
+  },
+  "KXNFLTOTAL-26DEC24HOUPHI-39": {
+   "series": "KXNFLTOTAL",
+   "event": "Houston vs Philadelphia: Total Points",
+   "game_date": "2026-12-24",
+   "title": "Full Game: over 38.5 points scored?",
+   "subtitle": "Over 38.5 points",
+   "path": [
+    {
+     "date": "2026-12-18",
+     "mid": 0.585,
+     "bid": 0.56,
+     "ask": 0.61,
+     "volume": 255.0
+    }
+   ],
+   "first": 0.585,
+   "latest": 0.585,
+   "high": 0.585,
+   "low": 0.585,
+   "change": 0.0
+  },
+  "KXNFLTOTAL-26DEC24HOUPHI-40": {
+   "series": "KXNFLTOTAL",
+   "event": "Houston vs Philadelphia: Total Points",
+   "game_date": "2026-12-24",
+   "title": "Full Game: over 39.5 points scored?",
+   "subtitle": "Over 39.5 points",
+   "path": [
+    {
+     "date": "2026-12-18",
+     "mid": 0.55,
+     "bid": 0.53,
+     "ask": 0.57,
+     "volume": 255.0
+    }
+   ],
+   "first": 0.55,
+   "latest": 0.55,
+   "high": 0.55,
+   "low": 0.55,
+   "change": 0.0
+  },
+  "KXNFLTOTAL-26DEC24HOUPHI-41": {
+   "series": "KXNFLTOTAL",
+   "event": "Houston vs Philadelphia: Total Points",
+   "game_date": "2026-12-24",
+   "title": "Full Game: over 40.5 points scored?",
+   "subtitle": "Over 40.5 points",
+   "path": [
+    {
+     "date": "2026-12-18",
+     "mid": 0.495,
+     "bid": 0.47,
+     "ask": 0.52,
+     "volume": 27.76
+    }
+   ],
+   "first": 0.495,
+   "latest": 0.495,
+   "high": 0.495,
+   "low": 0.495,
+   "change": 0.0
+  },
+  "KXNFLTOTAL-26DEC24HOUPHI-42": {
+   "series": "KXNFLTOTAL",
+   "event": "Houston vs Philadelphia: Total Points",
+   "game_date": "2026-12-24",
+   "title": "Full Game: over 41.5 points scored?",
+   "subtitle": "Over 41.5 points",
+   "path": [
+    {
+     "date": "2026-12-18",
+     "mid": 0.455,
+     "bid": 0.43,
+     "ask": 0.48,
+     "volume": 5.19
+    }
+   ],
+   "first": 0.455,
+   "latest": 0.455,
+   "high": 0.455,
+   "low": 0.455,
+   "change": 0.0
+  },
+  "KXNFLTOTAL-26DEC24HOUPHI-43": {
+   "series": "KXNFLTOTAL",
+   "event": "Houston vs Philadelphia: Total Points",
+   "game_date": "2026-12-24",
+   "title": "Full Game: over 42.5 points scored?",
+   "subtitle": "Over 42.5 points",
+   "path": [
+    {
+     "date": "2026-12-18",
+     "mid": 0.43,
+     "bid": 0.41,
+     "ask": 0.45,
+     "volume": 1118.33
+    }
+   ],
+   "first": 0.43,
+   "latest": 0.43,
+   "high": 0.43,
+   "low": 0.43,
+   "change": 0.0
+  },
+  "KXNFLTOTAL-26DEC24HOUPHI-44": {
+   "series": "KXNFLTOTAL",
+   "event": "Houston vs Philadelphia: Total Points",
+   "game_date": "2026-12-24",
+   "title": "Full Game: over 43.5 points scored?",
+   "subtitle": "Over 43.5 points",
+   "path": [
+    {
+     "date": "2026-12-18",
+     "mid": 0.425,
+     "bid": 0.4,
+     "ask": 0.45,
+     "volume": 771.0
+    }
+   ],
+   "first": 0.425,
+   "latest": 0.425,
+   "high": 0.425,
+   "low": 0.425,
+   "change": 0.0
+  },
+  "KXNFLTOTAL-26DEC24HOUPHI-45": {
+   "series": "KXNFLTOTAL",
+   "event": "Houston vs Philadelphia: Total Points",
+   "game_date": "2026-12-24",
+   "title": "Full Game: over 44.5 points scored?",
+   "subtitle": "Over 44.5 points",
+   "path": [
+    {
+     "date": "2026-12-18",
+     "mid": 0.4,
+     "bid": 0.37,
+     "ask": 0.43,
+     "volume": 255.0
+    }
+   ],
+   "first": 0.4,
+   "latest": 0.4,
+   "high": 0.4,
+   "low": 0.4,
+   "change": 0.0
+  },
+  "KXNFLTOTAL-26DEC24HOUPHI-48": {
+   "series": "KXNFLTOTAL",
+   "event": "Houston vs Philadelphia: Total Points",
+   "game_date": "2026-12-24",
+   "title": "Full Game: over 47.5 points scored?",
+   "subtitle": "Over 47.5 points",
+   "path": [
+    {
+     "date": "2026-12-18",
+     "mid": 0.315,
+     "bid": 0.29,
+     "ask": 0.34,
+     "volume": 255.0
+    }
+   ],
+   "first": 0.315,
+   "latest": 0.315,
+   "high": 0.315,
+   "low": 0.315,
+   "change": 0.0
+  },
+  "KXNFLTOTAL-26DEC24HOUPHI-51": {
+   "series": "KXNFLTOTAL",
+   "event": "Houston vs Philadelphia: Total Points",
+   "game_date": "2026-12-24",
+   "title": "Full Game: over 50.5 points scored?",
+   "subtitle": "Over 50.5 points",
+   "path": [
+    {
+     "date": "2026-12-18",
+     "mid": 0.255,
+     "bid": 0.23,
+     "ask": 0.28,
+     "volume": 255.0
+    }
+   ],
+   "first": 0.255,
+   "latest": 0.255,
+   "high": 0.255,
+   "low": 0.255,
+   "change": 0.0
+  },
+  "KXNFLTOTAL-26DEC24HOUPHI-54": {
+   "series": "KXNFLTOTAL",
+   "event": "Houston vs Philadelphia: Total Points",
+   "game_date": "2026-12-24",
+   "title": "Full Game: over 53.5 points scored?",
+   "subtitle": "Over 53.5 points",
+   "path": [
+    {
+     "date": "2026-12-18",
+     "mid": 0.185,
+     "bid": 0.17,
+     "ask": 0.2,
+     "volume": 255.0
+    }
+   ],
+   "first": 0.185,
+   "latest": 0.185,
+   "high": 0.185,
+   "low": 0.185,
+   "change": 0.0
+  },
+  "KXNFLTOTAL-26DEC24HOUPHI-57": {
+   "series": "KXNFLTOTAL",
+   "event": "Houston vs Philadelphia: Total Points",
+   "game_date": "2026-12-24",
+   "title": "Full Game: over 56.5 points scored?",
+   "subtitle": "Over 56.5 points",
+   "path": [
+    {
+     "date": "2026-12-18",
+     "mid": 0.135,
+     "bid": 0.12,
+     "ask": 0.15,
+     "volume": 255.0
+    }
+   ],
+   "first": 0.135,
+   "latest": 0.135,
+   "high": 0.135,
+   "low": 0.135,
+   "change": 0.0
+  },
+  "KXNFLTOTAL-26DEC24HOUPHI-60": {
+   "series": "KXNFLTOTAL",
+   "event": "Houston vs Philadelphia: Total Points",
+   "game_date": "2026-12-24",
+   "title": "Full Game: over 59.5 points scored?",
+   "subtitle": "Over 59.5 points",
+   "path": [
+    {
+     "date": "2026-12-18",
+     "mid": 0.1,
+     "bid": 0.08,
+     "ask": 0.12,
+     "volume": 280.0
+    }
+   ],
+   "first": 0.1,
+   "latest": 0.1,
+   "high": 0.1,
+   "low": 0.1,
+   "change": 0.0
+  },
+  "KXNFLTOTAL-26DEC24HOUPHI-63": {
+   "series": "KXNFLTOTAL",
+   "event": "Houston vs Philadelphia: Total Points",
+   "game_date": "2026-12-24",
+   "title": "Full Game: over 62.5 points scored?",
+   "subtitle": "Over 62.5 points",
+   "path": [
+    {
+     "date": "2026-12-18",
+     "mid": 0.07,
+     "bid": 0.04,
+     "ask": 0.1,
+     "volume": 0.0
+    }
+   ],
+   "first": 0.07,
+   "latest": 0.07,
+   "high": 0.07,
+   "low": 0.07,
+   "change": 0.0
   }
  }
 }
