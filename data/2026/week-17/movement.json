@@ -1,9 +1,179 @@
 {
- "updated": "2026-12-22",
+ "updated": "2026-12-23",
  "days": [
-  "2026-12-22"
+  "2026-12-22",
+  "2026-12-23"
  ],
- "top_movers": [],
+ "top_movers": [
+  {
+   "ticker": "KXNFLGAME-27JAN03MINNYJ-MIN",
+   "title": "Minnesota wins",
+   "subtitle": "Minnesota",
+   "first": 0.665,
+   "latest": 0.645,
+   "change": -0.02
+  },
+  {
+   "ticker": "KXNFLGAME-27JAN03SEACAR-CAR",
+   "title": "Carolina wins",
+   "subtitle": "Carolina",
+   "first": 0.38,
+   "latest": 0.36,
+   "change": -0.02
+  },
+  {
+   "ticker": "KXNFLGAME-27JAN03LVARI-ARI",
+   "title": "Arizona wins",
+   "subtitle": "Arizona",
+   "first": 0.375,
+   "latest": 0.39,
+   "change": 0.015
+  },
+  {
+   "ticker": "KXNFLGAME-27JAN03NYGDAL-NYG",
+   "title": "New York G wins",
+   "subtitle": "New York G",
+   "first": 0.435,
+   "latest": 0.45,
+   "change": 0.015
+  },
+  {
+   "ticker": "KXNFLGAME-26DEC31BALCIN-BAL",
+   "title": "Baltimore wins",
+   "subtitle": "Baltimore",
+   "first": 0.26,
+   "latest": 0.27,
+   "change": 0.01
+  },
+  {
+   "ticker": "KXNFLGAME-27JAN03INDCLE-CLE",
+   "title": "Cleveland wins",
+   "subtitle": "Cleveland",
+   "first": 0.695,
+   "latest": 0.705,
+   "change": 0.01
+  },
+  {
+   "ticker": "KXNFLGAME-27JAN03INDCLE-IND",
+   "title": "Indianapolis wins",
+   "subtitle": "Indianapolis",
+   "first": 0.305,
+   "latest": 0.295,
+   "change": -0.01
+  },
+  {
+   "ticker": "KXNFLGAME-27JAN03LVARI-LV",
+   "title": "Las Vegas wins",
+   "subtitle": "Las Vegas",
+   "first": 0.605,
+   "latest": 0.615,
+   "change": 0.01
+  },
+  {
+   "ticker": "KXNFLGAME-27JAN03MINNYJ-NYJ",
+   "title": "New York J wins",
+   "subtitle": "New York J",
+   "first": 0.335,
+   "latest": 0.345,
+   "change": 0.01
+  },
+  {
+   "ticker": "KXNFLGAME-27JAN03NOATL-ATL",
+   "title": "Atlanta wins",
+   "subtitle": "Atlanta",
+   "first": 0.52,
+   "latest": 0.53,
+   "change": 0.01
+  },
+  {
+   "ticker": "KXNFLGAME-27JAN03NYGDAL-DAL",
+   "title": "Dallas wins",
+   "subtitle": "Dallas",
+   "first": 0.56,
+   "latest": 0.55,
+   "change": -0.01
+  },
+  {
+   "ticker": "KXNFLGAME-27JAN03PHISF-SF",
+   "title": "San Francisco wins",
+   "subtitle": "San Francisco",
+   "first": 0.895,
+   "latest": 0.905,
+   "change": 0.01
+  },
+  {
+   "ticker": "KXNFLGAME-27JAN03SEACAR-SEA",
+   "title": "Seattle wins",
+   "subtitle": "Seattle",
+   "first": 0.645,
+   "latest": 0.635,
+   "change": -0.01
+  },
+  {
+   "ticker": "KXNFLGAME-27JAN04HOUGB-HOU",
+   "title": "Houston wins",
+   "subtitle": "Houston",
+   "first": 0.32,
+   "latest": 0.33,
+   "change": 0.01
+  },
+  {
+   "ticker": "KXNFLDELAY-27JAN03PHISF-Y",
+   "title": "Philadelphia vs San Francisco game to be delayed due to weather",
+   "subtitle": "Game to be delayed due to weather",
+   "first": 0.03,
+   "latest": 0.035,
+   "change": 0.005
+  },
+  {
+   "ticker": "KXNFLGAME-26DEC31BALCIN-CIN",
+   "title": "Cincinnati wins",
+   "subtitle": "Cincinnati",
+   "first": 0.735,
+   "latest": 0.73,
+   "change": -0.005
+  },
+  {
+   "ticker": "KXNFLGAME-27JAN03DETCHI-CHI",
+   "title": "Chicago wins",
+   "subtitle": "Chicago",
+   "first": 0.635,
+   "latest": 0.63,
+   "change": -0.005
+  },
+  {
+   "ticker": "KXNFLGAME-27JAN03DETCHI-DET",
+   "title": "Detroit wins",
+   "subtitle": "Detroit",
+   "first": 0.365,
+   "latest": 0.37,
+   "change": 0.005
+  },
+  {
+   "ticker": "KXNFLGAME-27JAN03NOATL-NO",
+   "title": "New Orleans wins",
+   "subtitle": "New Orleans",
+   "first": 0.47,
+   "latest": 0.465,
+   "change": -0.005
+  },
+  {
+   "ticker": "KXNFLGAME-27JAN03PHISF-PHI",
+   "title": "Philadelphia wins",
+   "subtitle": "Philadelphia",
+   "first": 0.1,
+   "latest": 0.095,
+   "change": -0.005
+  },
+  {
+   "ticker": "KXNFLGAME-27JAN03PITTEN-TEN",
+   "title": "Tennessee wins",
+   "subtitle": "Tennessee",
+   "first": 0.455,
+   "latest": 0.45,
+   "change": -0.005
+  }
+ ],
  "markets": {
   "KXNFLDELAY-26DEC31BALCIN-Y": {
    "series": "KXNFLDELAY",
@@ -14,6 +184,34 @@
    "path": [
     {
      "date": "2026-12-22",
+     "mid": 0.03,
+     "bid": 0.01,
+     "ask": 0.05,
+     "volume": 0.0
+    },
+    {
+     "date": "2026-12-23",
+     "mid": 0.03,
+     "bid": 0.01,
+     "ask": 0.05,
+     "volume": 0.0
+    }
+   ],
+   "first": 0.03,
+   "latest": 0.03,
+   "high": 0.03,
+   "low": 0.03,
+   "change": 0.0
+  },
+  "KXNFLDELAY-27JAN02WASJAC-Y": {
+   "series": "KXNFLDELAY",
+   "event": "Washington vs Jacksonville: Weather Delay",
+   "game_date": "2027-01-02",
+   "title": "Washington vs Jacksonville game to be delayed due to weather",
+   "subtitle": "Game to be delayed due to weather",
+   "path": [
+    {
+     "date": "2026-12-23",
      "mid": 0.03,
      "bid": 0.01,
      "ask": 0.05,
@@ -39,6 +237,34 @@
      "bid": 0.01,
      "ask": 0.05,
      "volume": 0.0
+    },
+    {
+     "date": "2026-12-23",
+     "mid": 0.03,
+     "bid": 0.01,
+     "ask": 0.05,
+     "volume": 0.0
+    }
+   ],
+   "first": 0.03,
+   "latest": 0.03,
+   "high": 0.03,
+   "low": 0.03,
+   "change": 0.0
+  },
+  "KXNFLDELAY-27JAN03DENNE-Y": {
+   "series": "KXNFLDELAY",
+   "event": "Denver vs New England: Weather Delay",
+   "game_date": "2027-01-03",
+   "title": "Denver vs New England game to be delayed due to weather",
+   "subtitle": "Game to be delayed due to weather",
+   "path": [
+    {
+     "date": "2026-12-23",
+     "mid": 0.03,
+     "bid": 0.01,
+     "ask": 0.05,
+     "volume": 0.0
     }
    ],
    "first": 0.03,
@@ -56,6 +282,13 @@
    "path": [
     {
      "date": "2026-12-22",
+     "mid": 0.03,
+     "bid": 0.01,
+     "ask": 0.05,
+     "volume": 0.0
+    },
+    {
+     "date": "2026-12-23",
      "mid": 0.03,
      "bid": 0.01,
      "ask": 0.05,
@@ -81,6 +314,34 @@
      "bid": 0.01,
      "ask": 0.05,
      "volume": 0.0
+    },
+    {
+     "date": "2026-12-23",
+     "mid": 0.03,
+     "bid": 0.01,
+     "ask": 0.05,
+     "volume": 0.0
+    }
+   ],
+   "first": 0.03,
+   "latest": 0.03,
+   "high": 0.03,
+   "low": 0.03,
+   "change": 0.0
+  },
+  "KXNFLDELAY-27JAN03LARTB-Y": {
+   "series": "KXNFLDELAY",
+   "event": "Los Angeles R vs Tampa Bay: Weather Delay",
+   "game_date": "2027-01-03",
+   "title": "Los Angeles R vs Tampa Bay game to be delayed due to weather",
+   "subtitle": "Game to be delayed due to weather",
+   "path": [
+    {
+     "date": "2026-12-23",
+     "mid": 0.03,
+     "bid": 0.01,
+     "ask": 0.05,
+     "volume": 0.0
     }
    ],
    "first": 0.03,
@@ -98,6 +359,13 @@
    "path": [
     {
      "date": "2026-12-22",
+     "mid": 0.03,
+     "bid": 0.01,
+     "ask": 0.05,
+     "volume": 0.0
+    },
+    {
+     "date": "2026-12-23",
      "mid": 0.03,
      "bid": 0.01,
      "ask": 0.05,
@@ -123,13 +391,20 @@
      "bid": 0.01,
      "ask": 0.05,
      "volume": 0.0
+    },
+    {
+     "date": "2026-12-23",
+     "mid": 0.035,
+     "bid": 0.01,
+     "ask": 0.06,
+     "volume": 9.37
     }
    ],
    "first": 0.03,
-   "latest": 0.03,
-   "high": 0.03,
+   "latest": 0.035,
+   "high": 0.035,
    "low": 0.03,
-   "change": 0.0
+   "change": 0.005
   },
   "KXNFLDELAY-27JAN03PITTEN-Y": {
    "series": "KXNFLDELAY",
@@ -140,6 +415,13 @@
    "path": [
     {
      "date": "2026-12-22",
+     "mid": 0.035,
+     "bid": 0.01,
+     "ask": 0.06,
+     "volume": 0.0
+    },
+    {
+     "date": "2026-12-23",
      "mid": 0.035,
      "bid": 0.01,
      "ask": 0.06,
@@ -165,6 +447,13 @@
      "bid": 0.01,
      "ask": 0.05,
      "volume": 0.0
+    },
+    {
+     "date": "2026-12-23",
+     "mid": 0.03,
+     "bid": 0.01,
+     "ask": 0.05,
+     "volume": 0.0
     }
    ],
    "first": 0.03,
@@ -182,6 +471,13 @@
    "path": [
     {
      "date": "2026-12-22",
+     "mid": 0.03,
+     "bid": 0.01,
+     "ask": 0.05,
+     "volume": 0.0
+    },
+    {
+     "date": "2026-12-23",
      "mid": 0.03,
      "bid": 0.01,
      "ask": 0.05,
@@ -207,13 +503,20 @@
      "bid": 0.25,
      "ask": 0.27,
      "volume": 842.45
+    },
+    {
+     "date": "2026-12-23",
+     "mid": 0.27,
+     "bid": 0.26,
+     "ask": 0.28,
+     "volume": 1203.45
     }
    ],
    "first": 0.26,
-   "latest": 0.26,
-   "high": 0.26,
+   "latest": 0.27,
+   "high": 0.27,
    "low": 0.26,
-   "change": 0.0
+   "change": 0.01
   },
   "KXNFLGAME-26DEC31BALCIN-CIN": {
    "series": "KXNFLGAME",
@@ -228,12 +531,103 @@
      "bid": 0.73,
      "ask": 0.74,
      "volume": 1423.28
+    },
+    {
+     "date": "2026-12-23",
+     "mid": 0.73,
+     "bid": 0.72,
+     "ask": 0.74,
+     "volume": 1709.3
     }
    ],
    "first": 0.735,
-   "latest": 0.735,
+   "latest": 0.73,
    "high": 0.735,
-   "low": 0.735,
+   "low": 0.73,
+   "change": -0.005
+  },
+  "KXNFLGAME-27JAN02KCLAC-KC": {
+   "series": "KXNFLGAME",
+   "event": "Kansas City vs Los Angeles C",
+   "game_date": "2027-01-02",
+   "title": "Kansas City wins",
+   "subtitle": "Kansas City",
+   "path": [
+    {
+     "date": "2026-12-23",
+     "mid": 0.795,
+     "bid": 0.79,
+     "ask": 0.8,
+     "volume": 623.41
+    }
+   ],
+   "first": 0.795,
+   "latest": 0.795,
+   "high": 0.795,
+   "low": 0.795,
+   "change": 0.0
+  },
+  "KXNFLGAME-27JAN02KCLAC-LAC": {
+   "series": "KXNFLGAME",
+   "event": "Kansas City vs Los Angeles C",
+   "game_date": "2027-01-02",
+   "title": "Los Angeles C wins",
+   "subtitle": "Los Angeles C",
+   "path": [
+    {
+     "date": "2026-12-23",
+     "mid": 0.205,
+     "bid": 0.2,
+     "ask": 0.21,
+     "volume": 1075.97
+    }
+   ],
+   "first": 0.205,
+   "latest": 0.205,
+   "high": 0.205,
+   "low": 0.205,
+   "change": 0.0
+  },
+  "KXNFLGAME-27JAN02WASJAC-JAC": {
+   "series": "KXNFLGAME",
+   "event": "Washington vs Jacksonville",
+   "game_date": "2027-01-02",
+   "title": "Jacksonville wins",
+   "subtitle": "Jacksonville",
+   "path": [
+    {
+     "date": "2026-12-23",
+     "mid": 0.795,
+     "bid": 0.79,
+     "ask": 0.8,
+     "volume": 235.84
+    }
+   ],
+   "first": 0.795,
+   "latest": 0.795,
+   "high": 0.795,
+   "low": 0.795,
+   "change": 0.0
+  },
+  "KXNFLGAME-27JAN02WASJAC-WAS": {
+   "series": "KXNFLGAME",
+   "event": "Washington vs Jacksonville",
+   "game_date": "2027-01-02",
+   "title": "Washington wins",
+   "subtitle": "Washington",
+   "path": [
+    {
+     "date": "2026-12-23",
+     "mid": 0.205,
+     "bid": 0.2,
+     "ask": 0.21,
+     "volume": 1340.31
+    }
+   ],
+   "first": 0.205,
+   "latest": 0.205,
+   "high": 0.205,
+   "low": 0.205,
    "change": 0.0
   },
   "KXNFLGAME-27JAN03BUFMIA-BUF": {
@@ -249,6 +643,13 @@
      "bid": 0.91,
      "ask": 0.92,
      "volume": 3004.01
+    },
+    {
+     "date": "2026-12-23",
+     "mid": 0.915,
+     "bid": 0.91,
+     "ask": 0.92,
+     "volume": 8281.03
     }
    ],
    "first": 0.915,
@@ -270,12 +671,61 @@
      "bid": 0.08,
      "ask": 0.09,
      "volume": 3917.89
+    },
+    {
+     "date": "2026-12-23",
+     "mid": 0.085,
+     "bid": 0.08,
+     "ask": 0.09,
+     "volume": 10225.57
     }
    ],
    "first": 0.085,
    "latest": 0.085,
    "high": 0.085,
    "low": 0.085,
+   "change": 0.0
+  },
+  "KXNFLGAME-27JAN03DENNE-DEN": {
+   "series": "KXNFLGAME",
+   "event": "Denver vs New England",
+   "game_date": "2027-01-03",
+   "title": "Denver wins",
+   "subtitle": "Denver",
+   "path": [
+    {
+     "date": "2026-12-23",
+     "mid": 0.615,
+     "bid": 0.61,
+     "ask": 0.62,
+     "volume": 223.76
+    }
+   ],
+   "first": 0.615,
+   "latest": 0.615,
+   "high": 0.615,
+   "low": 0.615,
+   "change": 0.0
+  },
+  "KXNFLGAME-27JAN03DENNE-NE": {
+   "series": "KXNFLGAME",
+   "event": "Denver vs New England",
+   "game_date": "2027-01-03",
+   "title": "New England wins",
+   "subtitle": "New England",
+   "path": [
+    {
+     "date": "2026-12-23",
+     "mid": 0.385,
+     "bid": 0.38,
+     "ask": 0.39,
+     "volume": 928.08
+    }
+   ],
+   "first": 0.385,
+   "latest": 0.385,
+   "high": 0.385,
+   "low": 0.385,
    "change": 0.0
   },
   "KXNFLGAME-27JAN03DETCHI-CHI": {
@@ -291,13 +741,20 @@
      "bid": 0.6,
      "ask": 0.67,
      "volume": 100.36
+    },
+    {
+     "date": "2026-12-23",
+     "mid": 0.63,
+     "bid": 0.62,
+     "ask": 0.64,
+     "volume": 236.22
     }
    ],
    "first": 0.635,
-   "latest": 0.635,
+   "latest": 0.63,
    "high": 0.635,
-   "low": 0.635,
-   "change": 0.0
+   "low": 0.63,
+   "change": -0.005
   },
   "KXNFLGAME-27JAN03DETCHI-DET": {
    "series": "KXNFLGAME",
@@ -312,13 +769,20 @@
      "bid": 0.34,
      "ask": 0.39,
      "volume": 681.07
+    },
+    {
+     "date": "2026-12-23",
+     "mid": 0.37,
+     "bid": 0.36,
+     "ask": 0.38,
+     "volume": 1519.94
     }
    ],
    "first": 0.365,
-   "latest": 0.365,
-   "high": 0.365,
+   "latest": 0.37,
+   "high": 0.37,
    "low": 0.365,
-   "change": 0.0
+   "change": 0.005
   },
   "KXNFLGAME-27JAN03INDCLE-CLE": {
    "series": "KXNFLGAME",
@@ -333,13 +797,20 @@
      "bid": 0.69,
      "ask": 0.7,
      "volume": 344.04
+    },
+    {
+     "date": "2026-12-23",
+     "mid": 0.705,
+     "bid": 0.7,
+     "ask": 0.71,
+     "volume": 351.0
     }
    ],
    "first": 0.695,
-   "latest": 0.695,
-   "high": 0.695,
+   "latest": 0.705,
+   "high": 0.705,
    "low": 0.695,
-   "change": 0.0
+   "change": 0.01
   },
   "KXNFLGAME-27JAN03INDCLE-IND": {
    "series": "KXNFLGAME",
@@ -354,12 +825,61 @@
      "bid": 0.3,
      "ask": 0.31,
      "volume": 352.54
+    },
+    {
+     "date": "2026-12-23",
+     "mid": 0.295,
+     "bid": 0.29,
+     "ask": 0.3,
+     "volume": 390.18
     }
    ],
    "first": 0.305,
-   "latest": 0.305,
+   "latest": 0.295,
    "high": 0.305,
-   "low": 0.305,
+   "low": 0.295,
+   "change": -0.01
+  },
+  "KXNFLGAME-27JAN03LARTB-LAR": {
+   "series": "KXNFLGAME",
+   "event": "Los Angeles R vs Tampa Bay",
+   "game_date": "2027-01-03",
+   "title": "Los Angeles R wins",
+   "subtitle": "Los Angeles R",
+   "path": [
+    {
+     "date": "2026-12-23",
+     "mid": 0.66,
+     "bid": 0.65,
+     "ask": 0.67,
+     "volume": 272.17
+    }
+   ],
+   "first": 0.66,
+   "latest": 0.66,
+   "high": 0.66,
+   "low": 0.66,
+   "change": 0.0
+  },
+  "KXNFLGAME-27JAN03LARTB-TB": {
+   "series": "KXNFLGAME",
+   "event": "Los Angeles R vs Tampa Bay",
+   "game_date": "2027-01-03",
+   "title": "Tampa Bay wins",
+   "subtitle": "Tampa Bay",
+   "path": [
+    {
+     "date": "2026-12-23",
+     "mid": 0.34,
+     "bid": 0.33,
+     "ask": 0.35,
+     "volume": 21.78
+    }
+   ],
+   "first": 0.34,
+   "latest": 0.34,
+   "high": 0.34,
+   "low": 0.34,
    "change": 0.0
   },
   "KXNFLGAME-27JAN03LVARI-ARI": {
@@ -375,13 +895,20 @@
      "bid": 0.35,
      "ask": 0.4,
      "volume": 26.98
+    },
+    {
+     "date": "2026-12-23",
+     "mid": 0.39,
+     "bid": 0.38,
+     "ask": 0.4,
+     "volume": 65.42
     }
    ],
    "first": 0.375,
-   "latest": 0.375,
-   "high": 0.375,
+   "latest": 0.39,
+   "high": 0.39,
    "low": 0.375,
-   "change": 0.0
+   "change": 0.015
   },
   "KXNFLGAME-27JAN03LVARI-LV": {
    "series": "KXNFLGAME",
@@ -396,13 +923,20 @@
      "bid": 0.58,
      "ask": 0.63,
      "volume": 297.41
+    },
+    {
+     "date": "2026-12-23",
+     "mid": 0.615,
+     "bid": 0.61,
+     "ask": 0.62,
+     "volume": 334.96
     }
    ],
    "first": 0.605,
-   "latest": 0.605,
-   "high": 0.605,
+   "latest": 0.615,
+   "high": 0.615,
    "low": 0.605,
-   "change": 0.0
+   "change": 0.01
   },
   "KXNFLGAME-27JAN03MINNYJ-MIN": {
    "series": "KXNFLGAME",
@@ -417,13 +951,20 @@
      "bid": 0.66,
      "ask": 0.67,
      "volume": 571.19
+    },
+    {
+     "date": "2026-12-23",
+     "mid": 0.645,
+     "bid": 0.64,
+     "ask": 0.65,
+     "volume": 737.21
     }
    ],
    "first": 0.665,
-   "latest": 0.665,
+   "latest": 0.645,
    "high": 0.665,
-   "low": 0.665,
-   "change": 0.0
+   "low": 0.645,
+   "change": -0.02
   },
   "KXNFLGAME-27JAN03MINNYJ-NYJ": {
    "series": "KXNFLGAME",
@@ -438,13 +979,20 @@
      "bid": 0.33,
      "ask": 0.34,
      "volume": 96.44
+    },
+    {
+     "date": "2026-12-23",
+     "mid": 0.345,
+     "bid": 0.34,
+     "ask": 0.35,
+     "volume": 107.35
     }
    ],
    "first": 0.335,
-   "latest": 0.335,
-   "high": 0.335,
+   "latest": 0.345,
+   "high": 0.345,
    "low": 0.335,
-   "change": 0.0
+   "change": 0.01
   },
   "KXNFLGAME-27JAN03NOATL-ATL": {
    "series": "KXNFLGAME",
@@ -459,13 +1007,20 @@
      "bid": 0.5,
      "ask": 0.54,
      "volume": 67.62
+    },
+    {
+     "date": "2026-12-23",
+     "mid": 0.53,
+     "bid": 0.52,
+     "ask": 0.54,
+     "volume": 335.41
     }
    ],
    "first": 0.52,
-   "latest": 0.52,
-   "high": 0.52,
+   "latest": 0.53,
+   "high": 0.53,
    "low": 0.52,
-   "change": 0.0
+   "change": 0.01
   },
   "KXNFLGAME-27JAN03NOATL-NO": {
    "series": "KXNFLGAME",
@@ -480,13 +1035,20 @@
      "bid": 0.44,
      "ask": 0.5,
      "volume": 192.78
+    },
+    {
+     "date": "2026-12-23",
+     "mid": 0.465,
+     "bid": 0.45,
+     "ask": 0.48,
+     "volume": 256.21
     }
    ],
    "first": 0.47,
-   "latest": 0.47,
+   "latest": 0.465,
    "high": 0.47,
-   "low": 0.47,
-   "change": 0.0
+   "low": 0.465,
+   "change": -0.005
   },
   "KXNFLGAME-27JAN03NYGDAL-DAL": {
    "series": "KXNFLGAME",
@@ -501,13 +1063,20 @@
      "bid": 0.55,
      "ask": 0.57,
      "volume": 1.62
+    },
+    {
+     "date": "2026-12-23",
+     "mid": 0.55,
+     "bid": 0.54,
+     "ask": 0.56,
+     "volume": 94.03
     }
    ],
    "first": 0.56,
-   "latest": 0.56,
+   "latest": 0.55,
    "high": 0.56,
-   "low": 0.56,
-   "change": 0.0
+   "low": 0.55,
+   "change": -0.01
   },
   "KXNFLGAME-27JAN03NYGDAL-NYG": {
    "series": "KXNFLGAME",
@@ -522,13 +1091,20 @@
      "bid": 0.43,
      "ask": 0.44,
      "volume": 976.71
+    },
+    {
+     "date": "2026-12-23",
+     "mid": 0.45,
+     "bid": 0.44,
+     "ask": 0.46,
+     "volume": 2131.59
     }
    ],
    "first": 0.435,
-   "latest": 0.435,
-   "high": 0.435,
+   "latest": 0.45,
+   "high": 0.45,
    "low": 0.435,
-   "change": 0.0
+   "change": 0.015
   },
   "KXNFLGAME-27JAN03PHISF-PHI": {
    "series": "KXNFLGAME",
@@ -543,13 +1119,20 @@
      "bid": 0.09,
      "ask": 0.11,
      "volume": 6495.65
+    },
+    {
+     "date": "2026-12-23",
+     "mid": 0.095,
+     "bid": 0.09,
+     "ask": 0.1,
+     "volume": 13944.23
     }
    ],
    "first": 0.1,
-   "latest": 0.1,
+   "latest": 0.095,
    "high": 0.1,
-   "low": 0.1,
-   "change": 0.0
+   "low": 0.095,
+   "change": -0.005
   },
   "KXNFLGAME-27JAN03PHISF-SF": {
    "series": "KXNFLGAME",
@@ -564,13 +1147,20 @@
      "bid": 0.88,
      "ask": 0.91,
      "volume": 3597.31
+    },
+    {
+     "date": "2026-12-23",
+     "mid": 0.905,
+     "bid": 0.9,
+     "ask": 0.91,
+     "volume": 5233.96
     }
    ],
    "first": 0.895,
-   "latest": 0.895,
-   "high": 0.895,
+   "latest": 0.905,
+   "high": 0.905,
    "low": 0.895,
-   "change": 0.0
+   "change": 0.01
   },
   "KXNFLGAME-27JAN03PITTEN-PIT": {
    "series": "KXNFLGAME",
@@ -585,6 +1175,13 @@
      "bid": 0.54,
      "ask": 0.56,
      "volume": 1283.21
+    },
+    {
+     "date": "2026-12-23",
+     "mid": 0.55,
+     "bid": 0.54,
+     "ask": 0.56,
+     "volume": 1623.9
     }
    ],
    "first": 0.55,
@@ -606,13 +1203,20 @@
      "bid": 0.45,
      "ask": 0.46,
      "volume": 2141.69
+    },
+    {
+     "date": "2026-12-23",
+     "mid": 0.45,
+     "bid": 0.44,
+     "ask": 0.46,
+     "volume": 2571.76
     }
    ],
    "first": 0.455,
-   "latest": 0.455,
+   "latest": 0.45,
    "high": 0.455,
-   "low": 0.455,
-   "change": 0.0
+   "low": 0.45,
+   "change": -0.005
   },
   "KXNFLGAME-27JAN03SEACAR-CAR": {
    "series": "KXNFLGAME",
@@ -627,13 +1231,20 @@
      "bid": 0.37,
      "ask": 0.39,
      "volume": 923.44
+    },
+    {
+     "date": "2026-12-23",
+     "mid": 0.36,
+     "bid": 0.35,
+     "ask": 0.37,
+     "volume": 2618.92
     }
    ],
    "first": 0.38,
-   "latest": 0.38,
+   "latest": 0.36,
    "high": 0.38,
-   "low": 0.38,
-   "change": 0.0
+   "low": 0.36,
+   "change": -0.02
   },
   "KXNFLGAME-27JAN03SEACAR-SEA": {
    "series": "KXNFLGAME",
@@ -648,13 +1259,20 @@
      "bid": 0.64,
      "ask": 0.65,
      "volume": 697.64
+    },
+    {
+     "date": "2026-12-23",
+     "mid": 0.635,
+     "bid": 0.63,
+     "ask": 0.64,
+     "volume": 1640.42
     }
    ],
    "first": 0.645,
-   "latest": 0.645,
+   "latest": 0.635,
    "high": 0.645,
-   "low": 0.645,
-   "change": 0.0
+   "low": 0.635,
+   "change": -0.01
   },
   "KXNFLGAME-27JAN04HOUGB-GB": {
    "series": "KXNFLGAME",
@@ -669,6 +1287,13 @@
      "bid": 0.65,
      "ask": 0.69,
      "volume": 2201.7
+    },
+    {
+     "date": "2026-12-23",
+     "mid": 0.67,
+     "bid": 0.66,
+     "ask": 0.68,
+     "volume": 2365.22
     }
    ],
    "first": 0.67,
@@ -690,13 +1315,20 @@
      "bid": 0.3,
      "ask": 0.34,
      "volume": 2238.34
+    },
+    {
+     "date": "2026-12-23",
+     "mid": 0.33,
+     "bid": 0.32,
+     "ask": 0.34,
+     "volume": 2300.16
     }
    ],
    "first": 0.32,
-   "latest": 0.32,
-   "high": 0.32,
+   "latest": 0.33,
+   "high": 0.33,
    "low": 0.32,
-   "change": 0.0
+   "change": 0.01
   }
  }
 }
