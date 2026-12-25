@@ -1,65 +1,130 @@
 {
- "updated": "2026-12-24",
+ "updated": "2026-12-25",
  "days": [
   "2026-12-22",
   "2026-12-23",
-  "2026-12-24"
+  "2026-12-24",
+  "2026-12-25"
  ],
  "top_movers": [
   {
-   "ticker": "KXNFLGAME-27JAN03SEACAR-CAR",
-   "title": "Carolina wins",
-   "subtitle": "Carolina",
-   "first": 0.38,
-   "latest": 0.35,
-   "change": -0.03
+   "ticker": "KXNFLDELAY-27JAN03BUFMIA-Y",
+   "title": "Buffalo vs Miami game to be delayed due to weather",
+   "subtitle": "Game to be delayed due to weather",
+   "first": 0.03,
+   "latest": 0.08,
+   "change": 0.05
   },
   {
-   "ticker": "KXNFLGAME-27JAN03NYGDAL-NYG",
-   "title": "New York G wins",
-   "subtitle": "New York G",
-   "first": 0.435,
-   "latest": 0.46,
-   "change": 0.025
-  },
-  {
-   "ticker": "KXNFLGAME-27JAN03MINNYJ-MIN",
-   "title": "Minnesota wins",
-   "subtitle": "Minnesota",
-   "first": 0.665,
-   "latest": 0.645,
-   "change": -0.02
+   "ticker": "KXNFLDELAY-27JAN03PHISF-Y",
+   "title": "Philadelphia vs San Francisco game to be delayed due to weather",
+   "subtitle": "Game to be delayed due to weather",
+   "first": 0.03,
+   "latest": 0.08,
+   "change": 0.05
   },
   {
    "ticker": "KXNFLGAME-27JAN03DETCHI-CHI",
    "title": "Chicago wins",
    "subtitle": "Chicago",
    "first": 0.635,
-   "latest": 0.62,
-   "change": -0.015
+   "latest": 0.6,
+   "change": -0.035
   },
   {
-   "ticker": "KXNFLGAME-27JAN03INDCLE-IND",
-   "title": "Indianapolis wins",
-   "subtitle": "Indianapolis",
-   "first": 0.305,
-   "latest": 0.29,
-   "change": -0.015
+   "ticker": "KXNFLGAME-27JAN04HOUGB-HOU",
+   "title": "Houston wins",
+   "subtitle": "Houston",
+   "first": 0.32,
+   "latest": 0.355,
+   "change": 0.035
   },
   {
-   "ticker": "KXNFLGAME-27JAN03LVARI-LV",
-   "title": "Las Vegas wins",
-   "subtitle": "Las Vegas",
-   "first": 0.605,
-   "latest": 0.62,
-   "change": 0.015
+   "ticker": "KXNFLGAME-27JAN02WASJAC-WAS",
+   "title": "Washington wins",
+   "subtitle": "Washington",
+   "first": 0.205,
+   "latest": 0.235,
+   "change": 0.03
+  },
+  {
+   "ticker": "KXNFLGAME-27JAN03NYGDAL-NYG",
+   "title": "New York G wins",
+   "subtitle": "New York G",
+   "first": 0.435,
+   "latest": 0.465,
+   "change": 0.03
+  },
+  {
+   "ticker": "KXNFLGAME-27JAN02WASJAC-JAC",
+   "title": "Jacksonville wins",
+   "subtitle": "Jacksonville",
+   "first": 0.795,
+   "latest": 0.77,
+   "change": -0.025
+  },
+  {
+   "ticker": "KXNFLGAME-27JAN03MINNYJ-MIN",
+   "title": "Minnesota wins",
+   "subtitle": "Minnesota",
+   "first": 0.665,
+   "latest": 0.64,
+   "change": -0.025
   },
   {
    "ticker": "KXNFLGAME-27JAN03MINNYJ-NYJ",
    "title": "New York J wins",
    "subtitle": "New York J",
    "first": 0.335,
-   "latest": 0.35,
+   "latest": 0.36,
+   "change": 0.025
+  },
+  {
+   "ticker": "KXNFLGAME-27JAN03BUFMIA-BUF",
+   "title": "Buffalo wins",
+   "subtitle": "Buffalo",
+   "first": 0.915,
+   "latest": 0.895,
+   "change": -0.02
+  },
+  {
+   "ticker": "KXNFLGAME-27JAN03BUFMIA-MIA",
+   "title": "Miami wins",
+   "subtitle": "Miami",
+   "first": 0.085,
+   "latest": 0.105,
+   "change": 0.02
+  },
+  {
+   "ticker": "KXNFLGAME-27JAN03DETCHI-DET",
+   "title": "Detroit wins",
+   "subtitle": "Detroit",
+   "first": 0.365,
+   "latest": 0.385,
+   "change": 0.02
+  },
+  {
+   "ticker": "KXNFLGAME-27JAN03PHISF-SF",
+   "title": "San Francisco wins",
+   "subtitle": "San Francisco",
+   "first": 0.895,
+   "latest": 0.915,
+   "change": 0.02
+  },
+  {
+   "ticker": "KXNFLGAME-27JAN04HOUGB-GB",
+   "title": "Green Bay wins",
+   "subtitle": "Green Bay",
+   "first": 0.67,
+   "latest": 0.65,
+   "change": -0.02
+  },
+  {
+   "ticker": "KXNFLGAME-27JAN03INDCLE-CLE",
+   "title": "Cleveland wins",
+   "subtitle": "Cleveland",
+   "first": 0.695,
+   "latest": 0.71,
    "change": 0.015
   },
   {
@@ -71,6 +136,14 @@
    "change": -0.015
   },
   {
+   "ticker": "KXNFLGAME-27JAN03PHISF-PHI",
+   "title": "Philadelphia wins",
+   "subtitle": "Philadelphia",
+   "first": 0.1,
+   "latest": 0.085,
+   "change": -0.015
+  },
+  {
    "ticker": "KXNFLGAME-27JAN03PITTEN-PIT",
    "title": "Pittsburgh wins",
    "subtitle": "Pittsburgh",
@@ -79,72 +152,48 @@
    "change": -0.015
   },
   {
-   "ticker": "KXNFLDELAY-26DEC31BALCIN-Y",
-   "title": "Baltimore vs Cincinnati game to be delayed due to weather",
-   "subtitle": "Game to be delayed due to weather",
-   "first": 0.03,
-   "latest": 0.02,
+   "ticker": "KXNFLGAME-27JAN03SEACAR-CAR",
+   "title": "Carolina wins",
+   "subtitle": "Carolina",
+   "first": 0.38,
+   "latest": 0.365,
+   "change": -0.015
+  },
+  {
+   "ticker": "KXNFLGAME-27JAN03DENNE-DEN",
+   "title": "Denver wins",
+   "subtitle": "Denver",
+   "first": 0.615,
+   "latest": 0.605,
    "change": -0.01
   },
   {
-   "ticker": "KXNFLDELAY-27JAN03BUFMIA-Y",
-   "title": "Buffalo vs Miami game to be delayed due to weather",
-   "subtitle": "Game to be delayed due to weather",
-   "first": 0.03,
-   "latest": 0.04,
-   "change": 0.01
-  },
-  {
-   "ticker": "KXNFLGAME-27JAN02KCLAC-KC",
-   "title": "Kansas City wins",
-   "subtitle": "Kansas City",
-   "first": 0.795,
-   "latest": 0.805,
-   "change": 0.01
-  },
-  {
-   "ticker": "KXNFLGAME-27JAN02WASJAC-JAC",
-   "title": "Jacksonville wins",
-   "subtitle": "Jacksonville",
-   "first": 0.795,
-   "latest": 0.785,
+   "ticker": "KXNFLGAME-27JAN03INDCLE-IND",
+   "title": "Indianapolis wins",
+   "subtitle": "Indianapolis",
+   "first": 0.305,
+   "latest": 0.295,
    "change": -0.01
   },
   {
-   "ticker": "KXNFLGAME-27JAN03BUFMIA-BUF",
-   "title": "Buffalo wins",
-   "subtitle": "Buffalo",
-   "first": 0.915,
-   "latest": 0.905,
+   "ticker": "KXNFLGAME-27JAN03LVARI-LV",
+   "title": "Las Vegas wins",
+   "subtitle": "Las Vegas",
+   "first": 0.605,
+   "latest": 0.615,
+   "change": 0.01
+  },
+  {
+   "ticker": "KXNFLGAME-27JAN03NOATL-NO",
+   "title": "New Orleans wins",
+   "subtitle": "New Orleans",
+   "first": 0.47,
+   "latest": 0.46,
    "change": -0.01
   },
   {
-   "ticker": "KXNFLGAME-27JAN03BUFMIA-MIA",
-   "title": "Miami wins",
-   "subtitle": "Miami",
-   "first": 0.085,
-   "latest": 0.095,
-   "change": 0.01
-  },
-  {
-   "ticker": "KXNFLGAME-27JAN03PHISF-SF",
-   "title": "San Francisco wins",
-   "subtitle": "San Francisco",
-   "first": 0.895,
-   "latest": 0.905,
-   "change": 0.01
-  },
-  {
-   "ticker": "KXNFLGAME-27JAN04HOUGB-HOU",
-   "title": "Houston wins",
-   "subtitle": "Houston",
-   "first": 0.32,
-   "latest": 0.33,
-   "change": 0.01
-  },
-  {
-   "ticker": "KXNFLDELAY-27JAN03PHISF-Y",
-   "title": "Philadelphia vs San Francisco game to be delayed due to weather",
+   "ticker": "KXNFLDELAY-27JAN03DETCHI-Y",
+   "title": "Detroit vs Chicago game to be delayed due to weather",
    "subtitle": "Game to be delayed due to weather",
    "first": 0.03,
    "latest": 0.035,
@@ -159,52 +208,20 @@
    "change": 0.005
   },
   {
-   "ticker": "KXNFLGAME-27JAN02KCLAC-LAC",
-   "title": "Los Angeles C wins",
-   "subtitle": "Los Angeles C",
-   "first": 0.205,
-   "latest": 0.2,
+   "ticker": "KXNFLGAME-26DEC31BALCIN-CIN",
+   "title": "Cincinnati wins",
+   "subtitle": "Cincinnati",
+   "first": 0.735,
+   "latest": 0.73,
    "change": -0.005
   },
   {
-   "ticker": "KXNFLGAME-27JAN03DENNE-DEN",
-   "title": "Denver wins",
-   "subtitle": "Denver",
-   "first": 0.615,
-   "latest": 0.61,
-   "change": -0.005
-  },
-  {
-   "ticker": "KXNFLGAME-27JAN03DETCHI-DET",
-   "title": "Detroit wins",
-   "subtitle": "Detroit",
-   "first": 0.365,
-   "latest": 0.37,
+   "ticker": "KXNFLGAME-27JAN03DENNE-NE",
+   "title": "New England wins",
+   "subtitle": "New England",
+   "first": 0.385,
+   "latest": 0.39,
    "change": 0.005
-  },
-  {
-   "ticker": "KXNFLGAME-27JAN03INDCLE-CLE",
-   "title": "Cleveland wins",
-   "subtitle": "Cleveland",
-   "first": 0.695,
-   "latest": 0.7,
-   "change": 0.005
-  },
-  {
-   "ticker": "KXNFLGAME-27JAN03LARTB-LAR",
-   "title": "Los Angeles R wins",
-   "subtitle": "Los Angeles R",
-   "first": 0.66,
-   "latest": 0.655,
-   "change": -0.005
-  },
-  {
-   "ticker": "KXNFLGAME-27JAN03LARTB-TB",
-   "title": "Tampa Bay wins",
-   "subtitle": "Tampa Bay",
-   "first": 0.34,
-   "latest": 0.335,
-   "change": -0.005
   },
   {
    "ticker": "KXNFLGAME-27JAN03NOATL-ATL",
@@ -215,39 +232,435 @@
    "change": 0.005
   },
   {
-   "ticker": "KXNFLGAME-27JAN03PHISF-PHI",
-   "title": "Philadelphia wins",
-   "subtitle": "Philadelphia",
-   "first": 0.1,
-   "latest": 0.095,
-   "change": -0.005
-  },
-  {
-   "ticker": "KXNFLGAME-27JAN03PITTEN-TEN",
-   "title": "Tennessee wins",
-   "subtitle": "Tennessee",
-   "first": 0.455,
-   "latest": 0.46,
-   "change": 0.005
-  },
-  {
    "ticker": "KXNFLGAME-27JAN03SEACAR-SEA",
    "title": "Seattle wins",
    "subtitle": "Seattle",
    "first": 0.645,
    "latest": 0.64,
    "change": -0.005
-  },
-  {
-   "ticker": "KXNFLGAME-27JAN04HOUGB-GB",
-   "title": "Green Bay wins",
-   "subtitle": "Green Bay",
-   "first": 0.67,
-   "latest": 0.665,
-   "change": -0.005
   }
  ],
  "markets": {
+  "KXNFL1HTEAMTOTAL-26DEC31BALCIN-BAL10": {
+   "series": "KXNFL1HTEAMTOTAL",
+   "event": "Baltimore vs Cincinnati: 1st Half Team Total",
+   "game_date": "2026-12-31",
+   "title": "Baltimore over 9.5 1H points scored",
+   "subtitle": "Baltimore over 9.5 points",
+   "path": [
+    {
+     "date": "2026-12-25",
+     "mid": 0.595,
+     "bid": 0.54,
+     "ask": 0.65,
+     "volume": 0.0
+    }
+   ],
+   "first": 0.595,
+   "latest": 0.595,
+   "high": 0.595,
+   "low": 0.595,
+   "change": 0.0
+  },
+  "KXNFL1HTEAMTOTAL-26DEC31BALCIN-BAL14": {
+   "series": "KXNFL1HTEAMTOTAL",
+   "event": "Baltimore vs Cincinnati: 1st Half Team Total",
+   "game_date": "2026-12-31",
+   "title": "Baltimore over 13.5 1H points scored",
+   "subtitle": "Baltimore over 13.5 points",
+   "path": [
+    {
+     "date": "2026-12-25",
+     "mid": 0.345,
+     "bid": 0.29,
+     "ask": 0.4,
+     "volume": 0.0
+    }
+   ],
+   "first": 0.345,
+   "latest": 0.345,
+   "high": 0.345,
+   "low": 0.345,
+   "change": 0.0
+  },
+  "KXNFL1HTEAMTOTAL-26DEC31BALCIN-BAL17": {
+   "series": "KXNFL1HTEAMTOTAL",
+   "event": "Baltimore vs Cincinnati: 1st Half Team Total",
+   "game_date": "2026-12-31",
+   "title": "Baltimore over 16.5 1H points scored",
+   "subtitle": "Baltimore over 16.5 points",
+   "path": [
+    {
+     "date": "2026-12-25",
+     "mid": 0.215,
+     "bid": 0.16,
+     "ask": 0.27,
+     "volume": 0.0
+    }
+   ],
+   "first": 0.215,
+   "latest": 0.215,
+   "high": 0.215,
+   "low": 0.215,
+   "change": 0.0
+  },
+  "KXNFL1HTEAMTOTAL-26DEC31BALCIN-BAL20": {
+   "series": "KXNFL1HTEAMTOTAL",
+   "event": "Baltimore vs Cincinnati: 1st Half Team Total",
+   "game_date": "2026-12-31",
+   "title": "Baltimore over 19.5 1H points scored",
+   "subtitle": "Baltimore over 19.5 points",
+   "path": [
+    {
+     "date": "2026-12-25",
+     "mid": 0.115,
+     "bid": 0.06,
+     "ask": 0.17,
+     "volume": 0.0
+    }
+   ],
+   "first": 0.115,
+   "latest": 0.115,
+   "high": 0.115,
+   "low": 0.115,
+   "change": 0.0
+  },
+  "KXNFL1HTEAMTOTAL-26DEC31BALCIN-BAL21": {
+   "series": "KXNFL1HTEAMTOTAL",
+   "event": "Baltimore vs Cincinnati: 1st Half Team Total",
+   "game_date": "2026-12-31",
+   "title": "Baltimore over 20.5 1H points scored",
+   "subtitle": "Baltimore over 20.5 points",
+   "path": [
+    {
+     "date": "2026-12-25",
+     "mid": 0.095,
+     "bid": 0.05,
+     "ask": 0.14,
+     "volume": 0.0
+    }
+   ],
+   "first": 0.095,
+   "latest": 0.095,
+   "high": 0.095,
+   "low": 0.095,
+   "change": 0.0
+  },
+  "KXNFL1HTEAMTOTAL-26DEC31BALCIN-BAL24": {
+   "series": "KXNFL1HTEAMTOTAL",
+   "event": "Baltimore vs Cincinnati: 1st Half Team Total",
+   "game_date": "2026-12-31",
+   "title": "Baltimore over 23.5 1H points scored",
+   "subtitle": "Baltimore over 23.5 points",
+   "path": [
+    {
+     "date": "2026-12-25",
+     "mid": 0.055,
+     "bid": 0.01,
+     "ask": 0.1,
+     "volume": 0.0
+    }
+   ],
+   "first": 0.055,
+   "latest": 0.055,
+   "high": 0.055,
+   "low": 0.055,
+   "change": 0.0
+  },
+  "KXNFL1HTEAMTOTAL-26DEC31BALCIN-BAL28": {
+   "series": "KXNFL1HTEAMTOTAL",
+   "event": "Baltimore vs Cincinnati: 1st Half Team Total",
+   "game_date": "2026-12-31",
+   "title": "Baltimore over 27.5 1H points scored",
+   "subtitle": "Baltimore over 27.5 points",
+   "path": [
+    {
+     "date": "2026-12-25",
+     "mid": 0.04,
+     "bid": 0.01,
+     "ask": 0.07,
+     "volume": 0.0
+    }
+   ],
+   "first": 0.04,
+   "latest": 0.04,
+   "high": 0.04,
+   "low": 0.04,
+   "change": 0.0
+  },
+  "KXNFL1HTEAMTOTAL-26DEC31BALCIN-BAL3": {
+   "series": "KXNFL1HTEAMTOTAL",
+   "event": "Baltimore vs Cincinnati: 1st Half Team Total",
+   "game_date": "2026-12-31",
+   "title": "Baltimore over 2.5 1H points scored",
+   "subtitle": "Baltimore over 2.5 points",
+   "path": [
+    {
+     "date": "2026-12-25",
+     "mid": 0.93,
+     "bid": 0.88,
+     "ask": 0.98,
+     "volume": 0.0
+    }
+   ],
+   "first": 0.93,
+   "latest": 0.93,
+   "high": 0.93,
+   "low": 0.93,
+   "change": 0.0
+  },
+  "KXNFL1HTEAMTOTAL-26DEC31BALCIN-BAL31": {
+   "series": "KXNFL1HTEAMTOTAL",
+   "event": "Baltimore vs Cincinnati: 1st Half Team Total",
+   "game_date": "2026-12-31",
+   "title": "Baltimore over 30.5 1H points scored",
+   "subtitle": "Baltimore over 30.5 points",
+   "path": [
+    {
+     "date": "2026-12-25",
+     "mid": 0.035,
+     "bid": 0.01,
+     "ask": 0.06,
+     "volume": 0.0
+    }
+   ],
+   "first": 0.035,
+   "latest": 0.035,
+   "high": 0.035,
+   "low": 0.035,
+   "change": 0.0
+  },
+  "KXNFL1HTEAMTOTAL-26DEC31BALCIN-BAL7": {
+   "series": "KXNFL1HTEAMTOTAL",
+   "event": "Baltimore vs Cincinnati: 1st Half Team Total",
+   "game_date": "2026-12-31",
+   "title": "Baltimore over 6.5 1H points scored",
+   "subtitle": "Baltimore over 6.5 points",
+   "path": [
+    {
+     "date": "2026-12-25",
+     "mid": 0.755,
+     "bid": 0.7,
+     "ask": 0.81,
+     "volume": 0.0
+    }
+   ],
+   "first": 0.755,
+   "latest": 0.755,
+   "high": 0.755,
+   "low": 0.755,
+   "change": 0.0
+  },
+  "KXNFL1HTEAMTOTAL-26DEC31BALCIN-CIN10": {
+   "series": "KXNFL1HTEAMTOTAL",
+   "event": "Baltimore vs Cincinnati: 1st Half Team Total",
+   "game_date": "2026-12-31",
+   "title": "Cincinnati over 9.5 1H points scored",
+   "subtitle": "Cincinnati over 9.5 points",
+   "path": [
+    {
+     "date": "2026-12-25",
+     "mid": 0.765,
+     "bid": 0.71,
+     "ask": 0.82,
+     "volume": 0.0
+    }
+   ],
+   "first": 0.765,
+   "latest": 0.765,
+   "high": 0.765,
+   "low": 0.765,
+   "change": 0.0
+  },
+  "KXNFL1HTEAMTOTAL-26DEC31BALCIN-CIN14": {
+   "series": "KXNFL1HTEAMTOTAL",
+   "event": "Baltimore vs Cincinnati: 1st Half Team Total",
+   "game_date": "2026-12-31",
+   "title": "Cincinnati over 13.5 1H points scored",
+   "subtitle": "Cincinnati over 13.5 points",
+   "path": [
+    {
+     "date": "2026-12-25",
+     "mid": 0.525,
+     "bid": 0.47,
+     "ask": 0.58,
+     "volume": 0.0
+    }
+   ],
+   "first": 0.525,
+   "latest": 0.525,
+   "high": 0.525,
+   "low": 0.525,
+   "change": 0.0
+  },
+  "KXNFL1HTEAMTOTAL-26DEC31BALCIN-CIN17": {
+   "series": "KXNFL1HTEAMTOTAL",
+   "event": "Baltimore vs Cincinnati: 1st Half Team Total",
+   "game_date": "2026-12-31",
+   "title": "Cincinnati over 16.5 1H points scored",
+   "subtitle": "Cincinnati over 16.5 points",
+   "path": [
+    {
+     "date": "2026-12-25",
+     "mid": 0.385,
+     "bid": 0.33,
+     "ask": 0.44,
+     "volume": 0.0
+    }
+   ],
+   "first": 0.385,
+   "latest": 0.385,
+   "high": 0.385,
+   "low": 0.385,
+   "change": 0.0
+  },
+  "KXNFL1HTEAMTOTAL-26DEC31BALCIN-CIN20": {
+   "series": "KXNFL1HTEAMTOTAL",
+   "event": "Baltimore vs Cincinnati: 1st Half Team Total",
+   "game_date": "2026-12-31",
+   "title": "Cincinnati over 19.5 1H points scored",
+   "subtitle": "Cincinnati over 19.5 points",
+   "path": [
+    {
+     "date": "2026-12-25",
+     "mid": 0.245,
+     "bid": 0.19,
+     "ask": 0.3,
+     "volume": 0.0
+    }
+   ],
+   "first": 0.245,
+   "latest": 0.245,
+   "high": 0.245,
+   "low": 0.245,
+   "change": 0.0
+  },
+  "KXNFL1HTEAMTOTAL-26DEC31BALCIN-CIN21": {
+   "series": "KXNFL1HTEAMTOTAL",
+   "event": "Baltimore vs Cincinnati: 1st Half Team Total",
+   "game_date": "2026-12-31",
+   "title": "Cincinnati over 20.5 1H points scored",
+   "subtitle": "Cincinnati over 20.5 points",
+   "path": [
+    {
+     "date": "2026-12-25",
+     "mid": 0.195,
+     "bid": 0.14,
+     "ask": 0.25,
+     "volume": 0.0
+    }
+   ],
+   "first": 0.195,
+   "latest": 0.195,
+   "high": 0.195,
+   "low": 0.195,
+   "change": 0.0
+  },
+  "KXNFL1HTEAMTOTAL-26DEC31BALCIN-CIN24": {
+   "series": "KXNFL1HTEAMTOTAL",
+   "event": "Baltimore vs Cincinnati: 1st Half Team Total",
+   "game_date": "2026-12-31",
+   "title": "Cincinnati over 23.5 1H points scored",
+   "subtitle": "Cincinnati over 23.5 points",
+   "path": [
+    {
+     "date": "2026-12-25",
+     "mid": 0.115,
+     "bid": 0.07,
+     "ask": 0.16,
+     "volume": 0.0
+    }
+   ],
+   "first": 0.115,
+   "latest": 0.115,
+   "high": 0.115,
+   "low": 0.115,
+   "change": 0.0
+  },
+  "KXNFL1HTEAMTOTAL-26DEC31BALCIN-CIN28": {
+   "series": "KXNFL1HTEAMTOTAL",
+   "event": "Baltimore vs Cincinnati: 1st Half Team Total",
+   "game_date": "2026-12-31",
+   "title": "Cincinnati over 27.5 1H points scored",
+   "subtitle": "Cincinnati over 27.5 points",
+   "path": [
+    {
+     "date": "2026-12-25",
+     "mid": 0.055,
+     "bid": 0.01,
+     "ask": 0.1,
+     "volume": 0.0
+    }
+   ],
+   "first": 0.055,
+   "latest": 0.055,
+   "high": 0.055,
+   "low": 0.055,
+   "change": 0.0
+  },
+  "KXNFL1HTEAMTOTAL-26DEC31BALCIN-CIN3": {
+   "series": "KXNFL1HTEAMTOTAL",
+   "event": "Baltimore vs Cincinnati: 1st Half Team Total",
+   "game_date": "2026-12-31",
+   "title": "Cincinnati over 2.5 1H points scored",
+   "subtitle": "Cincinnati over 2.5 points",
+   "path": [
+    {
+     "date": "2026-12-25",
+     "mid": 0.955,
+     "bid": 0.92,
+     "ask": 0.99,
+     "volume": 0.0
+    }
+   ],
+   "first": 0.955,
+   "latest": 0.955,
+   "high": 0.955,
+   "low": 0.955,
+   "change": 0.0
+  },
+  "KXNFL1HTEAMTOTAL-26DEC31BALCIN-CIN31": {
+   "series": "KXNFL1HTEAMTOTAL",
+   "event": "Baltimore vs Cincinnati: 1st Half Team Total",
+   "game_date": "2026-12-31",
+   "title": "Cincinnati over 30.5 1H points scored",
+   "subtitle": "Cincinnati over 30.5 points",
+   "path": [
+    {
+     "date": "2026-12-25",
+     "mid": 0.04,
+     "bid": 0.01,
+     "ask": 0.07,
+     "volume": 0.0
+    }
+   ],
+   "first": 0.04,
+   "latest": 0.04,
+   "high": 0.04,
+   "low": 0.04,
+   "change": 0.0
+  },
+  "KXNFL1HTEAMTOTAL-26DEC31BALCIN-CIN7": {
+   "series": "KXNFL1HTEAMTOTAL",
+   "event": "Baltimore vs Cincinnati: 1st Half Team Total",
+   "game_date": "2026-12-31",
+   "title": "Cincinnati over 6.5 1H points scored",
+   "subtitle": "Cincinnati over 6.5 points",
+   "path": [
+    {
+     "date": "2026-12-25",
+     "mid": 0.875,
+     "bid": 0.82,
+     "ask": 0.93,
+     "volume": 0.0
+    }
+   ],
+   "first": 0.875,
+   "latest": 0.875,
+   "high": 0.875,
+   "low": 0.875,
+   "change": 0.0
+  },
   "KXNFLDELAY-26DEC31BALCIN-Y": {
    "series": "KXNFLDELAY",
    "event": "Baltimore vs Cincinnati: Weather Delay",
@@ -275,13 +688,20 @@
      "bid": 0.01,
      "ask": 0.03,
      "volume": 0.0
+    },
+    {
+     "date": "2026-12-25",
+     "mid": 0.03,
+     "bid": 0.01,
+     "ask": 0.05,
+     "volume": 0.0
     }
    ],
    "first": 0.03,
-   "latest": 0.02,
+   "latest": 0.03,
    "high": 0.03,
    "low": 0.02,
-   "change": -0.01
+   "change": 0.0
   },
   "KXNFLDELAY-27JAN02WASJAC-Y": {
    "series": "KXNFLDELAY",
@@ -299,6 +719,13 @@
     },
     {
      "date": "2026-12-24",
+     "mid": 0.03,
+     "bid": 0.01,
+     "ask": 0.05,
+     "volume": 0.0
+    },
+    {
+     "date": "2026-12-25",
      "mid": 0.03,
      "bid": 0.01,
      "ask": 0.05,
@@ -338,13 +765,20 @@
      "bid": 0.01,
      "ask": 0.07,
      "volume": 18.6
+    },
+    {
+     "date": "2026-12-25",
+     "mid": 0.08,
+     "bid": 0.03,
+     "ask": 0.13,
+     "volume": 86.68
     }
    ],
    "first": 0.03,
-   "latest": 0.04,
-   "high": 0.04,
+   "latest": 0.08,
+   "high": 0.08,
    "low": 0.03,
-   "change": 0.01
+   "change": 0.05
   },
   "KXNFLDELAY-27JAN03DENNE-Y": {
    "series": "KXNFLDELAY",
@@ -362,6 +796,13 @@
     },
     {
      "date": "2026-12-24",
+     "mid": 0.03,
+     "bid": 0.01,
+     "ask": 0.05,
+     "volume": 0.0
+    },
+    {
+     "date": "2026-12-25",
      "mid": 0.03,
      "bid": 0.01,
      "ask": 0.05,
@@ -401,13 +842,20 @@
      "bid": 0.01,
      "ask": 0.05,
      "volume": 0.0
+    },
+    {
+     "date": "2026-12-25",
+     "mid": 0.035,
+     "bid": 0.01,
+     "ask": 0.06,
+     "volume": 18.75
     }
    ],
    "first": 0.03,
-   "latest": 0.03,
-   "high": 0.03,
+   "latest": 0.035,
+   "high": 0.035,
    "low": 0.03,
-   "change": 0.0
+   "change": 0.005
   },
   "KXNFLDELAY-27JAN03INDCLE-Y": {
    "series": "KXNFLDELAY",
@@ -436,6 +884,13 @@
      "bid": 0.01,
      "ask": 0.05,
      "volume": 0.0
+    },
+    {
+     "date": "2026-12-25",
+     "mid": 0.03,
+     "bid": 0.01,
+     "ask": 0.05,
+     "volume": 0.0
     }
    ],
    "first": 0.03,
@@ -460,6 +915,13 @@
     },
     {
      "date": "2026-12-24",
+     "mid": 0.03,
+     "bid": 0.01,
+     "ask": 0.05,
+     "volume": 0.0
+    },
+    {
+     "date": "2026-12-25",
      "mid": 0.03,
      "bid": 0.01,
      "ask": 0.05,
@@ -499,6 +961,13 @@
      "bid": 0.01,
      "ask": 0.05,
      "volume": 0.0
+    },
+    {
+     "date": "2026-12-25",
+     "mid": 0.03,
+     "bid": 0.01,
+     "ask": 0.05,
+     "volume": 0.0
     }
    ],
    "first": 0.03,
@@ -534,13 +1003,20 @@
      "bid": 0.01,
      "ask": 0.06,
      "volume": 9.37
+    },
+    {
+     "date": "2026-12-25",
+     "mid": 0.08,
+     "bid": 0.03,
+     "ask": 0.13,
+     "volume": 97.12
     }
    ],
    "first": 0.03,
-   "latest": 0.035,
-   "high": 0.035,
+   "latest": 0.08,
+   "high": 0.08,
    "low": 0.03,
-   "change": 0.005
+   "change": 0.05
   },
   "KXNFLDELAY-27JAN03PITTEN-Y": {
    "series": "KXNFLDELAY",
@@ -565,6 +1041,13 @@
     },
     {
      "date": "2026-12-24",
+     "mid": 0.035,
+     "bid": 0.01,
+     "ask": 0.06,
+     "volume": 0.0
+    },
+    {
+     "date": "2026-12-25",
      "mid": 0.035,
      "bid": 0.01,
      "ask": 0.06,
@@ -604,6 +1087,13 @@
      "bid": 0.01,
      "ask": 0.05,
      "volume": 0.0
+    },
+    {
+     "date": "2026-12-25",
+     "mid": 0.03,
+     "bid": 0.01,
+     "ask": 0.05,
+     "volume": 0.0
     }
    ],
    "first": 0.03,
@@ -639,6 +1129,13 @@
      "bid": 0.01,
      "ask": 0.05,
      "volume": 0.0
+    },
+    {
+     "date": "2026-12-25",
+     "mid": 0.03,
+     "bid": 0.01,
+     "ask": 0.05,
+     "volume": 2.0
     }
    ],
    "first": 0.03,
@@ -674,6 +1171,13 @@
      "bid": 0.25,
      "ask": 0.28,
      "volume": 1566.74
+    },
+    {
+     "date": "2026-12-25",
+     "mid": 0.265,
+     "bid": 0.26,
+     "ask": 0.27,
+     "volume": 2697.45
     }
    ],
    "first": 0.26,
@@ -709,13 +1213,20 @@
      "bid": 0.72,
      "ask": 0.75,
      "volume": 1969.61
+    },
+    {
+     "date": "2026-12-25",
+     "mid": 0.73,
+     "bid": 0.72,
+     "ask": 0.74,
+     "volume": 2200.53
     }
    ],
    "first": 0.735,
-   "latest": 0.735,
+   "latest": 0.73,
    "high": 0.735,
    "low": 0.73,
-   "change": 0.0
+   "change": -0.005
   },
   "KXNFLGAME-27JAN02KCLAC-KC": {
    "series": "KXNFLGAME",
@@ -737,13 +1248,20 @@
      "bid": 0.8,
      "ask": 0.81,
      "volume": 1233.03
+    },
+    {
+     "date": "2026-12-25",
+     "mid": 0.795,
+     "bid": 0.79,
+     "ask": 0.8,
+     "volume": 1719.46
     }
    ],
    "first": 0.795,
-   "latest": 0.805,
+   "latest": 0.795,
    "high": 0.805,
    "low": 0.795,
-   "change": 0.01
+   "change": 0.0
   },
   "KXNFLGAME-27JAN02KCLAC-LAC": {
    "series": "KXNFLGAME",
@@ -765,13 +1283,20 @@
      "bid": 0.19,
      "ask": 0.21,
      "volume": 1587.93
+    },
+    {
+     "date": "2026-12-25",
+     "mid": 0.205,
+     "bid": 0.2,
+     "ask": 0.21,
+     "volume": 2406.7
     }
    ],
    "first": 0.205,
-   "latest": 0.2,
+   "latest": 0.205,
    "high": 0.205,
    "low": 0.2,
-   "change": -0.005
+   "change": 0.0
   },
   "KXNFLGAME-27JAN02WASJAC-JAC": {
    "series": "KXNFLGAME",
@@ -793,13 +1318,20 @@
      "bid": 0.78,
      "ask": 0.79,
      "volume": 342.19
+    },
+    {
+     "date": "2026-12-25",
+     "mid": 0.77,
+     "bid": 0.76,
+     "ask": 0.78,
+     "volume": 638.06
     }
    ],
    "first": 0.795,
-   "latest": 0.785,
+   "latest": 0.77,
    "high": 0.795,
-   "low": 0.785,
-   "change": -0.01
+   "low": 0.77,
+   "change": -0.025
   },
   "KXNFLGAME-27JAN02WASJAC-WAS": {
    "series": "KXNFLGAME",
@@ -821,13 +1353,20 @@
      "bid": 0.19,
      "ask": 0.22,
      "volume": 3534.67
+    },
+    {
+     "date": "2026-12-25",
+     "mid": 0.235,
+     "bid": 0.23,
+     "ask": 0.24,
+     "volume": 5631.14
     }
    ],
    "first": 0.205,
-   "latest": 0.205,
-   "high": 0.205,
+   "latest": 0.235,
+   "high": 0.235,
    "low": 0.205,
-   "change": 0.0
+   "change": 0.03
   },
   "KXNFLGAME-27JAN03BUFMIA-BUF": {
    "series": "KXNFLGAME",
@@ -856,13 +1395,20 @@
      "bid": 0.9,
      "ask": 0.91,
      "volume": 13257.25
+    },
+    {
+     "date": "2026-12-25",
+     "mid": 0.895,
+     "bid": 0.89,
+     "ask": 0.9,
+     "volume": 23880.86
     }
    ],
    "first": 0.915,
-   "latest": 0.905,
+   "latest": 0.895,
    "high": 0.915,
-   "low": 0.905,
-   "change": -0.01
+   "low": 0.895,
+   "change": -0.02
   },
   "KXNFLGAME-27JAN03BUFMIA-MIA": {
    "series": "KXNFLGAME",
@@ -891,13 +1437,20 @@
      "bid": 0.09,
      "ask": 0.1,
      "volume": 22538.95
+    },
+    {
+     "date": "2026-12-25",
+     "mid": 0.105,
+     "bid": 0.1,
+     "ask": 0.11,
+     "volume": 45178.51
     }
    ],
    "first": 0.085,
-   "latest": 0.095,
-   "high": 0.095,
+   "latest": 0.105,
+   "high": 0.105,
    "low": 0.085,
-   "change": 0.01
+   "change": 0.02
   },
   "KXNFLGAME-27JAN03DENNE-DEN": {
    "series": "KXNFLGAME",
@@ -919,13 +1472,20 @@
      "bid": 0.6,
      "ask": 0.62,
      "volume": 1030.02
+    },
+    {
+     "date": "2026-12-25",
+     "mid": 0.605,
+     "bid": 0.59,
+     "ask": 0.62,
+     "volume": 1245.89
     }
    ],
    "first": 0.615,
-   "latest": 0.61,
+   "latest": 0.605,
    "high": 0.615,
-   "low": 0.61,
-   "change": -0.005
+   "low": 0.605,
+   "change": -0.01
   },
   "KXNFLGAME-27JAN03DENNE-NE": {
    "series": "KXNFLGAME",
@@ -947,13 +1507,20 @@
      "bid": 0.38,
      "ask": 0.39,
      "volume": 1871.31
+    },
+    {
+     "date": "2026-12-25",
+     "mid": 0.39,
+     "bid": 0.38,
+     "ask": 0.4,
+     "volume": 2624.41
     }
    ],
    "first": 0.385,
-   "latest": 0.385,
-   "high": 0.385,
+   "latest": 0.39,
+   "high": 0.39,
    "low": 0.385,
-   "change": 0.0
+   "change": 0.005
   },
   "KXNFLGAME-27JAN03DETCHI-CHI": {
    "series": "KXNFLGAME",
@@ -982,13 +1549,20 @@
      "bid": 0.61,
      "ask": 0.63,
      "volume": 592.59
+    },
+    {
+     "date": "2026-12-25",
+     "mid": 0.6,
+     "bid": 0.57,
+     "ask": 0.63,
+     "volume": 1032.0
     }
    ],
    "first": 0.635,
-   "latest": 0.62,
+   "latest": 0.6,
    "high": 0.635,
-   "low": 0.62,
-   "change": -0.015
+   "low": 0.6,
+   "change": -0.035
   },
   "KXNFLGAME-27JAN03DETCHI-DET": {
    "series": "KXNFLGAME",
@@ -1017,13 +1591,20 @@
      "bid": 0.36,
      "ask": 0.38,
      "volume": 2606.08
+    },
+    {
+     "date": "2026-12-25",
+     "mid": 0.385,
+     "bid": 0.36,
+     "ask": 0.41,
+     "volume": 3956.76
     }
    ],
    "first": 0.365,
-   "latest": 0.37,
-   "high": 0.37,
+   "latest": 0.385,
+   "high": 0.385,
    "low": 0.365,
-   "change": 0.005
+   "change": 0.02
   },
   "KXNFLGAME-27JAN03INDCLE-CLE": {
    "series": "KXNFLGAME",
@@ -1052,13 +1633,20 @@
      "bid": 0.68,
      "ask": 0.72,
      "volume": 406.16
+    },
+    {
+     "date": "2026-12-25",
+     "mid": 0.71,
+     "bid": 0.69,
+     "ask": 0.73,
+     "volume": 439.64
     }
    ],
    "first": 0.695,
-   "latest": 0.7,
-   "high": 0.705,
+   "latest": 0.71,
+   "high": 0.71,
    "low": 0.695,
-   "change": 0.005
+   "change": 0.015
   },
   "KXNFLGAME-27JAN03INDCLE-IND": {
    "series": "KXNFLGAME",
@@ -1087,13 +1675,20 @@
      "bid": 0.27,
      "ask": 0.31,
      "volume": 585.34
+    },
+    {
+     "date": "2026-12-25",
+     "mid": 0.295,
+     "bid": 0.28,
+     "ask": 0.31,
+     "volume": 603.79
     }
    ],
    "first": 0.305,
-   "latest": 0.29,
+   "latest": 0.295,
    "high": 0.305,
    "low": 0.29,
-   "change": -0.015
+   "change": -0.01
   },
   "KXNFLGAME-27JAN03LARTB-LAR": {
    "series": "KXNFLGAME",
@@ -1115,13 +1710,20 @@
      "bid": 0.64,
      "ask": 0.67,
      "volume": 351.32
+    },
+    {
+     "date": "2026-12-25",
+     "mid": 0.66,
+     "bid": 0.64,
+     "ask": 0.68,
+     "volume": 401.38
     }
    ],
    "first": 0.66,
-   "latest": 0.655,
+   "latest": 0.66,
    "high": 0.66,
    "low": 0.655,
-   "change": -0.005
+   "change": 0.0
   },
   "KXNFLGAME-27JAN03LARTB-TB": {
    "series": "KXNFLGAME",
@@ -1143,13 +1745,20 @@
      "bid": 0.31,
      "ask": 0.36,
      "volume": 22.78
+    },
+    {
+     "date": "2026-12-25",
+     "mid": 0.34,
+     "bid": 0.32,
+     "ask": 0.36,
+     "volume": 25.69
     }
    ],
    "first": 0.34,
-   "latest": 0.335,
+   "latest": 0.34,
    "high": 0.34,
    "low": 0.335,
-   "change": -0.005
+   "change": 0.0
   },
   "KXNFLGAME-27JAN03LVARI-ARI": {
    "series": "KXNFLGAME",
@@ -1178,6 +1787,13 @@
      "bid": 0.36,
      "ask": 0.39,
      "volume": 90.01
+    },
+    {
+     "date": "2026-12-25",
+     "mid": 0.375,
+     "bid": 0.36,
+     "ask": 0.39,
+     "volume": 129.92
     }
    ],
    "first": 0.375,
@@ -1213,13 +1829,20 @@
      "bid": 0.61,
      "ask": 0.63,
      "volume": 384.58
+    },
+    {
+     "date": "2026-12-25",
+     "mid": 0.615,
+     "bid": 0.6,
+     "ask": 0.63,
+     "volume": 417.88
     }
    ],
    "first": 0.605,
-   "latest": 0.62,
+   "latest": 0.615,
    "high": 0.62,
    "low": 0.605,
-   "change": 0.015
+   "change": 0.01
   },
   "KXNFLGAME-27JAN03MINNYJ-MIN": {
    "series": "KXNFLGAME",
@@ -1248,13 +1871,20 @@
      "bid": 0.63,
      "ask": 0.66,
      "volume": 988.83
+    },
+    {
+     "date": "2026-12-25",
+     "mid": 0.64,
+     "bid": 0.62,
+     "ask": 0.66,
+     "volume": 1207.65
     }
    ],
    "first": 0.665,
-   "latest": 0.645,
+   "latest": 0.64,
    "high": 0.665,
-   "low": 0.645,
-   "change": -0.02
+   "low": 0.64,
+   "change": -0.025
   },
   "KXNFLGAME-27JAN03MINNYJ-NYJ": {
    "series": "KXNFLGAME",
@@ -1283,13 +1913,20 @@
      "bid": 0.34,
      "ask": 0.36,
      "volume": 234.37
+    },
+    {
+     "date": "2026-12-25",
+     "mid": 0.36,
+     "bid": 0.34,
+     "ask": 0.38,
+     "volume": 267.85
     }
    ],
    "first": 0.335,
-   "latest": 0.35,
-   "high": 0.35,
+   "latest": 0.36,
+   "high": 0.36,
    "low": 0.335,
-   "change": 0.015
+   "change": 0.025
   },
   "KXNFLGAME-27JAN03NOATL-ATL": {
    "series": "KXNFLGAME",
@@ -1318,6 +1955,13 @@
      "bid": 0.51,
      "ask": 0.54,
      "volume": 354.38
+    },
+    {
+     "date": "2026-12-25",
+     "mid": 0.525,
+     "bid": 0.51,
+     "ask": 0.54,
+     "volume": 360.9
     }
    ],
    "first": 0.52,
@@ -1353,13 +1997,20 @@
      "bid": 0.46,
      "ask": 0.48,
      "volume": 326.45
+    },
+    {
+     "date": "2026-12-25",
+     "mid": 0.46,
+     "bid": 0.44,
+     "ask": 0.48,
+     "volume": 328.46
     }
    ],
    "first": 0.47,
-   "latest": 0.47,
+   "latest": 0.46,
    "high": 0.47,
-   "low": 0.465,
-   "change": 0.0
+   "low": 0.46,
+   "change": -0.01
   },
   "KXNFLGAME-27JAN03NYGDAL-DAL": {
    "series": "KXNFLGAME",
@@ -1388,6 +2039,13 @@
      "bid": 0.53,
      "ask": 0.56,
      "volume": 140.79
+    },
+    {
+     "date": "2026-12-25",
+     "mid": 0.545,
+     "bid": 0.53,
+     "ask": 0.56,
+     "volume": 365.26
     }
    ],
    "first": 0.56,
@@ -1423,13 +2081,20 @@
      "bid": 0.45,
      "ask": 0.47,
      "volume": 2666.84
+    },
+    {
+     "date": "2026-12-25",
+     "mid": 0.465,
+     "bid": 0.46,
+     "ask": 0.47,
+     "volume": 4964.2
     }
    ],
    "first": 0.435,
-   "latest": 0.46,
-   "high": 0.46,
+   "latest": 0.465,
+   "high": 0.465,
    "low": 0.435,
-   "change": 0.025
+   "change": 0.03
   },
   "KXNFLGAME-27JAN03PHISF-PHI": {
    "series": "KXNFLGAME",
@@ -1458,13 +2123,20 @@
      "bid": 0.09,
      "ask": 0.1,
      "volume": 22209.3
+    },
+    {
+     "date": "2026-12-25",
+     "mid": 0.085,
+     "bid": 0.08,
+     "ask": 0.09,
+     "volume": 52574.59
     }
    ],
    "first": 0.1,
-   "latest": 0.095,
+   "latest": 0.085,
    "high": 0.1,
-   "low": 0.095,
-   "change": -0.005
+   "low": 0.085,
+   "change": -0.015
   },
   "KXNFLGAME-27JAN03PHISF-SF": {
    "series": "KXNFLGAME",
@@ -1493,13 +2165,20 @@
      "bid": 0.9,
      "ask": 0.91,
      "volume": 6064.43
+    },
+    {
+     "date": "2026-12-25",
+     "mid": 0.915,
+     "bid": 0.91,
+     "ask": 0.92,
+     "volume": 35193.01
     }
    ],
    "first": 0.895,
-   "latest": 0.905,
-   "high": 0.905,
+   "latest": 0.915,
+   "high": 0.915,
    "low": 0.895,
-   "change": 0.01
+   "change": 0.02
   },
   "KXNFLGAME-27JAN03PITTEN-PIT": {
    "series": "KXNFLGAME",
@@ -1528,6 +2207,13 @@
      "bid": 0.53,
      "ask": 0.54,
      "volume": 2478.6
+    },
+    {
+     "date": "2026-12-25",
+     "mid": 0.535,
+     "bid": 0.53,
+     "ask": 0.54,
+     "volume": 2982.73
     }
    ],
    "first": 0.55,
@@ -1563,13 +2249,20 @@
      "bid": 0.44,
      "ask": 0.48,
      "volume": 2642.52
+    },
+    {
+     "date": "2026-12-25",
+     "mid": 0.455,
+     "bid": 0.44,
+     "ask": 0.47,
+     "volume": 2654.78
     }
    ],
    "first": 0.455,
-   "latest": 0.46,
+   "latest": 0.455,
    "high": 0.46,
    "low": 0.45,
-   "change": 0.005
+   "change": 0.0
   },
   "KXNFLGAME-27JAN03SEACAR-CAR": {
    "series": "KXNFLGAME",
@@ -1598,13 +2291,20 @@
      "bid": 0.34,
      "ask": 0.36,
      "volume": 3238.33
+    },
+    {
+     "date": "2026-12-25",
+     "mid": 0.365,
+     "bid": 0.36,
+     "ask": 0.37,
+     "volume": 4148.92
     }
    ],
    "first": 0.38,
-   "latest": 0.35,
+   "latest": 0.365,
    "high": 0.38,
    "low": 0.35,
-   "change": -0.03
+   "change": -0.015
   },
   "KXNFLGAME-27JAN03SEACAR-SEA": {
    "series": "KXNFLGAME",
@@ -1633,6 +2333,13 @@
      "bid": 0.62,
      "ask": 0.66,
      "volume": 5079.87
+    },
+    {
+     "date": "2026-12-25",
+     "mid": 0.64,
+     "bid": 0.63,
+     "ask": 0.65,
+     "volume": 5617.61
     }
    ],
    "first": 0.645,
@@ -1668,13 +2375,20 @@
      "bid": 0.65,
      "ask": 0.68,
      "volume": 2505.84
+    },
+    {
+     "date": "2026-12-25",
+     "mid": 0.65,
+     "bid": 0.64,
+     "ask": 0.66,
+     "volume": 2934.93
     }
    ],
    "first": 0.67,
-   "latest": 0.665,
+   "latest": 0.65,
    "high": 0.67,
-   "low": 0.665,
-   "change": -0.005
+   "low": 0.65,
+   "change": -0.02
   },
   "KXNFLGAME-27JAN04HOUGB-HOU": {
    "series": "KXNFLGAME",
@@ -1703,13 +2417,986 @@
      "bid": 0.32,
      "ask": 0.34,
      "volume": 2371.99
+    },
+    {
+     "date": "2026-12-25",
+     "mid": 0.355,
+     "bid": 0.33,
+     "ask": 0.38,
+     "volume": 2924.27
     }
    ],
    "first": 0.32,
-   "latest": 0.33,
-   "high": 0.33,
+   "latest": 0.355,
+   "high": 0.355,
    "low": 0.32,
-   "change": 0.01
+   "change": 0.035
+  },
+  "KXNFLSPREAD-26DEC31BALCIN-BAL10": {
+   "series": "KXNFLSPREAD",
+   "event": "Baltimore vs Cincinnati: Spread",
+   "game_date": "2026-12-31",
+   "title": "Baltimore wins by over 9.5 points?",
+   "subtitle": "Baltimore wins by over 9.5 points",
+   "path": [
+    {
+     "date": "2026-12-25",
+     "mid": 0.105,
+     "bid": 0.05,
+     "ask": 0.16,
+     "volume": 0.0
+    }
+   ],
+   "first": 0.105,
+   "latest": 0.105,
+   "high": 0.105,
+   "low": 0.105,
+   "change": 0.0
+  },
+  "KXNFLSPREAD-26DEC31BALCIN-BAL11": {
+   "series": "KXNFLSPREAD",
+   "event": "Baltimore vs Cincinnati: Spread",
+   "game_date": "2026-12-31",
+   "title": "Baltimore wins by over 10.5 points?",
+   "subtitle": "Baltimore wins by over 10.5 points",
+   "path": [
+    {
+     "date": "2026-12-25",
+     "mid": 0.085,
+     "bid": 0.03,
+     "ask": 0.14,
+     "volume": 0.0
+    }
+   ],
+   "first": 0.085,
+   "latest": 0.085,
+   "high": 0.085,
+   "low": 0.085,
+   "change": 0.0
+  },
+  "KXNFLSPREAD-26DEC31BALCIN-BAL14": {
+   "series": "KXNFLSPREAD",
+   "event": "Baltimore vs Cincinnati: Spread",
+   "game_date": "2026-12-31",
+   "title": "Baltimore wins by over 13.5 points?",
+   "subtitle": "Baltimore wins by over 13.5 points",
+   "path": [
+    {
+     "date": "2026-12-25",
+     "mid": 0.07,
+     "bid": 0.02,
+     "ask": 0.12,
+     "volume": 0.0
+    }
+   ],
+   "first": 0.07,
+   "latest": 0.07,
+   "high": 0.07,
+   "low": 0.07,
+   "change": 0.0
+  },
+  "KXNFLSPREAD-26DEC31BALCIN-BAL15": {
+   "series": "KXNFLSPREAD",
+   "event": "Baltimore vs Cincinnati: Spread",
+   "game_date": "2026-12-31",
+   "title": "Baltimore wins by over 14.5 points?",
+   "subtitle": "Baltimore wins by over 14.5 points",
+   "path": [
+    {
+     "date": "2026-12-25",
+     "mid": 0.065,
+     "bid": 0.02,
+     "ask": 0.11,
+     "volume": 0.0
+    }
+   ],
+   "first": 0.065,
+   "latest": 0.065,
+   "high": 0.065,
+   "low": 0.065,
+   "change": 0.0
+  },
+  "KXNFLSPREAD-26DEC31BALCIN-BAL2": {
+   "series": "KXNFLSPREAD",
+   "event": "Baltimore vs Cincinnati: Spread",
+   "game_date": "2026-12-31",
+   "title": "Baltimore wins by over 1.5 points?",
+   "subtitle": "Baltimore wins by over 1.5 points",
+   "path": [
+    {
+     "date": "2026-12-25",
+     "mid": 0.27,
+     "bid": 0.24,
+     "ask": 0.3,
+     "volume": 0.0
+    }
+   ],
+   "first": 0.27,
+   "latest": 0.27,
+   "high": 0.27,
+   "low": 0.27,
+   "change": 0.0
+  },
+  "KXNFLSPREAD-26DEC31BALCIN-BAL3": {
+   "series": "KXNFLSPREAD",
+   "event": "Baltimore vs Cincinnati: Spread",
+   "game_date": "2026-12-31",
+   "title": "Baltimore wins by over 2.5 points?",
+   "subtitle": "Baltimore wins by over 2.5 points",
+   "path": [
+    {
+     "date": "2026-12-25",
+     "mid": 0.245,
+     "bid": 0.22,
+     "ask": 0.27,
+     "volume": 0.0
+    }
+   ],
+   "first": 0.245,
+   "latest": 0.245,
+   "high": 0.245,
+   "low": 0.245,
+   "change": 0.0
+  },
+  "KXNFLSPREAD-26DEC31BALCIN-BAL4": {
+   "series": "KXNFLSPREAD",
+   "event": "Baltimore vs Cincinnati: Spread",
+   "game_date": "2026-12-31",
+   "title": "Baltimore wins by over 3.5 points?",
+   "subtitle": "Baltimore wins by over 3.5 points",
+   "path": [
+    {
+     "date": "2026-12-25",
+     "mid": 0.21,
+     "bid": 0.17,
+     "ask": 0.25,
+     "volume": 0.0
+    }
+   ],
+   "first": 0.21,
+   "latest": 0.21,
+   "high": 0.21,
+   "low": 0.21,
+   "change": 0.0
+  },
+  "KXNFLSPREAD-26DEC31BALCIN-BAL5": {
+   "series": "KXNFLSPREAD",
+   "event": "Baltimore vs Cincinnati: Spread",
+   "game_date": "2026-12-31",
+   "title": "Baltimore wins by over 4.5 points?",
+   "subtitle": "Baltimore wins by over 4.5 points",
+   "path": [
+    {
+     "date": "2026-12-25",
+     "mid": 0.18,
+     "bid": 0.14,
+     "ask": 0.22,
+     "volume": 0.0
+    }
+   ],
+   "first": 0.18,
+   "latest": 0.18,
+   "high": 0.18,
+   "low": 0.18,
+   "change": 0.0
+  },
+  "KXNFLSPREAD-26DEC31BALCIN-BAL6": {
+   "series": "KXNFLSPREAD",
+   "event": "Baltimore vs Cincinnati: Spread",
+   "game_date": "2026-12-31",
+   "title": "Baltimore wins by over 5.5 points?",
+   "subtitle": "Baltimore wins by over 5.5 points",
+   "path": [
+    {
+     "date": "2026-12-25",
+     "mid": 0.17,
+     "bid": 0.12,
+     "ask": 0.22,
+     "volume": 0.0
+    }
+   ],
+   "first": 0.17,
+   "latest": 0.17,
+   "high": 0.17,
+   "low": 0.17,
+   "change": 0.0
+  },
+  "KXNFLSPREAD-26DEC31BALCIN-BAL7": {
+   "series": "KXNFLSPREAD",
+   "event": "Baltimore vs Cincinnati: Spread",
+   "game_date": "2026-12-31",
+   "title": "Baltimore wins by over 6.5 points?",
+   "subtitle": "Baltimore wins by over 6.5 points",
+   "path": [
+    {
+     "date": "2026-12-25",
+     "mid": 0.155,
+     "bid": 0.1,
+     "ask": 0.21,
+     "volume": 0.0
+    }
+   ],
+   "first": 0.155,
+   "latest": 0.155,
+   "high": 0.155,
+   "low": 0.155,
+   "change": 0.0
+  },
+  "KXNFLSPREAD-26DEC31BALCIN-BAL8": {
+   "series": "KXNFLSPREAD",
+   "event": "Baltimore vs Cincinnati: Spread",
+   "game_date": "2026-12-31",
+   "title": "Baltimore wins by over 7.5 points?",
+   "subtitle": "Baltimore wins by over 7.5 points",
+   "path": [
+    {
+     "date": "2026-12-25",
+     "mid": 0.125,
+     "bid": 0.07,
+     "ask": 0.18,
+     "volume": 0.0
+    }
+   ],
+   "first": 0.125,
+   "latest": 0.125,
+   "high": 0.125,
+   "low": 0.125,
+   "change": 0.0
+  },
+  "KXNFLSPREAD-26DEC31BALCIN-CIN10": {
+   "series": "KXNFLSPREAD",
+   "event": "Baltimore vs Cincinnati: Spread",
+   "game_date": "2026-12-31",
+   "title": "Cincinnati wins by over 9.5 points?",
+   "subtitle": "Cincinnati wins by over 9.5 points",
+   "path": [
+    {
+     "date": "2026-12-25",
+     "mid": 0.365,
+     "bid": 0.33,
+     "ask": 0.4,
+     "volume": 0.0
+    }
+   ],
+   "first": 0.365,
+   "latest": 0.365,
+   "high": 0.365,
+   "low": 0.365,
+   "change": 0.0
+  },
+  "KXNFLSPREAD-26DEC31BALCIN-CIN11": {
+   "series": "KXNFLSPREAD",
+   "event": "Baltimore vs Cincinnati: Spread",
+   "game_date": "2026-12-31",
+   "title": "Cincinnati wins by over 10.5 points?",
+   "subtitle": "Cincinnati wins by over 10.5 points",
+   "path": [
+    {
+     "date": "2026-12-25",
+     "mid": 0.325,
+     "bid": 0.29,
+     "ask": 0.36,
+     "volume": 0.0
+    }
+   ],
+   "first": 0.325,
+   "latest": 0.325,
+   "high": 0.325,
+   "low": 0.325,
+   "change": 0.0
+  },
+  "KXNFLSPREAD-26DEC31BALCIN-CIN14": {
+   "series": "KXNFLSPREAD",
+   "event": "Baltimore vs Cincinnati: Spread",
+   "game_date": "2026-12-31",
+   "title": "Cincinnati wins by over 13.5 points?",
+   "subtitle": "Cincinnati wins by over 13.5 points",
+   "path": [
+    {
+     "date": "2026-12-25",
+     "mid": 0.275,
+     "bid": 0.25,
+     "ask": 0.3,
+     "volume": 0.0
+    }
+   ],
+   "first": 0.275,
+   "latest": 0.275,
+   "high": 0.275,
+   "low": 0.275,
+   "change": 0.0
+  },
+  "KXNFLSPREAD-26DEC31BALCIN-CIN15": {
+   "series": "KXNFLSPREAD",
+   "event": "Baltimore vs Cincinnati: Spread",
+   "game_date": "2026-12-31",
+   "title": "Cincinnati wins by over 14.5 points?",
+   "subtitle": "Cincinnati wins by over 14.5 points",
+   "path": [
+    {
+     "date": "2026-12-25",
+     "mid": 0.24,
+     "bid": 0.21,
+     "ask": 0.27,
+     "volume": 0.0
+    }
+   ],
+   "first": 0.24,
+   "latest": 0.24,
+   "high": 0.24,
+   "low": 0.24,
+   "change": 0.0
+  },
+  "KXNFLSPREAD-26DEC31BALCIN-CIN17": {
+   "series": "KXNFLSPREAD",
+   "event": "Baltimore vs Cincinnati: Spread",
+   "game_date": "2026-12-31",
+   "title": "Cincinnati wins by over 16.5 points?",
+   "subtitle": "Cincinnati wins by over 16.5 points",
+   "path": [
+    {
+     "date": "2026-12-25",
+     "mid": 0.215,
+     "bid": 0.19,
+     "ask": 0.24,
+     "volume": 24.0
+    }
+   ],
+   "first": 0.215,
+   "latest": 0.215,
+   "high": 0.215,
+   "low": 0.215,
+   "change": 0.0
+  },
+  "KXNFLSPREAD-26DEC31BALCIN-CIN18": {
+   "series": "KXNFLSPREAD",
+   "event": "Baltimore vs Cincinnati: Spread",
+   "game_date": "2026-12-31",
+   "title": "Cincinnati wins by over 17.5 points?",
+   "subtitle": "Cincinnati wins by over 17.5 points",
+   "path": [
+    {
+     "date": "2026-12-25",
+     "mid": 0.155,
+     "bid": 0.1,
+     "ask": 0.21,
+     "volume": 0.0
+    }
+   ],
+   "first": 0.155,
+   "latest": 0.155,
+   "high": 0.155,
+   "low": 0.155,
+   "change": 0.0
+  },
+  "KXNFLSPREAD-26DEC31BALCIN-CIN2": {
+   "series": "KXNFLSPREAD",
+   "event": "Baltimore vs Cincinnati: Spread",
+   "game_date": "2026-12-31",
+   "title": "Cincinnati wins by over 1.5 points?",
+   "subtitle": "Cincinnati wins by over 1.5 points",
+   "path": [
+    {
+     "date": "2026-12-25",
+     "mid": 0.665,
+     "bid": 0.62,
+     "ask": 0.71,
+     "volume": 0.0
+    }
+   ],
+   "first": 0.665,
+   "latest": 0.665,
+   "high": 0.665,
+   "low": 0.665,
+   "change": 0.0
+  },
+  "KXNFLSPREAD-26DEC31BALCIN-CIN21": {
+   "series": "KXNFLSPREAD",
+   "event": "Baltimore vs Cincinnati: Spread",
+   "game_date": "2026-12-31",
+   "title": "Cincinnati wins by over 20.5 points?",
+   "subtitle": "Cincinnati wins by over 20.5 points",
+   "path": [
+    {
+     "date": "2026-12-25",
+     "mid": 0.115,
+     "bid": 0.06,
+     "ask": 0.17,
+     "volume": 0.0
+    }
+   ],
+   "first": 0.115,
+   "latest": 0.115,
+   "high": 0.115,
+   "low": 0.115,
+   "change": 0.0
+  },
+  "KXNFLSPREAD-26DEC31BALCIN-CIN24": {
+   "series": "KXNFLSPREAD",
+   "event": "Baltimore vs Cincinnati: Spread",
+   "game_date": "2026-12-31",
+   "title": "Cincinnati wins by over 23.5 points?",
+   "subtitle": "Cincinnati wins by over 23.5 points",
+   "path": [
+    {
+     "date": "2026-12-25",
+     "mid": 0.085,
+     "bid": 0.04,
+     "ask": 0.13,
+     "volume": 0.0
+    }
+   ],
+   "first": 0.085,
+   "latest": 0.085,
+   "high": 0.085,
+   "low": 0.085,
+   "change": 0.0
+  },
+  "KXNFLSPREAD-26DEC31BALCIN-CIN28": {
+   "series": "KXNFLSPREAD",
+   "event": "Baltimore vs Cincinnati: Spread",
+   "game_date": "2026-12-31",
+   "title": "Cincinnati wins by over 27.5 points?",
+   "subtitle": "Cincinnati wins by over 27.5 points",
+   "path": [
+    {
+     "date": "2026-12-25",
+     "mid": 0.055,
+     "bid": 0.02,
+     "ask": 0.09,
+     "volume": 0.0
+    }
+   ],
+   "first": 0.055,
+   "latest": 0.055,
+   "high": 0.055,
+   "low": 0.055,
+   "change": 0.0
+  },
+  "KXNFLSPREAD-26DEC31BALCIN-CIN3": {
+   "series": "KXNFLSPREAD",
+   "event": "Baltimore vs Cincinnati: Spread",
+   "game_date": "2026-12-31",
+   "title": "Cincinnati wins by over 2.5 points?",
+   "subtitle": "Cincinnati wins by over 2.5 points",
+   "path": [
+    {
+     "date": "2026-12-25",
+     "mid": 0.64,
+     "bid": 0.6,
+     "ask": 0.68,
+     "volume": 0.0
+    }
+   ],
+   "first": 0.64,
+   "latest": 0.64,
+   "high": 0.64,
+   "low": 0.64,
+   "change": 0.0
+  },
+  "KXNFLSPREAD-26DEC31BALCIN-CIN4": {
+   "series": "KXNFLSPREAD",
+   "event": "Baltimore vs Cincinnati: Spread",
+   "game_date": "2026-12-31",
+   "title": "Cincinnati wins by over 3.5 points?",
+   "subtitle": "Cincinnati wins by over 3.5 points",
+   "path": [
+    {
+     "date": "2026-12-25",
+     "mid": 0.56,
+     "bid": 0.52,
+     "ask": 0.6,
+     "volume": 0.0
+    }
+   ],
+   "first": 0.56,
+   "latest": 0.56,
+   "high": 0.56,
+   "low": 0.56,
+   "change": 0.0
+  },
+  "KXNFLSPREAD-26DEC31BALCIN-CIN5": {
+   "series": "KXNFLSPREAD",
+   "event": "Baltimore vs Cincinnati: Spread",
+   "game_date": "2026-12-31",
+   "title": "Cincinnati wins by over 4.5 points?",
+   "subtitle": "Cincinnati wins by over 4.5 points",
+   "path": [
+    {
+     "date": "2026-12-25",
+     "mid": 0.53,
+     "bid": 0.5,
+     "ask": 0.56,
+     "volume": 33.7
+    }
+   ],
+   "first": 0.53,
+   "latest": 0.53,
+   "high": 0.53,
+   "low": 0.53,
+   "change": 0.0
+  },
+  "KXNFLSPREAD-26DEC31BALCIN-CIN6": {
+   "series": "KXNFLSPREAD",
+   "event": "Baltimore vs Cincinnati: Spread",
+   "game_date": "2026-12-31",
+   "title": "Cincinnati wins by over 5.5 points?",
+   "subtitle": "Cincinnati wins by over 5.5 points",
+   "path": [
+    {
+     "date": "2026-12-25",
+     "mid": 0.525,
+     "bid": 0.51,
+     "ask": 0.54,
+     "volume": 10.0
+    }
+   ],
+   "first": 0.525,
+   "latest": 0.525,
+   "high": 0.525,
+   "low": 0.525,
+   "change": 0.0
+  },
+  "KXNFLSPREAD-26DEC31BALCIN-CIN7": {
+   "series": "KXNFLSPREAD",
+   "event": "Baltimore vs Cincinnati: Spread",
+   "game_date": "2026-12-31",
+   "title": "Cincinnati wins by over 6.5 points?",
+   "subtitle": "Cincinnati wins by over 6.5 points",
+   "path": [
+    {
+     "date": "2026-12-25",
+     "mid": 0.49,
+     "bid": 0.47,
+     "ask": 0.51,
+     "volume": 9.0
+    }
+   ],
+   "first": 0.49,
+   "latest": 0.49,
+   "high": 0.49,
+   "low": 0.49,
+   "change": 0.0
+  },
+  "KXNFLSPREAD-26DEC31BALCIN-CIN8": {
+   "series": "KXNFLSPREAD",
+   "event": "Baltimore vs Cincinnati: Spread",
+   "game_date": "2026-12-31",
+   "title": "Cincinnati wins by over 7.5 points?",
+   "subtitle": "Cincinnati wins by over 7.5 points",
+   "path": [
+    {
+     "date": "2026-12-25",
+     "mid": 0.405,
+     "bid": 0.37,
+     "ask": 0.44,
+     "volume": 40.86
+    }
+   ],
+   "first": 0.405,
+   "latest": 0.405,
+   "high": 0.405,
+   "low": 0.405,
+   "change": 0.0
+  },
+  "KXNFLTOTAL-26DEC31BALCIN-30": {
+   "series": "KXNFLTOTAL",
+   "event": "Baltimore vs Cincinnati: Total Points",
+   "game_date": "2026-12-31",
+   "title": "Full Game: over 29.5 points scored?",
+   "subtitle": "Over 29.5 points",
+   "path": [
+    {
+     "date": "2026-12-25",
+     "mid": 0.945,
+     "bid": 0.9,
+     "ask": 0.99,
+     "volume": 0.0
+    }
+   ],
+   "first": 0.945,
+   "latest": 0.945,
+   "high": 0.945,
+   "low": 0.945,
+   "change": 0.0
+  },
+  "KXNFLTOTAL-26DEC31BALCIN-33": {
+   "series": "KXNFLTOTAL",
+   "event": "Baltimore vs Cincinnati: Total Points",
+   "game_date": "2026-12-31",
+   "title": "Full Game: over 32.5 points scored?",
+   "subtitle": "Over 32.5 points",
+   "path": [
+    {
+     "date": "2026-12-25",
+     "mid": 0.92,
+     "bid": 0.87,
+     "ask": 0.97,
+     "volume": 0.0
+    }
+   ],
+   "first": 0.92,
+   "latest": 0.92,
+   "high": 0.92,
+   "low": 0.92,
+   "change": 0.0
+  },
+  "KXNFLTOTAL-26DEC31BALCIN-36": {
+   "series": "KXNFLTOTAL",
+   "event": "Baltimore vs Cincinnati: Total Points",
+   "game_date": "2026-12-31",
+   "title": "Full Game: over 35.5 points scored?",
+   "subtitle": "Over 35.5 points",
+   "path": [
+    {
+     "date": "2026-12-25",
+     "mid": 0.875,
+     "bid": 0.82,
+     "ask": 0.93,
+     "volume": 0.0
+    }
+   ],
+   "first": 0.875,
+   "latest": 0.875,
+   "high": 0.875,
+   "low": 0.875,
+   "change": 0.0
+  },
+  "KXNFLTOTAL-26DEC31BALCIN-39": {
+   "series": "KXNFLTOTAL",
+   "event": "Baltimore vs Cincinnati: Total Points",
+   "game_date": "2026-12-31",
+   "title": "Full Game: over 38.5 points scored?",
+   "subtitle": "Over 38.5 points",
+   "path": [
+    {
+     "date": "2026-12-25",
+     "mid": 0.815,
+     "bid": 0.76,
+     "ask": 0.87,
+     "volume": 0.0
+    }
+   ],
+   "first": 0.815,
+   "latest": 0.815,
+   "high": 0.815,
+   "low": 0.815,
+   "change": 0.0
+  },
+  "KXNFLTOTAL-26DEC31BALCIN-42": {
+   "series": "KXNFLTOTAL",
+   "event": "Baltimore vs Cincinnati: Total Points",
+   "game_date": "2026-12-31",
+   "title": "Full Game: over 41.5 points scored?",
+   "subtitle": "Over 41.5 points",
+   "path": [
+    {
+     "date": "2026-12-25",
+     "mid": 0.745,
+     "bid": 0.69,
+     "ask": 0.8,
+     "volume": 0.0
+    }
+   ],
+   "first": 0.745,
+   "latest": 0.745,
+   "high": 0.745,
+   "low": 0.745,
+   "change": 0.0
+  },
+  "KXNFLTOTAL-26DEC31BALCIN-45": {
+   "series": "KXNFLTOTAL",
+   "event": "Baltimore vs Cincinnati: Total Points",
+   "game_date": "2026-12-31",
+   "title": "Full Game: over 44.5 points scored?",
+   "subtitle": "Over 44.5 points",
+   "path": [
+    {
+     "date": "2026-12-25",
+     "mid": 0.66,
+     "bid": 0.61,
+     "ask": 0.71,
+     "volume": 0.0
+    }
+   ],
+   "first": 0.66,
+   "latest": 0.66,
+   "high": 0.66,
+   "low": 0.66,
+   "change": 0.0
+  },
+  "KXNFLTOTAL-26DEC31BALCIN-48": {
+   "series": "KXNFLTOTAL",
+   "event": "Baltimore vs Cincinnati: Total Points",
+   "game_date": "2026-12-31",
+   "title": "Full Game: over 47.5 points scored?",
+   "subtitle": "Over 47.5 points",
+   "path": [
+    {
+     "date": "2026-12-25",
+     "mid": 0.575,
+     "bid": 0.52,
+     "ask": 0.63,
+     "volume": 0.0
+    }
+   ],
+   "first": 0.575,
+   "latest": 0.575,
+   "high": 0.575,
+   "low": 0.575,
+   "change": 0.0
+  },
+  "KXNFLTOTAL-26DEC31BALCIN-49": {
+   "series": "KXNFLTOTAL",
+   "event": "Baltimore vs Cincinnati: Total Points",
+   "game_date": "2026-12-31",
+   "title": "Full Game: over 48.5 points scored?",
+   "subtitle": "Over 48.5 points",
+   "path": [
+    {
+     "date": "2026-12-25",
+     "mid": 0.545,
+     "bid": 0.49,
+     "ask": 0.6,
+     "volume": 0.0
+    }
+   ],
+   "first": 0.545,
+   "latest": 0.545,
+   "high": 0.545,
+   "low": 0.545,
+   "change": 0.0
+  },
+  "KXNFLTOTAL-26DEC31BALCIN-50": {
+   "series": "KXNFLTOTAL",
+   "event": "Baltimore vs Cincinnati: Total Points",
+   "game_date": "2026-12-31",
+   "title": "Full Game: over 49.5 points scored?",
+   "subtitle": "Over 49.5 points",
+   "path": [
+    {
+     "date": "2026-12-25",
+     "mid": 0.53,
+     "bid": 0.48,
+     "ask": 0.58,
+     "volume": 0.0
+    }
+   ],
+   "first": 0.53,
+   "latest": 0.53,
+   "high": 0.53,
+   "low": 0.53,
+   "change": 0.0
+  },
+  "KXNFLTOTAL-26DEC31BALCIN-51": {
+   "series": "KXNFLTOTAL",
+   "event": "Baltimore vs Cincinnati: Total Points",
+   "game_date": "2026-12-31",
+   "title": "Full Game: over 50.5 points scored?",
+   "subtitle": "Over 50.5 points",
+   "path": [
+    {
+     "date": "2026-12-25",
+     "mid": 0.5,
+     "bid": 0.48,
+     "ask": 0.52,
+     "volume": 20.0
+    }
+   ],
+   "first": 0.5,
+   "latest": 0.5,
+   "high": 0.5,
+   "low": 0.5,
+   "change": 0.0
+  },
+  "KXNFLTOTAL-26DEC31BALCIN-52": {
+   "series": "KXNFLTOTAL",
+   "event": "Baltimore vs Cincinnati: Total Points",
+   "game_date": "2026-12-31",
+   "title": "Full Game: over 51.5 points scored?",
+   "subtitle": "Over 51.5 points",
+   "path": [
+    {
+     "date": "2026-12-25",
+     "mid": 0.475,
+     "bid": 0.43,
+     "ask": 0.52,
+     "volume": 0.0
+    }
+   ],
+   "first": 0.475,
+   "latest": 0.475,
+   "high": 0.475,
+   "low": 0.475,
+   "change": 0.0
+  },
+  "KXNFLTOTAL-26DEC31BALCIN-53": {
+   "series": "KXNFLTOTAL",
+   "event": "Baltimore vs Cincinnati: Total Points",
+   "game_date": "2026-12-31",
+   "title": "Full Game: over 52.5 points scored?",
+   "subtitle": "Over 52.5 points",
+   "path": [
+    {
+     "date": "2026-12-25",
+     "mid": 0.425,
+     "bid": 0.37,
+     "ask": 0.48,
+     "volume": 0.0
+    }
+   ],
+   "first": 0.425,
+   "latest": 0.425,
+   "high": 0.425,
+   "low": 0.425,
+   "change": 0.0
+  },
+  "KXNFLTOTAL-26DEC31BALCIN-54": {
+   "series": "KXNFLTOTAL",
+   "event": "Baltimore vs Cincinnati: Total Points",
+   "game_date": "2026-12-31",
+   "title": "Full Game: over 53.5 points scored?",
+   "subtitle": "Over 53.5 points",
+   "path": [
+    {
+     "date": "2026-12-25",
+     "mid": 0.405,
+     "bid": 0.35,
+     "ask": 0.46,
+     "volume": 0.0
+    }
+   ],
+   "first": 0.405,
+   "latest": 0.405,
+   "high": 0.405,
+   "low": 0.405,
+   "change": 0.0
+  },
+  "KXNFLTOTAL-26DEC31BALCIN-57": {
+   "series": "KXNFLTOTAL",
+   "event": "Baltimore vs Cincinnati: Total Points",
+   "game_date": "2026-12-31",
+   "title": "Full Game: over 56.5 points scored?",
+   "subtitle": "Over 56.5 points",
+   "path": [
+    {
+     "date": "2026-12-25",
+     "mid": 0.335,
+     "bid": 0.29,
+     "ask": 0.38,
+     "volume": 0.0
+    }
+   ],
+   "first": 0.335,
+   "latest": 0.335,
+   "high": 0.335,
+   "low": 0.335,
+   "change": 0.0
+  },
+  "KXNFLTOTAL-26DEC31BALCIN-60": {
+   "series": "KXNFLTOTAL",
+   "event": "Baltimore vs Cincinnati: Total Points",
+   "game_date": "2026-12-31",
+   "title": "Full Game: over 59.5 points scored?",
+   "subtitle": "Over 59.5 points",
+   "path": [
+    {
+     "date": "2026-12-25",
+     "mid": 0.245,
+     "bid": 0.19,
+     "ask": 0.3,
+     "volume": 0.0
+    }
+   ],
+   "first": 0.245,
+   "latest": 0.245,
+   "high": 0.245,
+   "low": 0.245,
+   "change": 0.0
+  },
+  "KXNFLTOTAL-26DEC31BALCIN-63": {
+   "series": "KXNFLTOTAL",
+   "event": "Baltimore vs Cincinnati: Total Points",
+   "game_date": "2026-12-31",
+   "title": "Full Game: over 62.5 points scored?",
+   "subtitle": "Over 62.5 points",
+   "path": [
+    {
+     "date": "2026-12-25",
+     "mid": 0.185,
+     "bid": 0.14,
+     "ask": 0.23,
+     "volume": 0.0
+    }
+   ],
+   "first": 0.185,
+   "latest": 0.185,
+   "high": 0.185,
+   "low": 0.185,
+   "change": 0.0
+  },
+  "KXNFLTOTAL-26DEC31BALCIN-66": {
+   "series": "KXNFLTOTAL",
+   "event": "Baltimore vs Cincinnati: Total Points",
+   "game_date": "2026-12-31",
+   "title": "Full Game: over 65.5 points scored?",
+   "subtitle": "Over 65.5 points",
+   "path": [
+    {
+     "date": "2026-12-25",
+     "mid": 0.135,
+     "bid": 0.08,
+     "ask": 0.19,
+     "volume": 0.0
+    }
+   ],
+   "first": 0.135,
+   "latest": 0.135,
+   "high": 0.135,
+   "low": 0.135,
+   "change": 0.0
+  },
+  "KXNFLTOTAL-26DEC31BALCIN-69": {
+   "series": "KXNFLTOTAL",
+   "event": "Baltimore vs Cincinnati: Total Points",
+   "game_date": "2026-12-31",
+   "title": "Full Game: over 68.5 points scored?",
+   "subtitle": "Over 68.5 points",
+   "path": [
+    {
+     "date": "2026-12-25",
+     "mid": 0.095,
+     "bid": 0.04,
+     "ask": 0.15,
+     "volume": 0.0
+    }
+   ],
+   "first": 0.095,
+   "latest": 0.095,
+   "high": 0.095,
+   "low": 0.095,
+   "change": 0.0
+  },
+  "KXNFLTOTAL-26DEC31BALCIN-72": {
+   "series": "KXNFLTOTAL",
+   "event": "Baltimore vs Cincinnati: Total Points",
+   "game_date": "2026-12-31",
+   "title": "Full Game: over 71.5 points scored?",
+   "subtitle": "Over 71.5 points",
+   "path": [
+    {
+     "date": "2026-12-25",
+     "mid": 0.07,
+     "bid": 0.02,
+     "ask": 0.12,
+     "volume": 0.0
+    }
+   ],
+   "first": 0.07,
+   "latest": 0.07,
+   "high": 0.07,
+   "low": 0.07,
+   "change": 0.0
   }
  }
 }
