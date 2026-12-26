@@ -1,12 +1,53 @@
 {
- "updated": "2026-12-25",
+ "updated": "2026-12-26",
  "days": [
   "2026-12-22",
   "2026-12-23",
   "2026-12-24",
-  "2026-12-25"
+  "2026-12-25",
+  "2026-12-26"
  ],
  "top_movers": [
+  {
+   "ticker": "KXNFLDELAY-27JAN03PHISF-Y",
+   "title": "Philadelphia vs San Francisco game to be delayed due to weather",
+   "subtitle": "Game to be delayed due to weather",
+   "first": 0.03,
+   "latest": 0.1,
+   "change": 0.07
+  },
+  {
+   "ticker": "KXNFL1HTEAMTOTAL-26DEC31BALCIN-CIN14",
+   "title": "Cincinnati over 13.5 1H points scored",
+   "subtitle": "Cincinnati over 13.5 points",
+   "first": 0.525,
+   "latest": 0.585,
+   "change": 0.06
+  },
+  {
+   "ticker": "KXNFLSPREAD-26DEC31BALCIN-CIN4",
+   "title": "Cincinnati wins by over 3.5 points?",
+   "subtitle": "Cincinnati wins by over 3.5 points",
+   "first": 0.56,
+   "latest": 0.62,
+   "change": 0.06
+  },
+  {
+   "ticker": "KXNFL1HTEAMTOTAL-26DEC31BALCIN-CIN17",
+   "title": "Cincinnati over 16.5 1H points scored",
+   "subtitle": "Cincinnati over 16.5 points",
+   "first": 0.385,
+   "latest": 0.435,
+   "change": 0.05
+  },
+  {
+   "ticker": "KXNFL1HTEAMTOTAL-26DEC31BALCIN-CIN20",
+   "title": "Cincinnati over 19.5 1H points scored",
+   "subtitle": "Cincinnati over 19.5 points",
+   "first": 0.245,
+   "latest": 0.295,
+   "change": 0.05
+  },
   {
    "ticker": "KXNFLDELAY-27JAN03BUFMIA-Y",
    "title": "Buffalo vs Miami game to be delayed due to weather",
@@ -16,52 +57,156 @@
    "change": 0.05
   },
   {
-   "ticker": "KXNFLDELAY-27JAN03PHISF-Y",
-   "title": "Philadelphia vs San Francisco game to be delayed due to weather",
-   "subtitle": "Game to be delayed due to weather",
-   "first": 0.03,
-   "latest": 0.08,
+   "ticker": "KXNFLSPREAD-26DEC31BALCIN-CIN18",
+   "title": "Cincinnati wins by over 17.5 points?",
+   "subtitle": "Cincinnati wins by over 17.5 points",
+   "first": 0.155,
+   "latest": 0.205,
    "change": 0.05
   },
   {
-   "ticker": "KXNFLGAME-27JAN03DETCHI-CHI",
-   "title": "Chicago wins",
-   "subtitle": "Chicago",
-   "first": 0.635,
-   "latest": 0.6,
+   "ticker": "KXNFLSPREAD-26DEC31BALCIN-CIN2",
+   "title": "Cincinnati wins by over 1.5 points?",
+   "subtitle": "Cincinnati wins by over 1.5 points",
+   "first": 0.665,
+   "latest": 0.715,
+   "change": 0.05
+  },
+  {
+   "ticker": "KXNFLGAME-27JAN03LARTB-TB",
+   "title": "Tampa Bay wins",
+   "subtitle": "Tampa Bay",
+   "first": 0.34,
+   "latest": 0.385,
+   "change": 0.045
+  },
+  {
+   "ticker": "KXNFLSPREAD-26DEC31BALCIN-CIN10",
+   "title": "Cincinnati wins by over 9.5 points?",
+   "subtitle": "Cincinnati wins by over 9.5 points",
+   "first": 0.365,
+   "latest": 0.41,
+   "change": 0.045
+  },
+  {
+   "ticker": "KXNFLSPREAD-26DEC31BALCIN-CIN3",
+   "title": "Cincinnati wins by over 2.5 points?",
+   "subtitle": "Cincinnati wins by over 2.5 points",
+   "first": 0.64,
+   "latest": 0.685,
+   "change": 0.045
+  },
+  {
+   "ticker": "KXNFLSPREAD-26DEC31BALCIN-CIN8",
+   "title": "Cincinnati wins by over 7.5 points?",
+   "subtitle": "Cincinnati wins by over 7.5 points",
+   "first": 0.405,
+   "latest": 0.45,
+   "change": 0.045
+  },
+  {
+   "ticker": "KXNFL1HTEAMTOTAL-26DEC31BALCIN-CIN21",
+   "title": "Cincinnati over 20.5 1H points scored",
+   "subtitle": "Cincinnati over 20.5 points",
+   "first": 0.195,
+   "latest": 0.235,
+   "change": 0.04
+  },
+  {
+   "ticker": "KXNFLGAME-27JAN03LARTB-LAR",
+   "title": "Los Angeles R wins",
+   "subtitle": "Los Angeles R",
+   "first": 0.66,
+   "latest": 0.62,
+   "change": -0.04
+  },
+  {
+   "ticker": "KXNFLGAME-27JAN03SEACAR-CAR",
+   "title": "Carolina wins",
+   "subtitle": "Carolina",
+   "first": 0.38,
+   "latest": 0.34,
+   "change": -0.04
+  },
+  {
+   "ticker": "KXNFLSPREAD-26DEC31BALCIN-CIN21",
+   "title": "Cincinnati wins by over 20.5 points?",
+   "subtitle": "Cincinnati wins by over 20.5 points",
+   "first": 0.115,
+   "latest": 0.155,
+   "change": 0.04
+  },
+  {
+   "ticker": "KXNFLSPREAD-26DEC31BALCIN-BAL2",
+   "title": "Baltimore wins by over 1.5 points?",
+   "subtitle": "Baltimore wins by over 1.5 points",
+   "first": 0.27,
+   "latest": 0.235,
    "change": -0.035
   },
   {
-   "ticker": "KXNFLGAME-27JAN04HOUGB-HOU",
-   "title": "Houston wins",
-   "subtitle": "Houston",
-   "first": 0.32,
-   "latest": 0.355,
+   "ticker": "KXNFLSPREAD-26DEC31BALCIN-CIN11",
+   "title": "Cincinnati wins by over 10.5 points?",
+   "subtitle": "Cincinnati wins by over 10.5 points",
+   "first": 0.325,
+   "latest": 0.36,
    "change": 0.035
   },
   {
-   "ticker": "KXNFLGAME-27JAN02WASJAC-WAS",
-   "title": "Washington wins",
-   "subtitle": "Washington",
-   "first": 0.205,
-   "latest": 0.235,
+   "ticker": "KXNFLSPREAD-26DEC31BALCIN-CIN5",
+   "title": "Cincinnati wins by over 4.5 points?",
+   "subtitle": "Cincinnati wins by over 4.5 points",
+   "first": 0.53,
+   "latest": 0.565,
+   "change": 0.035
+  },
+  {
+   "ticker": "KXNFL1HTEAMTOTAL-26DEC31BALCIN-CIN10",
+   "title": "Cincinnati over 9.5 1H points scored",
+   "subtitle": "Cincinnati over 9.5 points",
+   "first": 0.765,
+   "latest": 0.795,
    "change": 0.03
   },
   {
-   "ticker": "KXNFLGAME-27JAN03NYGDAL-NYG",
-   "title": "New York G wins",
-   "subtitle": "New York G",
-   "first": 0.435,
-   "latest": 0.465,
+   "ticker": "KXNFLSPREAD-26DEC31BALCIN-CIN14",
+   "title": "Cincinnati wins by over 13.5 points?",
+   "subtitle": "Cincinnati wins by over 13.5 points",
+   "first": 0.275,
+   "latest": 0.305,
    "change": 0.03
   },
   {
-   "ticker": "KXNFLGAME-27JAN02WASJAC-JAC",
-   "title": "Jacksonville wins",
-   "subtitle": "Jacksonville",
-   "first": 0.795,
-   "latest": 0.77,
-   "change": -0.025
+   "ticker": "KXNFLSPREAD-26DEC31BALCIN-CIN15",
+   "title": "Cincinnati wins by over 14.5 points?",
+   "subtitle": "Cincinnati wins by over 14.5 points",
+   "first": 0.24,
+   "latest": 0.27,
+   "change": 0.03
+  },
+  {
+   "ticker": "KXNFLTOTAL-26DEC31BALCIN-39",
+   "title": "Full Game: over 38.5 points scored?",
+   "subtitle": "Over 38.5 points",
+   "first": 0.815,
+   "latest": 0.845,
+   "change": 0.03
+  },
+  {
+   "ticker": "KXNFLTOTAL-26DEC31BALCIN-72",
+   "title": "Full Game: over 71.5 points scored?",
+   "subtitle": "Over 71.5 points",
+   "first": 0.07,
+   "latest": 0.1,
+   "change": 0.03
+  },
+  {
+   "ticker": "KXNFL1HTEAMTOTAL-26DEC31BALCIN-CIN24",
+   "title": "Cincinnati over 23.5 1H points scored",
+   "subtitle": "Cincinnati over 23.5 points",
+   "first": 0.115,
+   "latest": 0.14,
+   "change": 0.025
   },
   {
    "ticker": "KXNFLGAME-27JAN03MINNYJ-MIN",
@@ -72,172 +217,196 @@
    "change": -0.025
   },
   {
-   "ticker": "KXNFLGAME-27JAN03MINNYJ-NYJ",
-   "title": "New York J wins",
-   "subtitle": "New York J",
-   "first": 0.335,
-   "latest": 0.36,
+   "ticker": "KXNFLSPREAD-26DEC31BALCIN-BAL4",
+   "title": "Baltimore wins by over 3.5 points?",
+   "subtitle": "Baltimore wins by over 3.5 points",
+   "first": 0.21,
+   "latest": 0.185,
+   "change": -0.025
+  },
+  {
+   "ticker": "KXNFLSPREAD-26DEC31BALCIN-CIN17",
+   "title": "Cincinnati wins by over 16.5 points?",
+   "subtitle": "Cincinnati wins by over 16.5 points",
+   "first": 0.215,
+   "latest": 0.24,
    "change": 0.025
   },
   {
-   "ticker": "KXNFLGAME-27JAN03BUFMIA-BUF",
-   "title": "Buffalo wins",
-   "subtitle": "Buffalo",
-   "first": 0.915,
+   "ticker": "KXNFLTOTAL-26DEC31BALCIN-48",
+   "title": "Full Game: over 47.5 points scored?",
+   "subtitle": "Over 47.5 points",
+   "first": 0.575,
+   "latest": 0.6,
+   "change": 0.025
+  },
+  {
+   "ticker": "KXNFLTOTAL-26DEC31BALCIN-49",
+   "title": "Full Game: over 48.5 points scored?",
+   "subtitle": "Over 48.5 points",
+   "first": 0.545,
+   "latest": 0.57,
+   "change": 0.025
+  },
+  {
+   "ticker": "KXNFLTOTAL-26DEC31BALCIN-63",
+   "title": "Full Game: over 62.5 points scored?",
+   "subtitle": "Over 62.5 points",
+   "first": 0.185,
+   "latest": 0.21,
+   "change": 0.025
+  },
+  {
+   "ticker": "KXNFLTOTAL-26DEC31BALCIN-69",
+   "title": "Full Game: over 68.5 points scored?",
+   "subtitle": "Over 68.5 points",
+   "first": 0.095,
+   "latest": 0.12,
+   "change": 0.025
+  },
+  {
+   "ticker": "KXNFL1HTEAMTOTAL-26DEC31BALCIN-CIN7",
+   "title": "Cincinnati over 6.5 1H points scored",
+   "subtitle": "Cincinnati over 6.5 points",
+   "first": 0.875,
    "latest": 0.895,
-   "change": -0.02
-  },
-  {
-   "ticker": "KXNFLGAME-27JAN03BUFMIA-MIA",
-   "title": "Miami wins",
-   "subtitle": "Miami",
-   "first": 0.085,
-   "latest": 0.105,
    "change": 0.02
-  },
-  {
-   "ticker": "KXNFLGAME-27JAN03DETCHI-DET",
-   "title": "Detroit wins",
-   "subtitle": "Detroit",
-   "first": 0.365,
-   "latest": 0.385,
-   "change": 0.02
-  },
-  {
-   "ticker": "KXNFLGAME-27JAN03PHISF-SF",
-   "title": "San Francisco wins",
-   "subtitle": "San Francisco",
-   "first": 0.895,
-   "latest": 0.915,
-   "change": 0.02
-  },
-  {
-   "ticker": "KXNFLGAME-27JAN04HOUGB-GB",
-   "title": "Green Bay wins",
-   "subtitle": "Green Bay",
-   "first": 0.67,
-   "latest": 0.65,
-   "change": -0.02
-  },
-  {
-   "ticker": "KXNFLGAME-27JAN03INDCLE-CLE",
-   "title": "Cleveland wins",
-   "subtitle": "Cleveland",
-   "first": 0.695,
-   "latest": 0.71,
-   "change": 0.015
-  },
-  {
-   "ticker": "KXNFLGAME-27JAN03NYGDAL-DAL",
-   "title": "Dallas wins",
-   "subtitle": "Dallas",
-   "first": 0.56,
-   "latest": 0.545,
-   "change": -0.015
-  },
-  {
-   "ticker": "KXNFLGAME-27JAN03PHISF-PHI",
-   "title": "Philadelphia wins",
-   "subtitle": "Philadelphia",
-   "first": 0.1,
-   "latest": 0.085,
-   "change": -0.015
-  },
-  {
-   "ticker": "KXNFLGAME-27JAN03PITTEN-PIT",
-   "title": "Pittsburgh wins",
-   "subtitle": "Pittsburgh",
-   "first": 0.55,
-   "latest": 0.535,
-   "change": -0.015
-  },
-  {
-   "ticker": "KXNFLGAME-27JAN03SEACAR-CAR",
-   "title": "Carolina wins",
-   "subtitle": "Carolina",
-   "first": 0.38,
-   "latest": 0.365,
-   "change": -0.015
-  },
-  {
-   "ticker": "KXNFLGAME-27JAN03DENNE-DEN",
-   "title": "Denver wins",
-   "subtitle": "Denver",
-   "first": 0.615,
-   "latest": 0.605,
-   "change": -0.01
-  },
-  {
-   "ticker": "KXNFLGAME-27JAN03INDCLE-IND",
-   "title": "Indianapolis wins",
-   "subtitle": "Indianapolis",
-   "first": 0.305,
-   "latest": 0.295,
-   "change": -0.01
-  },
-  {
-   "ticker": "KXNFLGAME-27JAN03LVARI-LV",
-   "title": "Las Vegas wins",
-   "subtitle": "Las Vegas",
-   "first": 0.605,
-   "latest": 0.615,
-   "change": 0.01
-  },
-  {
-   "ticker": "KXNFLGAME-27JAN03NOATL-NO",
-   "title": "New Orleans wins",
-   "subtitle": "New Orleans",
-   "first": 0.47,
-   "latest": 0.46,
-   "change": -0.01
   },
   {
    "ticker": "KXNFLDELAY-27JAN03DETCHI-Y",
    "title": "Detroit vs Chicago game to be delayed due to weather",
    "subtitle": "Game to be delayed due to weather",
    "first": 0.03,
-   "latest": 0.035,
-   "change": 0.005
+   "latest": 0.01,
+   "change": -0.02
   },
   {
-   "ticker": "KXNFLGAME-26DEC31BALCIN-BAL",
-   "title": "Baltimore wins",
-   "subtitle": "Baltimore",
-   "first": 0.26,
-   "latest": 0.265,
-   "change": 0.005
+   "ticker": "KXNFLGAME-27JAN02WASJAC-JAC",
+   "title": "Jacksonville wins",
+   "subtitle": "Jacksonville",
+   "first": 0.795,
+   "latest": 0.775,
+   "change": -0.02
   },
   {
-   "ticker": "KXNFLGAME-26DEC31BALCIN-CIN",
-   "title": "Cincinnati wins",
-   "subtitle": "Cincinnati",
-   "first": 0.735,
-   "latest": 0.73,
-   "change": -0.005
+   "ticker": "KXNFLGAME-27JAN03LVARI-LV",
+   "title": "Las Vegas wins",
+   "subtitle": "Las Vegas",
+   "first": 0.605,
+   "latest": 0.625,
+   "change": 0.02
   },
   {
-   "ticker": "KXNFLGAME-27JAN03DENNE-NE",
-   "title": "New England wins",
-   "subtitle": "New England",
-   "first": 0.385,
-   "latest": 0.39,
-   "change": 0.005
-  },
-  {
-   "ticker": "KXNFLGAME-27JAN03NOATL-ATL",
-   "title": "Atlanta wins",
-   "subtitle": "Atlanta",
-   "first": 0.52,
-   "latest": 0.525,
-   "change": 0.005
+   "ticker": "KXNFLGAME-27JAN03MINNYJ-NYJ",
+   "title": "New York J wins",
+   "subtitle": "New York J",
+   "first": 0.335,
+   "latest": 0.355,
+   "change": 0.02
   },
   {
    "ticker": "KXNFLGAME-27JAN03SEACAR-SEA",
    "title": "Seattle wins",
    "subtitle": "Seattle",
    "first": 0.645,
-   "latest": 0.64,
-   "change": -0.005
+   "latest": 0.665,
+   "change": 0.02
+  },
+  {
+   "ticker": "KXNFLGAME-27JAN04HOUGB-HOU",
+   "title": "Houston wins",
+   "subtitle": "Houston",
+   "first": 0.32,
+   "latest": 0.34,
+   "change": 0.02
+  },
+  {
+   "ticker": "KXNFLSPREAD-26DEC31BALCIN-BAL10",
+   "title": "Baltimore wins by over 9.5 points?",
+   "subtitle": "Baltimore wins by over 9.5 points",
+   "first": 0.105,
+   "latest": 0.085,
+   "change": -0.02
+  },
+  {
+   "ticker": "KXNFLSPREAD-26DEC31BALCIN-BAL3",
+   "title": "Baltimore wins by over 2.5 points?",
+   "subtitle": "Baltimore wins by over 2.5 points",
+   "first": 0.245,
+   "latest": 0.225,
+   "change": -0.02
+  },
+  {
+   "ticker": "KXNFLSPREAD-26DEC31BALCIN-BAL6",
+   "title": "Baltimore wins by over 5.5 points?",
+   "subtitle": "Baltimore wins by over 5.5 points",
+   "first": 0.17,
+   "latest": 0.15,
+   "change": -0.02
+  },
+  {
+   "ticker": "KXNFLSPREAD-26DEC31BALCIN-BAL7",
+   "title": "Baltimore wins by over 6.5 points?",
+   "subtitle": "Baltimore wins by over 6.5 points",
+   "first": 0.155,
+   "latest": 0.135,
+   "change": -0.02
+  },
+  {
+   "ticker": "KXNFLSPREAD-26DEC31BALCIN-CIN7",
+   "title": "Cincinnati wins by over 6.5 points?",
+   "subtitle": "Cincinnati wins by over 6.5 points",
+   "first": 0.49,
+   "latest": 0.51,
+   "change": 0.02
+  },
+  {
+   "ticker": "KXNFLTOTAL-26DEC31BALCIN-66",
+   "title": "Full Game: over 65.5 points scored?",
+   "subtitle": "Over 65.5 points",
+   "first": 0.135,
+   "latest": 0.155,
+   "change": 0.02
+  },
+  {
+   "ticker": "KXNFL1HTEAMTOTAL-26DEC31BALCIN-BAL10",
+   "title": "Baltimore over 9.5 1H points scored",
+   "subtitle": "Baltimore over 9.5 points",
+   "first": 0.595,
+   "latest": 0.58,
+   "change": -0.015
+  },
+  {
+   "ticker": "KXNFLGAME-27JAN02WASJAC-WAS",
+   "title": "Washington wins",
+   "subtitle": "Washington",
+   "first": 0.205,
+   "latest": 0.22,
+   "change": 0.015
+  },
+  {
+   "ticker": "KXNFLGAME-27JAN03DETCHI-DET",
+   "title": "Detroit wins",
+   "subtitle": "Detroit",
+   "first": 0.365,
+   "latest": 0.38,
+   "change": 0.015
+  },
+  {
+   "ticker": "KXNFLGAME-27JAN03NYGDAL-NYG",
+   "title": "New York G wins",
+   "subtitle": "New York G",
+   "first": 0.435,
+   "latest": 0.45,
+   "change": 0.015
+  },
+  {
+   "ticker": "KXNFLSPREAD-26DEC31BALCIN-BAL11",
+   "title": "Baltimore wins by over 10.5 points?",
+   "subtitle": "Baltimore wins by over 10.5 points",
+   "first": 0.085,
+   "latest": 0.07,
+   "change": -0.015
   }
  ],
  "markets": {
@@ -254,13 +423,20 @@
      "bid": 0.54,
      "ask": 0.65,
      "volume": 0.0
+    },
+    {
+     "date": "2026-12-26",
+     "mid": 0.58,
+     "bid": 0.53,
+     "ask": 0.63,
+     "volume": 0.0
     }
    ],
    "first": 0.595,
-   "latest": 0.595,
+   "latest": 0.58,
    "high": 0.595,
-   "low": 0.595,
-   "change": 0.0
+   "low": 0.58,
+   "change": -0.015
   },
   "KXNFL1HTEAMTOTAL-26DEC31BALCIN-BAL14": {
    "series": "KXNFL1HTEAMTOTAL",
@@ -271,6 +447,13 @@
    "path": [
     {
      "date": "2026-12-25",
+     "mid": 0.345,
+     "bid": 0.29,
+     "ask": 0.4,
+     "volume": 0.0
+    },
+    {
+     "date": "2026-12-26",
      "mid": 0.345,
      "bid": 0.29,
      "ask": 0.4,
@@ -296,6 +479,13 @@
      "bid": 0.16,
      "ask": 0.27,
      "volume": 0.0
+    },
+    {
+     "date": "2026-12-26",
+     "mid": 0.215,
+     "bid": 0.16,
+     "ask": 0.27,
+     "volume": 0.0
     }
    ],
    "first": 0.215,
@@ -317,13 +507,20 @@
      "bid": 0.06,
      "ask": 0.17,
      "volume": 0.0
+    },
+    {
+     "date": "2026-12-26",
+     "mid": 0.125,
+     "bid": 0.07,
+     "ask": 0.18,
+     "volume": 0.0
     }
    ],
    "first": 0.115,
-   "latest": 0.115,
-   "high": 0.115,
+   "latest": 0.125,
+   "high": 0.125,
    "low": 0.115,
-   "change": 0.0
+   "change": 0.01
   },
   "KXNFL1HTEAMTOTAL-26DEC31BALCIN-BAL21": {
    "series": "KXNFL1HTEAMTOTAL",
@@ -338,13 +535,20 @@
      "bid": 0.05,
      "ask": 0.14,
      "volume": 0.0
+    },
+    {
+     "date": "2026-12-26",
+     "mid": 0.1,
+     "bid": 0.05,
+     "ask": 0.15,
+     "volume": 0.0
     }
    ],
    "first": 0.095,
-   "latest": 0.095,
-   "high": 0.095,
+   "latest": 0.1,
+   "high": 0.1,
    "low": 0.095,
-   "change": 0.0
+   "change": 0.005
   },
   "KXNFL1HTEAMTOTAL-26DEC31BALCIN-BAL24": {
    "series": "KXNFL1HTEAMTOTAL",
@@ -355,6 +559,13 @@
    "path": [
     {
      "date": "2026-12-25",
+     "mid": 0.055,
+     "bid": 0.01,
+     "ask": 0.1,
+     "volume": 0.0
+    },
+    {
+     "date": "2026-12-26",
      "mid": 0.055,
      "bid": 0.01,
      "ask": 0.1,
@@ -380,6 +591,13 @@
      "bid": 0.01,
      "ask": 0.07,
      "volume": 0.0
+    },
+    {
+     "date": "2026-12-26",
+     "mid": 0.04,
+     "bid": 0.01,
+     "ask": 0.07,
+     "volume": 0.0
     }
    ],
    "first": 0.04,
@@ -401,13 +619,20 @@
      "bid": 0.88,
      "ask": 0.98,
      "volume": 0.0
+    },
+    {
+     "date": "2026-12-26",
+     "mid": 0.925,
+     "bid": 0.87,
+     "ask": 0.98,
+     "volume": 0.0
     }
    ],
    "first": 0.93,
-   "latest": 0.93,
+   "latest": 0.925,
    "high": 0.93,
-   "low": 0.93,
-   "change": 0.0
+   "low": 0.925,
+   "change": -0.005
   },
   "KXNFL1HTEAMTOTAL-26DEC31BALCIN-BAL31": {
    "series": "KXNFL1HTEAMTOTAL",
@@ -418,6 +643,13 @@
    "path": [
     {
      "date": "2026-12-25",
+     "mid": 0.035,
+     "bid": 0.01,
+     "ask": 0.06,
+     "volume": 0.0
+    },
+    {
+     "date": "2026-12-26",
      "mid": 0.035,
      "bid": 0.01,
      "ask": 0.06,
@@ -443,13 +675,20 @@
      "bid": 0.7,
      "ask": 0.81,
      "volume": 0.0
+    },
+    {
+     "date": "2026-12-26",
+     "mid": 0.745,
+     "bid": 0.69,
+     "ask": 0.8,
+     "volume": 0.0
     }
    ],
    "first": 0.755,
-   "latest": 0.755,
+   "latest": 0.745,
    "high": 0.755,
-   "low": 0.755,
-   "change": 0.0
+   "low": 0.745,
+   "change": -0.01
   },
   "KXNFL1HTEAMTOTAL-26DEC31BALCIN-CIN10": {
    "series": "KXNFL1HTEAMTOTAL",
@@ -464,13 +703,20 @@
      "bid": 0.71,
      "ask": 0.82,
      "volume": 0.0
+    },
+    {
+     "date": "2026-12-26",
+     "mid": 0.795,
+     "bid": 0.74,
+     "ask": 0.85,
+     "volume": 0.0
     }
    ],
    "first": 0.765,
-   "latest": 0.765,
-   "high": 0.765,
+   "latest": 0.795,
+   "high": 0.795,
    "low": 0.765,
-   "change": 0.0
+   "change": 0.03
   },
   "KXNFL1HTEAMTOTAL-26DEC31BALCIN-CIN14": {
    "series": "KXNFL1HTEAMTOTAL",
@@ -485,13 +731,20 @@
      "bid": 0.47,
      "ask": 0.58,
      "volume": 0.0
+    },
+    {
+     "date": "2026-12-26",
+     "mid": 0.585,
+     "bid": 0.53,
+     "ask": 0.64,
+     "volume": 0.0
     }
    ],
    "first": 0.525,
-   "latest": 0.525,
-   "high": 0.525,
+   "latest": 0.585,
+   "high": 0.585,
    "low": 0.525,
-   "change": 0.0
+   "change": 0.06
   },
   "KXNFL1HTEAMTOTAL-26DEC31BALCIN-CIN17": {
    "series": "KXNFL1HTEAMTOTAL",
@@ -506,13 +759,20 @@
      "bid": 0.33,
      "ask": 0.44,
      "volume": 0.0
+    },
+    {
+     "date": "2026-12-26",
+     "mid": 0.435,
+     "bid": 0.38,
+     "ask": 0.49,
+     "volume": 0.0
     }
    ],
    "first": 0.385,
-   "latest": 0.385,
-   "high": 0.385,
+   "latest": 0.435,
+   "high": 0.435,
    "low": 0.385,
-   "change": 0.0
+   "change": 0.05
   },
   "KXNFL1HTEAMTOTAL-26DEC31BALCIN-CIN20": {
    "series": "KXNFL1HTEAMTOTAL",
@@ -527,13 +787,20 @@
      "bid": 0.19,
      "ask": 0.3,
      "volume": 0.0
+    },
+    {
+     "date": "2026-12-26",
+     "mid": 0.295,
+     "bid": 0.24,
+     "ask": 0.35,
+     "volume": 0.0
     }
    ],
    "first": 0.245,
-   "latest": 0.245,
-   "high": 0.245,
+   "latest": 0.295,
+   "high": 0.295,
    "low": 0.245,
-   "change": 0.0
+   "change": 0.05
   },
   "KXNFL1HTEAMTOTAL-26DEC31BALCIN-CIN21": {
    "series": "KXNFL1HTEAMTOTAL",
@@ -548,13 +815,20 @@
      "bid": 0.14,
      "ask": 0.25,
      "volume": 0.0
+    },
+    {
+     "date": "2026-12-26",
+     "mid": 0.235,
+     "bid": 0.18,
+     "ask": 0.29,
+     "volume": 0.0
     }
    ],
    "first": 0.195,
-   "latest": 0.195,
-   "high": 0.195,
+   "latest": 0.235,
+   "high": 0.235,
    "low": 0.195,
-   "change": 0.0
+   "change": 0.04
   },
   "KXNFL1HTEAMTOTAL-26DEC31BALCIN-CIN24": {
    "series": "KXNFL1HTEAMTOTAL",
@@ -569,13 +843,20 @@
      "bid": 0.07,
      "ask": 0.16,
      "volume": 0.0
+    },
+    {
+     "date": "2026-12-26",
+     "mid": 0.14,
+     "bid": 0.09,
+     "ask": 0.19,
+     "volume": 0.0
     }
    ],
    "first": 0.115,
-   "latest": 0.115,
-   "high": 0.115,
+   "latest": 0.14,
+   "high": 0.14,
    "low": 0.115,
-   "change": 0.0
+   "change": 0.025
   },
   "KXNFL1HTEAMTOTAL-26DEC31BALCIN-CIN28": {
    "series": "KXNFL1HTEAMTOTAL",
@@ -590,13 +871,20 @@
      "bid": 0.01,
      "ask": 0.1,
      "volume": 0.0
+    },
+    {
+     "date": "2026-12-26",
+     "mid": 0.06,
+     "bid": 0.01,
+     "ask": 0.11,
+     "volume": 0.0
     }
    ],
    "first": 0.055,
-   "latest": 0.055,
-   "high": 0.055,
+   "latest": 0.06,
+   "high": 0.06,
    "low": 0.055,
-   "change": 0.0
+   "change": 0.005
   },
   "KXNFL1HTEAMTOTAL-26DEC31BALCIN-CIN3": {
    "series": "KXNFL1HTEAMTOTAL",
@@ -611,13 +899,20 @@
      "bid": 0.92,
      "ask": 0.99,
      "volume": 0.0
+    },
+    {
+     "date": "2026-12-26",
+     "mid": 0.96,
+     "bid": 0.93,
+     "ask": 0.99,
+     "volume": 0.0
     }
    ],
    "first": 0.955,
-   "latest": 0.955,
-   "high": 0.955,
+   "latest": 0.96,
+   "high": 0.96,
    "low": 0.955,
-   "change": 0.0
+   "change": 0.005
   },
   "KXNFL1HTEAMTOTAL-26DEC31BALCIN-CIN31": {
    "series": "KXNFL1HTEAMTOTAL",
@@ -628,6 +923,13 @@
    "path": [
     {
      "date": "2026-12-25",
+     "mid": 0.04,
+     "bid": 0.01,
+     "ask": 0.07,
+     "volume": 0.0
+    },
+    {
+     "date": "2026-12-26",
      "mid": 0.04,
      "bid": 0.01,
      "ask": 0.07,
@@ -653,13 +955,20 @@
      "bid": 0.82,
      "ask": 0.93,
      "volume": 0.0
+    },
+    {
+     "date": "2026-12-26",
+     "mid": 0.895,
+     "bid": 0.84,
+     "ask": 0.95,
+     "volume": 0.0
     }
    ],
    "first": 0.875,
-   "latest": 0.875,
-   "high": 0.875,
+   "latest": 0.895,
+   "high": 0.895,
    "low": 0.875,
-   "change": 0.0
+   "change": 0.02
   },
   "KXNFLDELAY-26DEC31BALCIN-Y": {
    "series": "KXNFLDELAY",
@@ -695,13 +1004,20 @@
      "bid": 0.01,
      "ask": 0.05,
      "volume": 0.0
+    },
+    {
+     "date": "2026-12-26",
+     "mid": 0.02,
+     "bid": 0.01,
+     "ask": 0.03,
+     "volume": 0.0
     }
    ],
    "first": 0.03,
-   "latest": 0.03,
+   "latest": 0.02,
    "high": 0.03,
    "low": 0.02,
-   "change": 0.0
+   "change": -0.01
   },
   "KXNFLDELAY-27JAN02WASJAC-Y": {
    "series": "KXNFLDELAY",
@@ -730,13 +1046,20 @@
      "bid": 0.01,
      "ask": 0.05,
      "volume": 0.0
+    },
+    {
+     "date": "2026-12-26",
+     "mid": 0.02,
+     "bid": 0.01,
+     "ask": 0.03,
+     "volume": 0.0
     }
    ],
    "first": 0.03,
-   "latest": 0.03,
+   "latest": 0.02,
    "high": 0.03,
-   "low": 0.03,
-   "change": 0.0
+   "low": 0.02,
+   "change": -0.01
   },
   "KXNFLDELAY-27JAN03BUFMIA-Y": {
    "series": "KXNFLDELAY",
@@ -772,6 +1095,13 @@
      "bid": 0.03,
      "ask": 0.13,
      "volume": 86.68
+    },
+    {
+     "date": "2026-12-26",
+     "mid": 0.08,
+     "bid": 0.03,
+     "ask": 0.13,
+     "volume": 94.95
     }
    ],
    "first": 0.03,
@@ -803,6 +1133,13 @@
     },
     {
      "date": "2026-12-25",
+     "mid": 0.03,
+     "bid": 0.01,
+     "ask": 0.05,
+     "volume": 0.0
+    },
+    {
+     "date": "2026-12-26",
      "mid": 0.03,
      "bid": 0.01,
      "ask": 0.05,
@@ -849,13 +1186,20 @@
      "bid": 0.01,
      "ask": 0.06,
      "volume": 18.75
+    },
+    {
+     "date": "2026-12-26",
+     "mid": 0.01,
+     "bid": 0.0,
+     "ask": 0.09,
+     "volume": 50.47
     }
    ],
    "first": 0.03,
-   "latest": 0.035,
+   "latest": 0.01,
    "high": 0.035,
-   "low": 0.03,
-   "change": 0.005
+   "low": 0.01,
+   "change": -0.02
   },
   "KXNFLDELAY-27JAN03INDCLE-Y": {
    "series": "KXNFLDELAY",
@@ -891,6 +1235,13 @@
      "bid": 0.01,
      "ask": 0.05,
      "volume": 0.0
+    },
+    {
+     "date": "2026-12-26",
+     "mid": 0.03,
+     "bid": 0.01,
+     "ask": 0.05,
+     "volume": 0.0
     }
    ],
    "first": 0.03,
@@ -922,6 +1273,13 @@
     },
     {
      "date": "2026-12-25",
+     "mid": 0.03,
+     "bid": 0.01,
+     "ask": 0.05,
+     "volume": 0.0
+    },
+    {
+     "date": "2026-12-26",
      "mid": 0.03,
      "bid": 0.01,
      "ask": 0.05,
@@ -968,6 +1326,13 @@
      "bid": 0.01,
      "ask": 0.05,
      "volume": 0.0
+    },
+    {
+     "date": "2026-12-26",
+     "mid": 0.03,
+     "bid": 0.01,
+     "ask": 0.05,
+     "volume": 0.0
     }
    ],
    "first": 0.03,
@@ -1010,13 +1375,20 @@
      "bid": 0.03,
      "ask": 0.13,
      "volume": 97.12
+    },
+    {
+     "date": "2026-12-26",
+     "mid": 0.1,
+     "bid": 0.08,
+     "ask": 0.12,
+     "volume": 97.12
     }
    ],
    "first": 0.03,
-   "latest": 0.08,
-   "high": 0.08,
+   "latest": 0.1,
+   "high": 0.1,
    "low": 0.03,
-   "change": 0.05
+   "change": 0.07
   },
   "KXNFLDELAY-27JAN03PITTEN-Y": {
    "series": "KXNFLDELAY",
@@ -1048,6 +1420,13 @@
     },
     {
      "date": "2026-12-25",
+     "mid": 0.035,
+     "bid": 0.01,
+     "ask": 0.06,
+     "volume": 0.0
+    },
+    {
+     "date": "2026-12-26",
      "mid": 0.035,
      "bid": 0.01,
      "ask": 0.06,
@@ -1094,13 +1473,20 @@
      "bid": 0.01,
      "ask": 0.05,
      "volume": 0.0
+    },
+    {
+     "date": "2026-12-26",
+     "mid": 0.035,
+     "bid": 0.01,
+     "ask": 0.06,
+     "volume": 18.75
     }
    ],
    "first": 0.03,
-   "latest": 0.03,
-   "high": 0.03,
+   "latest": 0.035,
+   "high": 0.035,
    "low": 0.03,
-   "change": 0.0
+   "change": 0.005
   },
   "KXNFLDELAY-27JAN04HOUGB-Y": {
    "series": "KXNFLDELAY",
@@ -1132,6 +1518,13 @@
     },
     {
      "date": "2026-12-25",
+     "mid": 0.03,
+     "bid": 0.01,
+     "ask": 0.05,
+     "volume": 2.0
+    },
+    {
+     "date": "2026-12-26",
      "mid": 0.03,
      "bid": 0.01,
      "ask": 0.05,
@@ -1178,13 +1571,20 @@
      "bid": 0.26,
      "ask": 0.27,
      "volume": 2697.45
+    },
+    {
+     "date": "2026-12-26",
+     "mid": 0.27,
+     "bid": 0.26,
+     "ask": 0.28,
+     "volume": 3887.37
     }
    ],
    "first": 0.26,
-   "latest": 0.265,
+   "latest": 0.27,
    "high": 0.27,
    "low": 0.26,
-   "change": 0.005
+   "change": 0.01
   },
   "KXNFLGAME-26DEC31BALCIN-CIN": {
    "series": "KXNFLGAME",
@@ -1220,13 +1620,20 @@
      "bid": 0.72,
      "ask": 0.74,
      "volume": 2200.53
+    },
+    {
+     "date": "2026-12-26",
+     "mid": 0.74,
+     "bid": 0.73,
+     "ask": 0.75,
+     "volume": 3340.99
     }
    ],
    "first": 0.735,
-   "latest": 0.73,
-   "high": 0.735,
+   "latest": 0.74,
+   "high": 0.74,
    "low": 0.73,
-   "change": -0.005
+   "change": 0.005
   },
   "KXNFLGAME-27JAN02KCLAC-KC": {
    "series": "KXNFLGAME",
@@ -1255,6 +1662,13 @@
      "bid": 0.79,
      "ask": 0.8,
      "volume": 1719.46
+    },
+    {
+     "date": "2026-12-26",
+     "mid": 0.795,
+     "bid": 0.79,
+     "ask": 0.8,
+     "volume": 2421.19
     }
    ],
    "first": 0.795,
@@ -1290,6 +1704,13 @@
      "bid": 0.2,
      "ask": 0.21,
      "volume": 2406.7
+    },
+    {
+     "date": "2026-12-26",
+     "mid": 0.205,
+     "bid": 0.2,
+     "ask": 0.21,
+     "volume": 3049.43
     }
    ],
    "first": 0.205,
@@ -1325,13 +1746,20 @@
      "bid": 0.76,
      "ask": 0.78,
      "volume": 638.06
+    },
+    {
+     "date": "2026-12-26",
+     "mid": 0.775,
+     "bid": 0.76,
+     "ask": 0.79,
+     "volume": 923.87
     }
    ],
    "first": 0.795,
-   "latest": 0.77,
+   "latest": 0.775,
    "high": 0.795,
    "low": 0.77,
-   "change": -0.025
+   "change": -0.02
   },
   "KXNFLGAME-27JAN02WASJAC-WAS": {
    "series": "KXNFLGAME",
@@ -1360,13 +1788,20 @@
      "bid": 0.23,
      "ask": 0.24,
      "volume": 5631.14
+    },
+    {
+     "date": "2026-12-26",
+     "mid": 0.22,
+     "bid": 0.21,
+     "ask": 0.23,
+     "volume": 7099.4
     }
    ],
    "first": 0.205,
-   "latest": 0.235,
+   "latest": 0.22,
    "high": 0.235,
    "low": 0.205,
-   "change": 0.03
+   "change": 0.015
   },
   "KXNFLGAME-27JAN03BUFMIA-BUF": {
    "series": "KXNFLGAME",
@@ -1402,13 +1837,20 @@
      "bid": 0.89,
      "ask": 0.9,
      "volume": 23880.86
+    },
+    {
+     "date": "2026-12-26",
+     "mid": 0.915,
+     "bid": 0.91,
+     "ask": 0.92,
+     "volume": 32807.55
     }
    ],
    "first": 0.915,
-   "latest": 0.895,
+   "latest": 0.915,
    "high": 0.915,
    "low": 0.895,
-   "change": -0.02
+   "change": 0.0
   },
   "KXNFLGAME-27JAN03BUFMIA-MIA": {
    "series": "KXNFLGAME",
@@ -1444,13 +1886,20 @@
      "bid": 0.1,
      "ask": 0.11,
      "volume": 45178.51
+    },
+    {
+     "date": "2026-12-26",
+     "mid": 0.095,
+     "bid": 0.09,
+     "ask": 0.1,
+     "volume": 57893.31
     }
    ],
    "first": 0.085,
-   "latest": 0.105,
+   "latest": 0.095,
    "high": 0.105,
    "low": 0.085,
-   "change": 0.02
+   "change": 0.01
   },
   "KXNFLGAME-27JAN03DENNE-DEN": {
    "series": "KXNFLGAME",
@@ -1479,13 +1928,20 @@
      "bid": 0.59,
      "ask": 0.62,
      "volume": 1245.89
+    },
+    {
+     "date": "2026-12-26",
+     "mid": 0.615,
+     "bid": 0.61,
+     "ask": 0.62,
+     "volume": 5664.0
     }
    ],
    "first": 0.615,
-   "latest": 0.605,
+   "latest": 0.615,
    "high": 0.615,
    "low": 0.605,
-   "change": -0.01
+   "change": 0.0
   },
   "KXNFLGAME-27JAN03DENNE-NE": {
    "series": "KXNFLGAME",
@@ -1514,13 +1970,20 @@
      "bid": 0.38,
      "ask": 0.4,
      "volume": 2624.41
+    },
+    {
+     "date": "2026-12-26",
+     "mid": 0.395,
+     "bid": 0.39,
+     "ask": 0.4,
+     "volume": 4491.28
     }
    ],
    "first": 0.385,
-   "latest": 0.39,
-   "high": 0.39,
+   "latest": 0.395,
+   "high": 0.395,
    "low": 0.385,
-   "change": 0.005
+   "change": 0.01
   },
   "KXNFLGAME-27JAN03DETCHI-CHI": {
    "series": "KXNFLGAME",
@@ -1556,13 +2019,20 @@
      "bid": 0.57,
      "ask": 0.63,
      "volume": 1032.0
+    },
+    {
+     "date": "2026-12-26",
+     "mid": 0.625,
+     "bid": 0.61,
+     "ask": 0.64,
+     "volume": 8593.23
     }
    ],
    "first": 0.635,
-   "latest": 0.6,
+   "latest": 0.625,
    "high": 0.635,
    "low": 0.6,
-   "change": -0.035
+   "change": -0.01
   },
   "KXNFLGAME-27JAN03DETCHI-DET": {
    "series": "KXNFLGAME",
@@ -1598,13 +2068,20 @@
      "bid": 0.36,
      "ask": 0.41,
      "volume": 3956.76
+    },
+    {
+     "date": "2026-12-26",
+     "mid": 0.38,
+     "bid": 0.37,
+     "ask": 0.39,
+     "volume": 7129.56
     }
    ],
    "first": 0.365,
-   "latest": 0.385,
+   "latest": 0.38,
    "high": 0.385,
    "low": 0.365,
-   "change": 0.02
+   "change": 0.015
   },
   "KXNFLGAME-27JAN03INDCLE-CLE": {
    "series": "KXNFLGAME",
@@ -1640,13 +2117,20 @@
      "bid": 0.69,
      "ask": 0.73,
      "volume": 439.64
+    },
+    {
+     "date": "2026-12-26",
+     "mid": 0.695,
+     "bid": 0.68,
+     "ask": 0.71,
+     "volume": 522.24
     }
    ],
    "first": 0.695,
-   "latest": 0.71,
+   "latest": 0.695,
    "high": 0.71,
    "low": 0.695,
-   "change": 0.015
+   "change": 0.0
   },
   "KXNFLGAME-27JAN03INDCLE-IND": {
    "series": "KXNFLGAME",
@@ -1682,6 +2166,13 @@
      "bid": 0.28,
      "ask": 0.31,
      "volume": 603.79
+    },
+    {
+     "date": "2026-12-26",
+     "mid": 0.295,
+     "bid": 0.28,
+     "ask": 0.31,
+     "volume": 615.01
     }
    ],
    "first": 0.305,
@@ -1717,13 +2208,20 @@
      "bid": 0.64,
      "ask": 0.68,
      "volume": 401.38
+    },
+    {
+     "date": "2026-12-26",
+     "mid": 0.62,
+     "bid": 0.61,
+     "ask": 0.63,
+     "volume": 1170.65
     }
    ],
    "first": 0.66,
-   "latest": 0.66,
+   "latest": 0.62,
    "high": 0.66,
-   "low": 0.655,
-   "change": 0.0
+   "low": 0.62,
+   "change": -0.04
   },
   "KXNFLGAME-27JAN03LARTB-TB": {
    "series": "KXNFLGAME",
@@ -1752,13 +2250,20 @@
      "bid": 0.32,
      "ask": 0.36,
      "volume": 25.69
+    },
+    {
+     "date": "2026-12-26",
+     "mid": 0.385,
+     "bid": 0.38,
+     "ask": 0.39,
+     "volume": 1118.42
     }
    ],
    "first": 0.34,
-   "latest": 0.34,
-   "high": 0.34,
+   "latest": 0.385,
+   "high": 0.385,
    "low": 0.335,
-   "change": 0.0
+   "change": 0.045
   },
   "KXNFLGAME-27JAN03LVARI-ARI": {
    "series": "KXNFLGAME",
@@ -1794,13 +2299,20 @@
      "bid": 0.36,
      "ask": 0.39,
      "volume": 129.92
+    },
+    {
+     "date": "2026-12-26",
+     "mid": 0.38,
+     "bid": 0.37,
+     "ask": 0.39,
+     "volume": 152.59
     }
    ],
    "first": 0.375,
-   "latest": 0.375,
+   "latest": 0.38,
    "high": 0.39,
    "low": 0.375,
-   "change": 0.0
+   "change": 0.005
   },
   "KXNFLGAME-27JAN03LVARI-LV": {
    "series": "KXNFLGAME",
@@ -1836,13 +2348,20 @@
      "bid": 0.6,
      "ask": 0.63,
      "volume": 417.88
+    },
+    {
+     "date": "2026-12-26",
+     "mid": 0.625,
+     "bid": 0.61,
+     "ask": 0.64,
+     "volume": 466.64
     }
    ],
    "first": 0.605,
-   "latest": 0.615,
-   "high": 0.62,
+   "latest": 0.625,
+   "high": 0.625,
    "low": 0.605,
-   "change": 0.01
+   "change": 0.02
   },
   "KXNFLGAME-27JAN03MINNYJ-MIN": {
    "series": "KXNFLGAME",
@@ -1878,6 +2397,13 @@
      "bid": 0.62,
      "ask": 0.66,
      "volume": 1207.65
+    },
+    {
+     "date": "2026-12-26",
+     "mid": 0.64,
+     "bid": 0.62,
+     "ask": 0.66,
+     "volume": 1803.53
     }
    ],
    "first": 0.665,
@@ -1920,13 +2446,20 @@
      "bid": 0.34,
      "ask": 0.38,
      "volume": 267.85
+    },
+    {
+     "date": "2026-12-26",
+     "mid": 0.355,
+     "bid": 0.34,
+     "ask": 0.37,
+     "volume": 348.27
     }
    ],
    "first": 0.335,
-   "latest": 0.36,
+   "latest": 0.355,
    "high": 0.36,
    "low": 0.335,
-   "change": 0.025
+   "change": 0.02
   },
   "KXNFLGAME-27JAN03NOATL-ATL": {
    "series": "KXNFLGAME",
@@ -1962,6 +2495,13 @@
      "bid": 0.51,
      "ask": 0.54,
      "volume": 360.9
+    },
+    {
+     "date": "2026-12-26",
+     "mid": 0.525,
+     "bid": 0.51,
+     "ask": 0.54,
+     "volume": 420.15
     }
    ],
    "first": 0.52,
@@ -2004,13 +2544,20 @@
      "bid": 0.44,
      "ask": 0.48,
      "volume": 328.46
+    },
+    {
+     "date": "2026-12-26",
+     "mid": 0.465,
+     "bid": 0.45,
+     "ask": 0.48,
+     "volume": 1158.07
     }
    ],
    "first": 0.47,
-   "latest": 0.46,
+   "latest": 0.465,
    "high": 0.47,
    "low": 0.46,
-   "change": -0.01
+   "change": -0.005
   },
   "KXNFLGAME-27JAN03NYGDAL-DAL": {
    "series": "KXNFLGAME",
@@ -2046,13 +2593,20 @@
      "bid": 0.53,
      "ask": 0.56,
      "volume": 365.26
+    },
+    {
+     "date": "2026-12-26",
+     "mid": 0.55,
+     "bid": 0.54,
+     "ask": 0.56,
+     "volume": 501.68
     }
    ],
    "first": 0.56,
-   "latest": 0.545,
+   "latest": 0.55,
    "high": 0.56,
    "low": 0.545,
-   "change": -0.015
+   "change": -0.01
   },
   "KXNFLGAME-27JAN03NYGDAL-NYG": {
    "series": "KXNFLGAME",
@@ -2088,13 +2642,20 @@
      "bid": 0.46,
      "ask": 0.47,
      "volume": 4964.2
+    },
+    {
+     "date": "2026-12-26",
+     "mid": 0.45,
+     "bid": 0.43,
+     "ask": 0.47,
+     "volume": 6781.68
     }
    ],
    "first": 0.435,
-   "latest": 0.465,
+   "latest": 0.45,
    "high": 0.465,
    "low": 0.435,
-   "change": 0.03
+   "change": 0.015
   },
   "KXNFLGAME-27JAN03PHISF-PHI": {
    "series": "KXNFLGAME",
@@ -2130,13 +2691,20 @@
      "bid": 0.08,
      "ask": 0.09,
      "volume": 52574.59
+    },
+    {
+     "date": "2026-12-26",
+     "mid": 0.11,
+     "bid": 0.1,
+     "ask": 0.12,
+     "volume": 78339.12
     }
    ],
    "first": 0.1,
-   "latest": 0.085,
-   "high": 0.1,
+   "latest": 0.11,
+   "high": 0.11,
    "low": 0.085,
-   "change": -0.015
+   "change": 0.01
   },
   "KXNFLGAME-27JAN03PHISF-SF": {
    "series": "KXNFLGAME",
@@ -2172,13 +2740,20 @@
      "bid": 0.91,
      "ask": 0.92,
      "volume": 35193.01
+    },
+    {
+     "date": "2026-12-26",
+     "mid": 0.905,
+     "bid": 0.9,
+     "ask": 0.91,
+     "volume": 37987.66
     }
    ],
    "first": 0.895,
-   "latest": 0.915,
+   "latest": 0.905,
    "high": 0.915,
    "low": 0.895,
-   "change": 0.02
+   "change": 0.01
   },
   "KXNFLGAME-27JAN03PITTEN-PIT": {
    "series": "KXNFLGAME",
@@ -2214,13 +2789,20 @@
      "bid": 0.53,
      "ask": 0.54,
      "volume": 2982.73
+    },
+    {
+     "date": "2026-12-26",
+     "mid": 0.54,
+     "bid": 0.53,
+     "ask": 0.55,
+     "volume": 4759.98
     }
    ],
    "first": 0.55,
-   "latest": 0.535,
+   "latest": 0.54,
    "high": 0.55,
    "low": 0.535,
-   "change": -0.015
+   "change": -0.01
   },
   "KXNFLGAME-27JAN03PITTEN-TEN": {
    "series": "KXNFLGAME",
@@ -2256,13 +2838,20 @@
      "bid": 0.44,
      "ask": 0.47,
      "volume": 2654.78
+    },
+    {
+     "date": "2026-12-26",
+     "mid": 0.45,
+     "bid": 0.44,
+     "ask": 0.46,
+     "volume": 2982.86
     }
    ],
    "first": 0.455,
-   "latest": 0.455,
+   "latest": 0.45,
    "high": 0.46,
    "low": 0.45,
-   "change": 0.0
+   "change": -0.005
   },
   "KXNFLGAME-27JAN03SEACAR-CAR": {
    "series": "KXNFLGAME",
@@ -2298,13 +2887,20 @@
      "bid": 0.36,
      "ask": 0.37,
      "volume": 4148.92
+    },
+    {
+     "date": "2026-12-26",
+     "mid": 0.34,
+     "bid": 0.33,
+     "ask": 0.35,
+     "volume": 5665.07
     }
    ],
    "first": 0.38,
-   "latest": 0.365,
+   "latest": 0.34,
    "high": 0.38,
-   "low": 0.35,
-   "change": -0.015
+   "low": 0.34,
+   "change": -0.04
   },
   "KXNFLGAME-27JAN03SEACAR-SEA": {
    "series": "KXNFLGAME",
@@ -2340,13 +2936,20 @@
      "bid": 0.63,
      "ask": 0.65,
      "volume": 5617.61
+    },
+    {
+     "date": "2026-12-26",
+     "mid": 0.665,
+     "bid": 0.66,
+     "ask": 0.67,
+     "volume": 13627.47
     }
    ],
    "first": 0.645,
-   "latest": 0.64,
-   "high": 0.645,
+   "latest": 0.665,
+   "high": 0.665,
    "low": 0.635,
-   "change": -0.005
+   "change": 0.02
   },
   "KXNFLGAME-27JAN04HOUGB-GB": {
    "series": "KXNFLGAME",
@@ -2382,13 +2985,20 @@
      "bid": 0.64,
      "ask": 0.66,
      "volume": 2934.93
+    },
+    {
+     "date": "2026-12-26",
+     "mid": 0.665,
+     "bid": 0.65,
+     "ask": 0.68,
+     "volume": 3803.47
     }
    ],
    "first": 0.67,
-   "latest": 0.65,
+   "latest": 0.665,
    "high": 0.67,
    "low": 0.65,
-   "change": -0.02
+   "change": -0.005
   },
   "KXNFLGAME-27JAN04HOUGB-HOU": {
    "series": "KXNFLGAME",
@@ -2424,13 +3034,20 @@
      "bid": 0.33,
      "ask": 0.38,
      "volume": 2924.27
+    },
+    {
+     "date": "2026-12-26",
+     "mid": 0.34,
+     "bid": 0.33,
+     "ask": 0.35,
+     "volume": 3456.68
     }
    ],
    "first": 0.32,
-   "latest": 0.355,
+   "latest": 0.34,
    "high": 0.355,
    "low": 0.32,
-   "change": 0.035
+   "change": 0.02
   },
   "KXNFLSPREAD-26DEC31BALCIN-BAL10": {
    "series": "KXNFLSPREAD",
@@ -2445,13 +3062,20 @@
      "bid": 0.05,
      "ask": 0.16,
      "volume": 0.0
+    },
+    {
+     "date": "2026-12-26",
+     "mid": 0.085,
+     "bid": 0.04,
+     "ask": 0.13,
+     "volume": 0.0
     }
    ],
    "first": 0.105,
-   "latest": 0.105,
+   "latest": 0.085,
    "high": 0.105,
-   "low": 0.105,
-   "change": 0.0
+   "low": 0.085,
+   "change": -0.02
   },
   "KXNFLSPREAD-26DEC31BALCIN-BAL11": {
    "series": "KXNFLSPREAD",
@@ -2466,13 +3090,20 @@
      "bid": 0.03,
      "ask": 0.14,
      "volume": 0.0
+    },
+    {
+     "date": "2026-12-26",
+     "mid": 0.07,
+     "bid": 0.03,
+     "ask": 0.11,
+     "volume": 0.0
     }
    ],
    "first": 0.085,
-   "latest": 0.085,
+   "latest": 0.07,
    "high": 0.085,
-   "low": 0.085,
-   "change": 0.0
+   "low": 0.07,
+   "change": -0.015
   },
   "KXNFLSPREAD-26DEC31BALCIN-BAL14": {
    "series": "KXNFLSPREAD",
@@ -2487,13 +3118,20 @@
      "bid": 0.02,
      "ask": 0.12,
      "volume": 0.0
+    },
+    {
+     "date": "2026-12-26",
+     "mid": 0.06,
+     "bid": 0.02,
+     "ask": 0.1,
+     "volume": 0.0
     }
    ],
    "first": 0.07,
-   "latest": 0.07,
+   "latest": 0.06,
    "high": 0.07,
-   "low": 0.07,
-   "change": 0.0
+   "low": 0.06,
+   "change": -0.01
   },
   "KXNFLSPREAD-26DEC31BALCIN-BAL15": {
    "series": "KXNFLSPREAD",
@@ -2508,13 +3146,20 @@
      "bid": 0.02,
      "ask": 0.11,
      "volume": 0.0
+    },
+    {
+     "date": "2026-12-26",
+     "mid": 0.055,
+     "bid": 0.02,
+     "ask": 0.09,
+     "volume": 0.0
     }
    ],
    "first": 0.065,
-   "latest": 0.065,
+   "latest": 0.055,
    "high": 0.065,
-   "low": 0.065,
-   "change": 0.0
+   "low": 0.055,
+   "change": -0.01
   },
   "KXNFLSPREAD-26DEC31BALCIN-BAL2": {
    "series": "KXNFLSPREAD",
@@ -2529,13 +3174,20 @@
      "bid": 0.24,
      "ask": 0.3,
      "volume": 0.0
+    },
+    {
+     "date": "2026-12-26",
+     "mid": 0.235,
+     "bid": 0.21,
+     "ask": 0.26,
+     "volume": 0.0
     }
    ],
    "first": 0.27,
-   "latest": 0.27,
+   "latest": 0.235,
    "high": 0.27,
-   "low": 0.27,
-   "change": 0.0
+   "low": 0.235,
+   "change": -0.035
   },
   "KXNFLSPREAD-26DEC31BALCIN-BAL3": {
    "series": "KXNFLSPREAD",
@@ -2550,13 +3202,20 @@
      "bid": 0.22,
      "ask": 0.27,
      "volume": 0.0
+    },
+    {
+     "date": "2026-12-26",
+     "mid": 0.225,
+     "bid": 0.21,
+     "ask": 0.24,
+     "volume": 0.0
     }
    ],
    "first": 0.245,
-   "latest": 0.245,
+   "latest": 0.225,
    "high": 0.245,
-   "low": 0.245,
-   "change": 0.0
+   "low": 0.225,
+   "change": -0.02
   },
   "KXNFLSPREAD-26DEC31BALCIN-BAL4": {
    "series": "KXNFLSPREAD",
@@ -2571,13 +3230,20 @@
      "bid": 0.17,
      "ask": 0.25,
      "volume": 0.0
+    },
+    {
+     "date": "2026-12-26",
+     "mid": 0.185,
+     "bid": 0.16,
+     "ask": 0.21,
+     "volume": 0.0
     }
    ],
    "first": 0.21,
-   "latest": 0.21,
+   "latest": 0.185,
    "high": 0.21,
-   "low": 0.21,
-   "change": 0.0
+   "low": 0.185,
+   "change": -0.025
   },
   "KXNFLSPREAD-26DEC31BALCIN-BAL5": {
    "series": "KXNFLSPREAD",
@@ -2592,13 +3258,20 @@
      "bid": 0.14,
      "ask": 0.22,
      "volume": 0.0
+    },
+    {
+     "date": "2026-12-26",
+     "mid": 0.165,
+     "bid": 0.13,
+     "ask": 0.2,
+     "volume": 0.0
     }
    ],
    "first": 0.18,
-   "latest": 0.18,
+   "latest": 0.165,
    "high": 0.18,
-   "low": 0.18,
-   "change": 0.0
+   "low": 0.165,
+   "change": -0.015
   },
   "KXNFLSPREAD-26DEC31BALCIN-BAL6": {
    "series": "KXNFLSPREAD",
@@ -2613,13 +3286,20 @@
      "bid": 0.12,
      "ask": 0.22,
      "volume": 0.0
+    },
+    {
+     "date": "2026-12-26",
+     "mid": 0.15,
+     "bid": 0.11,
+     "ask": 0.19,
+     "volume": 0.0
     }
    ],
    "first": 0.17,
-   "latest": 0.17,
+   "latest": 0.15,
    "high": 0.17,
-   "low": 0.17,
-   "change": 0.0
+   "low": 0.15,
+   "change": -0.02
   },
   "KXNFLSPREAD-26DEC31BALCIN-BAL7": {
    "series": "KXNFLSPREAD",
@@ -2634,13 +3314,20 @@
      "bid": 0.1,
      "ask": 0.21,
      "volume": 0.0
+    },
+    {
+     "date": "2026-12-26",
+     "mid": 0.135,
+     "bid": 0.1,
+     "ask": 0.17,
+     "volume": 0.0
     }
    ],
    "first": 0.155,
-   "latest": 0.155,
+   "latest": 0.135,
    "high": 0.155,
-   "low": 0.155,
-   "change": 0.0
+   "low": 0.135,
+   "change": -0.02
   },
   "KXNFLSPREAD-26DEC31BALCIN-BAL8": {
    "series": "KXNFLSPREAD",
@@ -2655,13 +3342,20 @@
      "bid": 0.07,
      "ask": 0.18,
      "volume": 0.0
+    },
+    {
+     "date": "2026-12-26",
+     "mid": 0.115,
+     "bid": 0.08,
+     "ask": 0.15,
+     "volume": 0.0
     }
    ],
    "first": 0.125,
-   "latest": 0.125,
+   "latest": 0.115,
    "high": 0.125,
-   "low": 0.125,
-   "change": 0.0
+   "low": 0.115,
+   "change": -0.01
   },
   "KXNFLSPREAD-26DEC31BALCIN-CIN10": {
    "series": "KXNFLSPREAD",
@@ -2676,13 +3370,20 @@
      "bid": 0.33,
      "ask": 0.4,
      "volume": 0.0
+    },
+    {
+     "date": "2026-12-26",
+     "mid": 0.41,
+     "bid": 0.38,
+     "ask": 0.44,
+     "volume": 0.0
     }
    ],
    "first": 0.365,
-   "latest": 0.365,
-   "high": 0.365,
+   "latest": 0.41,
+   "high": 0.41,
    "low": 0.365,
-   "change": 0.0
+   "change": 0.045
   },
   "KXNFLSPREAD-26DEC31BALCIN-CIN11": {
    "series": "KXNFLSPREAD",
@@ -2697,13 +3398,20 @@
      "bid": 0.29,
      "ask": 0.36,
      "volume": 0.0
+    },
+    {
+     "date": "2026-12-26",
+     "mid": 0.36,
+     "bid": 0.34,
+     "ask": 0.38,
+     "volume": 0.0
     }
    ],
    "first": 0.325,
-   "latest": 0.325,
-   "high": 0.325,
+   "latest": 0.36,
+   "high": 0.36,
    "low": 0.325,
-   "change": 0.0
+   "change": 0.035
   },
   "KXNFLSPREAD-26DEC31BALCIN-CIN14": {
    "series": "KXNFLSPREAD",
@@ -2718,13 +3426,20 @@
      "bid": 0.25,
      "ask": 0.3,
      "volume": 0.0
+    },
+    {
+     "date": "2026-12-26",
+     "mid": 0.305,
+     "bid": 0.29,
+     "ask": 0.32,
+     "volume": 23.0
     }
    ],
    "first": 0.275,
-   "latest": 0.275,
-   "high": 0.275,
+   "latest": 0.305,
+   "high": 0.305,
    "low": 0.275,
-   "change": 0.0
+   "change": 0.03
   },
   "KXNFLSPREAD-26DEC31BALCIN-CIN15": {
    "series": "KXNFLSPREAD",
@@ -2739,13 +3454,20 @@
      "bid": 0.21,
      "ask": 0.27,
      "volume": 0.0
+    },
+    {
+     "date": "2026-12-26",
+     "mid": 0.27,
+     "bid": 0.25,
+     "ask": 0.29,
+     "volume": 0.0
     }
    ],
    "first": 0.24,
-   "latest": 0.24,
-   "high": 0.24,
+   "latest": 0.27,
+   "high": 0.27,
    "low": 0.24,
-   "change": 0.0
+   "change": 0.03
   },
   "KXNFLSPREAD-26DEC31BALCIN-CIN17": {
    "series": "KXNFLSPREAD",
@@ -2760,13 +3482,20 @@
      "bid": 0.19,
      "ask": 0.24,
      "volume": 24.0
+    },
+    {
+     "date": "2026-12-26",
+     "mid": 0.24,
+     "bid": 0.22,
+     "ask": 0.26,
+     "volume": 24.0
     }
    ],
    "first": 0.215,
-   "latest": 0.215,
-   "high": 0.215,
+   "latest": 0.24,
+   "high": 0.24,
    "low": 0.215,
-   "change": 0.0
+   "change": 0.025
   },
   "KXNFLSPREAD-26DEC31BALCIN-CIN18": {
    "series": "KXNFLSPREAD",
@@ -2781,13 +3510,20 @@
      "bid": 0.1,
      "ask": 0.21,
      "volume": 0.0
+    },
+    {
+     "date": "2026-12-26",
+     "mid": 0.205,
+     "bid": 0.18,
+     "ask": 0.23,
+     "volume": 56.28
     }
    ],
    "first": 0.155,
-   "latest": 0.155,
-   "high": 0.155,
+   "latest": 0.205,
+   "high": 0.205,
    "low": 0.155,
-   "change": 0.0
+   "change": 0.05
   },
   "KXNFLSPREAD-26DEC31BALCIN-CIN2": {
    "series": "KXNFLSPREAD",
@@ -2802,13 +3538,20 @@
      "bid": 0.62,
      "ask": 0.71,
      "volume": 0.0
+    },
+    {
+     "date": "2026-12-26",
+     "mid": 0.715,
+     "bid": 0.7,
+     "ask": 0.73,
+     "volume": 0.0
     }
    ],
    "first": 0.665,
-   "latest": 0.665,
-   "high": 0.665,
+   "latest": 0.715,
+   "high": 0.715,
    "low": 0.665,
-   "change": 0.0
+   "change": 0.05
   },
   "KXNFLSPREAD-26DEC31BALCIN-CIN21": {
    "series": "KXNFLSPREAD",
@@ -2823,13 +3566,20 @@
      "bid": 0.06,
      "ask": 0.17,
      "volume": 0.0
+    },
+    {
+     "date": "2026-12-26",
+     "mid": 0.155,
+     "bid": 0.11,
+     "ask": 0.2,
+     "volume": 0.0
     }
    ],
    "first": 0.115,
-   "latest": 0.115,
-   "high": 0.115,
+   "latest": 0.155,
+   "high": 0.155,
    "low": 0.115,
-   "change": 0.0
+   "change": 0.04
   },
   "KXNFLSPREAD-26DEC31BALCIN-CIN24": {
    "series": "KXNFLSPREAD",
@@ -2844,13 +3594,20 @@
      "bid": 0.04,
      "ask": 0.13,
      "volume": 0.0
+    },
+    {
+     "date": "2026-12-26",
+     "mid": 0.095,
+     "bid": 0.06,
+     "ask": 0.13,
+     "volume": 0.0
     }
    ],
    "first": 0.085,
-   "latest": 0.085,
-   "high": 0.085,
+   "latest": 0.095,
+   "high": 0.095,
    "low": 0.085,
-   "change": 0.0
+   "change": 0.01
   },
   "KXNFLSPREAD-26DEC31BALCIN-CIN28": {
    "series": "KXNFLSPREAD",
@@ -2861,6 +3618,13 @@
    "path": [
     {
      "date": "2026-12-25",
+     "mid": 0.055,
+     "bid": 0.02,
+     "ask": 0.09,
+     "volume": 0.0
+    },
+    {
+     "date": "2026-12-26",
      "mid": 0.055,
      "bid": 0.02,
      "ask": 0.09,
@@ -2886,13 +3650,20 @@
      "bid": 0.6,
      "ask": 0.68,
      "volume": 0.0
+    },
+    {
+     "date": "2026-12-26",
+     "mid": 0.685,
+     "bid": 0.67,
+     "ask": 0.7,
+     "volume": 0.0
     }
    ],
    "first": 0.64,
-   "latest": 0.64,
-   "high": 0.64,
+   "latest": 0.685,
+   "high": 0.685,
    "low": 0.64,
-   "change": 0.0
+   "change": 0.045
   },
   "KXNFLSPREAD-26DEC31BALCIN-CIN4": {
    "series": "KXNFLSPREAD",
@@ -2907,13 +3678,20 @@
      "bid": 0.52,
      "ask": 0.6,
      "volume": 0.0
+    },
+    {
+     "date": "2026-12-26",
+     "mid": 0.62,
+     "bid": 0.61,
+     "ask": 0.63,
+     "volume": 0.0
     }
    ],
    "first": 0.56,
-   "latest": 0.56,
-   "high": 0.56,
+   "latest": 0.62,
+   "high": 0.62,
    "low": 0.56,
-   "change": 0.0
+   "change": 0.06
   },
   "KXNFLSPREAD-26DEC31BALCIN-CIN5": {
    "series": "KXNFLSPREAD",
@@ -2928,13 +3706,20 @@
      "bid": 0.5,
      "ask": 0.56,
      "volume": 33.7
+    },
+    {
+     "date": "2026-12-26",
+     "mid": 0.565,
+     "bid": 0.56,
+     "ask": 0.57,
+     "volume": 33.7
     }
    ],
    "first": 0.53,
-   "latest": 0.53,
-   "high": 0.53,
+   "latest": 0.565,
+   "high": 0.565,
    "low": 0.53,
-   "change": 0.0
+   "change": 0.035
   },
   "KXNFLSPREAD-26DEC31BALCIN-CIN6": {
    "series": "KXNFLSPREAD",
@@ -2949,13 +3734,20 @@
      "bid": 0.51,
      "ask": 0.54,
      "volume": 10.0
+    },
+    {
+     "date": "2026-12-26",
+     "mid": 0.535,
+     "bid": 0.53,
+     "ask": 0.54,
+     "volume": 52.0
     }
    ],
    "first": 0.525,
-   "latest": 0.525,
-   "high": 0.525,
+   "latest": 0.535,
+   "high": 0.535,
    "low": 0.525,
-   "change": 0.0
+   "change": 0.01
   },
   "KXNFLSPREAD-26DEC31BALCIN-CIN7": {
    "series": "KXNFLSPREAD",
@@ -2970,13 +3762,20 @@
      "bid": 0.47,
      "ask": 0.51,
      "volume": 9.0
+    },
+    {
+     "date": "2026-12-26",
+     "mid": 0.51,
+     "bid": 0.5,
+     "ask": 0.52,
+     "volume": 1170.94
     }
    ],
    "first": 0.49,
-   "latest": 0.49,
-   "high": 0.49,
+   "latest": 0.51,
+   "high": 0.51,
    "low": 0.49,
-   "change": 0.0
+   "change": 0.02
   },
   "KXNFLSPREAD-26DEC31BALCIN-CIN8": {
    "series": "KXNFLSPREAD",
@@ -2991,13 +3790,20 @@
      "bid": 0.37,
      "ask": 0.44,
      "volume": 40.86
+    },
+    {
+     "date": "2026-12-26",
+     "mid": 0.45,
+     "bid": 0.44,
+     "ask": 0.46,
+     "volume": 40.86
     }
    ],
    "first": 0.405,
-   "latest": 0.405,
-   "high": 0.405,
+   "latest": 0.45,
+   "high": 0.45,
    "low": 0.405,
-   "change": 0.0
+   "change": 0.045
   },
   "KXNFLTOTAL-26DEC31BALCIN-30": {
    "series": "KXNFLTOTAL",
@@ -3012,13 +3818,20 @@
      "bid": 0.9,
      "ask": 0.99,
      "volume": 0.0
+    },
+    {
+     "date": "2026-12-26",
+     "mid": 0.95,
+     "bid": 0.91,
+     "ask": 0.99,
+     "volume": 0.0
     }
    ],
    "first": 0.945,
-   "latest": 0.945,
-   "high": 0.945,
+   "latest": 0.95,
+   "high": 0.95,
    "low": 0.945,
-   "change": 0.0
+   "change": 0.005
   },
   "KXNFLTOTAL-26DEC31BALCIN-33": {
    "series": "KXNFLTOTAL",
@@ -3033,13 +3846,20 @@
      "bid": 0.87,
      "ask": 0.97,
      "volume": 0.0
+    },
+    {
+     "date": "2026-12-26",
+     "mid": 0.935,
+     "bid": 0.9,
+     "ask": 0.97,
+     "volume": 0.0
     }
    ],
    "first": 0.92,
-   "latest": 0.92,
-   "high": 0.92,
+   "latest": 0.935,
+   "high": 0.935,
    "low": 0.92,
-   "change": 0.0
+   "change": 0.015
   },
   "KXNFLTOTAL-26DEC31BALCIN-36": {
    "series": "KXNFLTOTAL",
@@ -3054,13 +3874,20 @@
      "bid": 0.82,
      "ask": 0.93,
      "volume": 0.0
+    },
+    {
+     "date": "2026-12-26",
+     "mid": 0.885,
+     "bid": 0.84,
+     "ask": 0.93,
+     "volume": 0.0
     }
    ],
    "first": 0.875,
-   "latest": 0.875,
-   "high": 0.875,
+   "latest": 0.885,
+   "high": 0.885,
    "low": 0.875,
-   "change": 0.0
+   "change": 0.01
   },
   "KXNFLTOTAL-26DEC31BALCIN-39": {
    "series": "KXNFLTOTAL",
@@ -3075,13 +3902,20 @@
      "bid": 0.76,
      "ask": 0.87,
      "volume": 0.0
+    },
+    {
+     "date": "2026-12-26",
+     "mid": 0.845,
+     "bid": 0.81,
+     "ask": 0.88,
+     "volume": 0.0
     }
    ],
    "first": 0.815,
-   "latest": 0.815,
-   "high": 0.815,
+   "latest": 0.845,
+   "high": 0.845,
    "low": 0.815,
-   "change": 0.0
+   "change": 0.03
   },
   "KXNFLTOTAL-26DEC31BALCIN-42": {
    "series": "KXNFLTOTAL",
@@ -3095,6 +3929,13 @@
      "mid": 0.745,
      "bid": 0.69,
      "ask": 0.8,
+     "volume": 0.0
+    },
+    {
+     "date": "2026-12-26",
+     "mid": 0.745,
+     "bid": 0.73,
+     "ask": 0.76,
      "volume": 0.0
     }
    ],
@@ -3117,13 +3958,20 @@
      "bid": 0.61,
      "ask": 0.71,
      "volume": 0.0
+    },
+    {
+     "date": "2026-12-26",
+     "mid": 0.665,
+     "bid": 0.65,
+     "ask": 0.68,
+     "volume": 0.0
     }
    ],
    "first": 0.66,
-   "latest": 0.66,
-   "high": 0.66,
+   "latest": 0.665,
+   "high": 0.665,
    "low": 0.66,
-   "change": 0.0
+   "change": 0.005
   },
   "KXNFLTOTAL-26DEC31BALCIN-48": {
    "series": "KXNFLTOTAL",
@@ -3138,13 +3986,20 @@
      "bid": 0.52,
      "ask": 0.63,
      "volume": 0.0
+    },
+    {
+     "date": "2026-12-26",
+     "mid": 0.6,
+     "bid": 0.57,
+     "ask": 0.63,
+     "volume": 0.0
     }
    ],
    "first": 0.575,
-   "latest": 0.575,
-   "high": 0.575,
+   "latest": 0.6,
+   "high": 0.6,
    "low": 0.575,
-   "change": 0.0
+   "change": 0.025
   },
   "KXNFLTOTAL-26DEC31BALCIN-49": {
    "series": "KXNFLTOTAL",
@@ -3159,13 +4014,20 @@
      "bid": 0.49,
      "ask": 0.6,
      "volume": 0.0
+    },
+    {
+     "date": "2026-12-26",
+     "mid": 0.57,
+     "bid": 0.54,
+     "ask": 0.6,
+     "volume": 0.0
     }
    ],
    "first": 0.545,
-   "latest": 0.545,
-   "high": 0.545,
+   "latest": 0.57,
+   "high": 0.57,
    "low": 0.545,
-   "change": 0.0
+   "change": 0.025
   },
   "KXNFLTOTAL-26DEC31BALCIN-50": {
    "series": "KXNFLTOTAL",
@@ -3180,13 +4042,20 @@
      "bid": 0.48,
      "ask": 0.58,
      "volume": 0.0
+    },
+    {
+     "date": "2026-12-26",
+     "mid": 0.54,
+     "bid": 0.52,
+     "ask": 0.56,
+     "volume": 0.0
     }
    ],
    "first": 0.53,
-   "latest": 0.53,
-   "high": 0.53,
+   "latest": 0.54,
+   "high": 0.54,
    "low": 0.53,
-   "change": 0.0
+   "change": 0.01
   },
   "KXNFLTOTAL-26DEC31BALCIN-51": {
    "series": "KXNFLTOTAL",
@@ -3201,13 +4070,20 @@
      "bid": 0.48,
      "ask": 0.52,
      "volume": 20.0
+    },
+    {
+     "date": "2026-12-26",
+     "mid": 0.505,
+     "bid": 0.49,
+     "ask": 0.52,
+     "volume": 20.0
     }
    ],
    "first": 0.5,
-   "latest": 0.5,
-   "high": 0.5,
+   "latest": 0.505,
+   "high": 0.505,
    "low": 0.5,
-   "change": 0.0
+   "change": 0.005
   },
   "KXNFLTOTAL-26DEC31BALCIN-52": {
    "series": "KXNFLTOTAL",
@@ -3222,13 +4098,20 @@
      "bid": 0.43,
      "ask": 0.52,
      "volume": 0.0
+    },
+    {
+     "date": "2026-12-26",
+     "mid": 0.48,
+     "bid": 0.46,
+     "ask": 0.5,
+     "volume": 0.0
     }
    ],
    "first": 0.475,
-   "latest": 0.475,
-   "high": 0.475,
+   "latest": 0.48,
+   "high": 0.48,
    "low": 0.475,
-   "change": 0.0
+   "change": 0.005
   },
   "KXNFLTOTAL-26DEC31BALCIN-53": {
    "series": "KXNFLTOTAL",
@@ -3243,13 +4126,20 @@
      "bid": 0.37,
      "ask": 0.48,
      "volume": 0.0
+    },
+    {
+     "date": "2026-12-26",
+     "mid": 0.435,
+     "bid": 0.41,
+     "ask": 0.46,
+     "volume": 0.0
     }
    ],
    "first": 0.425,
-   "latest": 0.425,
-   "high": 0.425,
+   "latest": 0.435,
+   "high": 0.435,
    "low": 0.425,
-   "change": 0.0
+   "change": 0.01
   },
   "KXNFLTOTAL-26DEC31BALCIN-54": {
    "series": "KXNFLTOTAL",
@@ -3264,13 +4154,20 @@
      "bid": 0.35,
      "ask": 0.46,
      "volume": 0.0
+    },
+    {
+     "date": "2026-12-26",
+     "mid": 0.415,
+     "bid": 0.39,
+     "ask": 0.44,
+     "volume": 0.0
     }
    ],
    "first": 0.405,
-   "latest": 0.405,
-   "high": 0.405,
+   "latest": 0.415,
+   "high": 0.415,
    "low": 0.405,
-   "change": 0.0
+   "change": 0.01
   },
   "KXNFLTOTAL-26DEC31BALCIN-57": {
    "series": "KXNFLTOTAL",
@@ -3285,13 +4182,20 @@
      "bid": 0.29,
      "ask": 0.38,
      "volume": 0.0
+    },
+    {
+     "date": "2026-12-26",
+     "mid": 0.34,
+     "bid": 0.32,
+     "ask": 0.36,
+     "volume": 0.0
     }
    ],
    "first": 0.335,
-   "latest": 0.335,
-   "high": 0.335,
+   "latest": 0.34,
+   "high": 0.34,
    "low": 0.335,
-   "change": 0.0
+   "change": 0.005
   },
   "KXNFLTOTAL-26DEC31BALCIN-60": {
    "series": "KXNFLTOTAL",
@@ -3306,13 +4210,20 @@
      "bid": 0.19,
      "ask": 0.3,
      "volume": 0.0
+    },
+    {
+     "date": "2026-12-26",
+     "mid": 0.26,
+     "bid": 0.24,
+     "ask": 0.28,
+     "volume": 0.0
     }
    ],
    "first": 0.245,
-   "latest": 0.245,
-   "high": 0.245,
+   "latest": 0.26,
+   "high": 0.26,
    "low": 0.245,
-   "change": 0.0
+   "change": 0.015
   },
   "KXNFLTOTAL-26DEC31BALCIN-63": {
    "series": "KXNFLTOTAL",
@@ -3327,13 +4238,20 @@
      "bid": 0.14,
      "ask": 0.23,
      "volume": 0.0
+    },
+    {
+     "date": "2026-12-26",
+     "mid": 0.21,
+     "bid": 0.19,
+     "ask": 0.23,
+     "volume": 0.0
     }
    ],
    "first": 0.185,
-   "latest": 0.185,
-   "high": 0.185,
+   "latest": 0.21,
+   "high": 0.21,
    "low": 0.185,
-   "change": 0.0
+   "change": 0.025
   },
   "KXNFLTOTAL-26DEC31BALCIN-66": {
    "series": "KXNFLTOTAL",
@@ -3348,13 +4266,20 @@
      "bid": 0.08,
      "ask": 0.19,
      "volume": 0.0
+    },
+    {
+     "date": "2026-12-26",
+     "mid": 0.155,
+     "bid": 0.12,
+     "ask": 0.19,
+     "volume": 0.0
     }
    ],
    "first": 0.135,
-   "latest": 0.135,
-   "high": 0.135,
+   "latest": 0.155,
+   "high": 0.155,
    "low": 0.135,
-   "change": 0.0
+   "change": 0.02
   },
   "KXNFLTOTAL-26DEC31BALCIN-69": {
    "series": "KXNFLTOTAL",
@@ -3369,13 +4294,20 @@
      "bid": 0.04,
      "ask": 0.15,
      "volume": 0.0
+    },
+    {
+     "date": "2026-12-26",
+     "mid": 0.12,
+     "bid": 0.08,
+     "ask": 0.16,
+     "volume": 0.0
     }
    ],
    "first": 0.095,
-   "latest": 0.095,
-   "high": 0.095,
+   "latest": 0.12,
+   "high": 0.12,
    "low": 0.095,
-   "change": 0.0
+   "change": 0.025
   },
   "KXNFLTOTAL-26DEC31BALCIN-72": {
    "series": "KXNFLTOTAL",
@@ -3390,13 +4322,20 @@
      "bid": 0.02,
      "ask": 0.12,
      "volume": 0.0
+    },
+    {
+     "date": "2026-12-26",
+     "mid": 0.1,
+     "bid": 0.05,
+     "ask": 0.15,
+     "volume": 0.0
     }
    ],
    "first": 0.07,
-   "latest": 0.07,
-   "high": 0.07,
+   "latest": 0.1,
+   "high": 0.1,
    "low": 0.07,
-   "change": 0.0
+   "change": 0.03
   }
  }
 }
